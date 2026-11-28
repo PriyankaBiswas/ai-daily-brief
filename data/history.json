@@ -14049,6 +14049,35 @@
         }
       ]
     },
-    "build": null
+    "build": {
+      "pitch": "Stand up a one-tool MCP server on your own machine and watch a real tool call round-trip in the Inspector.",
+      "category": "infra/deployment",
+      "why": "Today's MCP piece (Philipp Schmid's 'Why I'm bullish on MCP for 2027') talks about where tool-calling infra is heading — Code Mode, bundled Skills, MCP Events — but all of it sits on the same basic client/server tool-call loop. Running the simplest possible version of that loop yourself makes the piece concrete instead of abstract, and it's also been quiet on these builds for a few days, so tonight's about an easy, finishable win to get back into the rhythm.",
+      "plan": [
+        {
+          "step": "pip install \"mcp[cli]\" in a fresh virtualenv",
+          "minutes": 5
+        },
+        {
+          "step": "Write a single-file FastMCP server with one tool (e.g. roll_dice or word_count)",
+          "minutes": 10
+        },
+        {
+          "step": "Run it with mcp dev server.py and call the tool from the MCP Inspector UI",
+          "minutes": 10
+        },
+        {
+          "step": "Skim the Inspector's request/response panel to see the actual JSON-RPC call your tool just handled",
+          "minutes": 3
+        }
+      ],
+      "done_looks_like": "The Inspector UI is open, you clicked your tool with some input, and got a real result back — the exact client-to-server-and-back round trip the MCP piece was describing, except it's running on your laptop.",
+      "stretch_goal": "Add a second tool, or point Claude Desktop's config at your server so you can call it from an actual conversation instead of just the Inspector.",
+      "tools": [
+        "Python 3.10+",
+        "mcp Python SDK (pip install \"mcp[cli]\")",
+        "MCP Inspector (bundled with mcp dev)"
+      ]
+    }
   }
 ]
