@@ -14189,6 +14189,39 @@
         }
       ]
     },
-    "build": null
+    "build": {
+      "pitch": "Turn one red-team stat into a bar chart you can see in your browser — no library, just HTML and a loop.",
+      "category": "UI-for-AI",
+      "why": "Riffs on today's #1 item: the UK AI Security Institute needed roughly half as many queries to jailbreak GPT-6.2 Astra as it needed for GPT-6 Astra. Rendering a '2x easier to break' claim as two bars builds the exact muscle behind most internal AI-safety dashboards — turning one eval number into something glanceable in minutes, not a slide deck.",
+      "plan": [
+        {
+          "step": "Create a single index.html with a <div id=\"chart\"> container and a <script> tag",
+          "minutes": 3
+        },
+        {
+          "step": "Hardcode the two data points: GPT-6 Astra = 100 (relative query count), GPT-6.2 Astra = 50",
+          "minutes": 2
+        },
+        {
+          "step": "Write one small JS function that renders each data point as a labeled div whose width is proportional to its value",
+          "minutes": 8
+        },
+        {
+          "step": "Style the bars with CSS (color, rounded corners, value labels, model-name labels)",
+          "minutes": 7
+        },
+        {
+          "step": "Open the file in your browser and confirm the GPT-6.2 Astra bar reads as visibly ~half the GPT-6 Astra bar",
+          "minutes": 5
+        }
+      ],
+      "done_looks_like": "A single HTML file, opened directly in your browser, shows two labeled horizontal bars — 'GPT-6 Astra' and 'GPT-6.2 Astra' — where the second is visibly about half the width of the first, representing the halved query count the UK AISI needed to jailbreak it.",
+      "stretch_goal": "Add a third bar using a real number from any other item in today's reading (e.g. the 90-day licensing window, or the 240,000 smuggled chips), or animate the bars drawing in on page load with a CSS transition.",
+      "tools": [
+        "HTML5",
+        "vanilla JavaScript",
+        "CSS flexbox"
+      ]
+    }
   }
 ]
