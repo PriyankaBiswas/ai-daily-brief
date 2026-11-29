@@ -14079,5 +14079,116 @@
         "MCP Inspector (bundled with mcp dev)"
       ]
     }
+  },
+  {
+    "date": "2026-11-29",
+    "reading": {
+      "intro": "Another quiet newsletter stretch — no fresh TLDR AI, Towards Data Science, Import AI, Tech Brew, or Latent Space sends landed since yesterday's list, so today's six come straight from direct web reporting instead: a government red-team result on GPT-6.2 Astra, a new US chip-export rule, and a handful of notable industry threads from the past couple of weeks that hadn't made a prior cut.",
+      "items": [
+        {
+          "title": "The UK's AI Security Institute built a universal jailbreak against two pre-release checkpoints of OpenAI's GPT-6.2 Astra",
+          "url": "https://venturebeat.com/ai/openais-pre-release-gpt-6-2-astra-was-easier-to-jailbreak-than-its-predecessor-uk-government-testers-found",
+          "source": "VentureBeat (UK AI Security Institute testing)",
+          "why": "Government red-teamers needed roughly half as many model queries to break Astra's safeguards as they'd needed against its predecessor, GPT-6 Astra — even as four private red-teaming firms reported no high/critical findings on its system card. A concrete data point suggesting the reasoning-effort cuts behind this week's Astra backlash may be trading away robustness, not just verbosity.",
+          "minutes": 10,
+          "skip_ok": false
+        },
+        {
+          "title": "The US tightened AI chip export rules to close a loophole letting Chinese firms reach advanced chips through overseas data centers",
+          "url": "https://www.scmp.com/tech/article/3374639/us-tightens-ai-chip-export-curbs-close-chinas-overseas-data-centre-loophole",
+          "source": "South China Morning Post (Reuters reporting)",
+          "why": "A new BIS interim rule requires licenses for advanced chips and servers routed through Singapore, Malaysia, Thailand, Indonesia, and Brazil, takes effect the same week as a Trump–Xi meeting, and formally rescinds the Biden-era AI Diffusion Rule. Data centers already serving Chinese customers get 90 days to get licensed or face restrictions — the backdrop is an active smuggling case involving roughly 240,000 export-banned chips.",
+          "minutes": 13,
+          "skip_ok": false
+        },
+        {
+          "title": "Apple may be developing its own AI agent that can operate a Mac on a user's behalf",
+          "url": "https://techcrunch.com/2026/11/19/apple-may-be-developing-its-own-ai-agent-that-runs-your-mac/",
+          "source": "TechCrunch (via Bloomberg)",
+          "why": "Based on a Bloomberg report tied to an internal job posting, this would put Apple in the same race as OpenAI's and Anthropic's computer-use agents — worth tracking given how far behind Apple has looked on agentic AI relative to its on-device-privacy pitch.",
+          "minutes": 9,
+          "skip_ok": false
+        },
+        {
+          "title": "Anthropic's Dario Amodei called accusations that the company wants to hand control to AI \"absurd\"",
+          "url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
+          "source": "TechCrunch",
+          "why": "Amodei pushed back on a specific strand of criticism of Anthropic's AI-safety positioning in the days after its Nasdaq debut — useful context for reading the pacing commitments Anthropic made at its IPO opening bell the week before.",
+          "minutes": 8,
+          "skip_ok": true
+        },
+        {
+          "title": "Satya Nadella argued AI agents are about to reshuffle the economics of the web",
+          "url": "https://techcrunch.com/2026/11/18/satya-nadella-predicts-ai-agents-will-reshuffle-the-economics-of-the-web/",
+          "source": "TechCrunch",
+          "why": "Nadella's framing — agents browsing and transacting on users' behalf, bypassing today's ad-supported page views — is the same shift behind OpenAI's ChatGPT Wallet and Perplexity's agent-commerce pushes from recent lists; this is Microsoft's version of that argument, from its own CEO.",
+          "minutes": 10,
+          "skip_ok": true
+        },
+        {
+          "title": "Chai Discovery, an AI drug-design startup, announced a new collaboration with Roche to apply its models across Roche's pipeline",
+          "url": "https://dealroom.co/news/170229-chai-discovery-partners-with-roche-to-apply-ai-drug-design-across-its-pi/",
+          "source": "Chai Discovery (via Dealroom)",
+          "why": "It's the latest in a string of 2026 AI-drug-design tie-ups (GSK, Eli Lilly) and a useful signal of how fast AI-first biotech startups are getting folded into Big Pharma's actual R&D pipelines rather than staying one-off partnership press releases.",
+          "minutes": 9,
+          "skip_ok": true
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which OpenAI model did the UK AI Security Institute find was easier to universally jailbreak than its predecessor?",
+          "choices": [
+            "GPT-6.2 Astra",
+            "GPT-6 Astra",
+            "GPT-5.5",
+            "GPT-6.2 Sol"
+          ],
+          "a": "GPT-6.2 Astra"
+        },
+        {
+          "q": "True or false: the UK AISI needed roughly half as many queries to break GPT-6.2 Astra's pre-release safeguards compared to GPT-6 Astra.",
+          "a": "True"
+        },
+        {
+          "q": "How many private red-teaming organizations reported no high/critical findings on GPT-6.2 Astra's system card?",
+          "a": "Four"
+        },
+        {
+          "q": "The new US chip-export rule adds licensing requirements for advanced chips and servers routed through which group of countries?",
+          "a": "Singapore, Malaysia, Thailand, Indonesia, and Brazil"
+        },
+        {
+          "q": "What prior policy does the new BIS export rule formally rescind?",
+          "a": "The Biden administration's AI Diffusion Rule"
+        },
+        {
+          "q": "How many days do data centers already serving Chinese customers get to obtain a license under the new rule before facing restrictions?",
+          "a": "90 days"
+        },
+        {
+          "q": "What is Apple reportedly developing, per a Bloomberg report tied to an internal job posting? (an AI agent that can run a Mac / a new Siri speaker / a foldable iPhone / a search engine)",
+          "choices": [
+            "An AI agent that can operate a Mac",
+            "A new Siri speaker",
+            "A foldable iPhone",
+            "A search engine"
+          ],
+          "a": "An AI agent that can operate a Mac"
+        },
+        {
+          "q": "What accusation did Dario Amodei call \"absurd\"?",
+          "a": "That Anthropic wants to surrender/hand human control over to AI"
+        },
+        {
+          "q": "According to Satya Nadella, what will AI agents reshuffle?",
+          "a": "The economics of the web (e.g., ad-supported browsing/transactions)"
+        },
+        {
+          "q": "Which pharmaceutical company did Chai Discovery announce a new AI drug-design collaboration with?",
+          "a": "Roche"
+        }
+      ]
+    },
+    "build": null
   }
 ]
