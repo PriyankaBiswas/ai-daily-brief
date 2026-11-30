@@ -14335,6 +14335,34 @@
         }
       ]
     },
-    "build": null
+    "build": {
+      "pitch": "Been quiet on these — here's a quick one to jump back in with: use a 95% confidence interval to check whether today's WorldLeague robotics leaderboard is real or just noise.",
+      "category": "data/eval exercise",
+      "why": "Today's Import AI piece ranks three frontier models on a 60-task robotics benchmark (WorldLeague) by single-digit percentage gaps, right next to a \"state of AI evaluation\" post warning against trusting a single preliminary benchmark result. This exercise makes that warning concrete: compute a real statistical confidence interval for a small-sample benchmark and see for yourself whether a ranking built on 60 tasks can actually support calling one model \"better\" than another.",
+      "plan": [
+        {
+          "step": "Write down the WorldLeague numbers as raw counts: Claude Fable 5.2 13/60, GPT-6.1-Sol 9/60, GPT-6-Astra 8/60.",
+          "minutes": 5
+        },
+        {
+          "step": "Implement a Wilson score confidence interval function for a binomial proportion (pure Python, no libraries needed).",
+          "minutes": 10
+        },
+        {
+          "step": "Compute and print each model's 95% CI, then check by eye whether Fable 5.2's and Sol's intervals overlap.",
+          "minutes": 8
+        },
+        {
+          "step": "Write one sentence verdict: does the 60-task sample actually support ranking these three models, or is the gap within noise?",
+          "minutes": 5
+        }
+      ],
+      "done_looks_like": "A ~40-line Python script that prints each model's WorldLeague score with a 95% Wilson interval, plus one printed sentence saying whether the leaderboard order survives statistically or is noise at N=60.",
+      "stretch_goal": "Re-run the same check on FrontierEE Bench's electrical-engineering numbers (Fable 5.2 36.7%, GPT-6 Astra 30%, Opus 5.5 30%) — does that leaderboard hold up better or worse than WorldLeague's?",
+      "tools": [
+        "Python 3 (standard library math — no deps)",
+        "optional: statsmodels.stats.proportion.proportion_confint to cross-check your hand-rolled interval"
+      ]
+    }
   }
 ]

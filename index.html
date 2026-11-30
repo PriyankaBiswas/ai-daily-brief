@@ -563,7 +563,39 @@ details[open] > summary::before {
     <details class="answers">
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> Race as fast as possible to the most capable AI it thinks it can control</li><li><span class="quiz-q-num">2.</span> A graph foundation model that diagnoses datacenter hardware failures</li><li><span class="quiz-q-num">3.</span> True</li><li><span class="quiz-q-num">4.</span> 18.3%</li><li><span class="quiz-q-num">5.</span> Claude Fable 5.2, at 21.67%</li><li><span class="quiz-q-num">6.</span> AI agents doing electrical-engineering lab tasks on real hardware; a human operator performs physical manipulation</li><li><span class="quiz-q-num">7.</span> GPT-6 Astra and Claude Opus 5.5, both at 30%</li><li><span class="quiz-q-num">8.</span> Scores improve only modestly and unevenly (e.g. Astra 17.82% to 19.42%, Fable 15.19% to 19.41%)</li><li><span class="quiz-q-num">9.</span> Build and test your own private eval suites from real work, rather than relying only on public benchmarks</li><li><span class="quiz-q-num">10.</span> It shrank to an inconclusive ~7%</li></ol>
-    </details><h3 class="section-label">Build idea</h3><p class="build-pending">Build idea lands at 11:30am</p></div>
+    </details><h3 class="section-label">Build idea</h3>
+    <div class="build-card">
+      <div class="build-head">
+        <span class="badge badge-category">data/eval exercise</span>
+      </div>
+      <p class="build-pitch">Been quiet on these — here&#x27;s a quick one to jump back in with: use a 95% confidence interval to check whether today&#x27;s WorldLeague robotics leaderboard is real or just noise.</p>
+      <div class="build-field">
+        <h4>Why</h4>
+        <p>Today&#x27;s Import AI piece ranks three frontier models on a 60-task robotics benchmark (WorldLeague) by single-digit percentage gaps, right next to a &quot;state of AI evaluation&quot; post warning against trusting a single preliminary benchmark result. This exercise makes that warning concrete: compute a real statistical confidence interval for a small-sample benchmark and see for yourself whether a ranking built on 60 tasks can actually support calling one model &quot;better&quot; than another.</p>
+      </div>
+      <div class="build-field">
+        <h4>Plan</h4>
+        <ol class="plan-list"><li><span class="plan-step">Write down the WorldLeague numbers as raw counts: Claude Fable 5.2 13/60, GPT-6.1-Sol 9/60, GPT-6-Astra 8/60.</span>
+            <span class="badge badge-mono">5 min</span></li><li><span class="plan-step">Implement a Wilson score confidence interval function for a binomial proportion (pure Python, no libraries needed).</span>
+            <span class="badge badge-mono">10 min</span></li><li><span class="plan-step">Compute and print each model&#x27;s 95% CI, then check by eye whether Fable 5.2&#x27;s and Sol&#x27;s intervals overlap.</span>
+            <span class="badge badge-mono">8 min</span></li><li><span class="plan-step">Write one sentence verdict: does the 60-task sample actually support ranking these three models, or is the gap within noise?</span>
+            <span class="badge badge-mono">5 min</span></li></ol>
+      </div>
+      <div class="build-field">
+        <h4>Done looks like</h4>
+        <p>A ~40-line Python script that prints each model&#x27;s WorldLeague score with a 95% Wilson interval, plus one printed sentence saying whether the leaderboard order survives statistically or is noise at N=60.</p>
+      </div>
+      
+        <div class="build-field">
+          <h4>Stretch goal</h4>
+          <p>Re-run the same check on FrontierEE Bench&#x27;s electrical-engineering numbers (Fable 5.2 36.7%, GPT-6 Astra 30%, Opus 5.5 30%) — does that leaderboard hold up better or worse than WorldLeague&#x27;s?</p>
+        </div>
+      
+        <div class="build-field">
+          <h4>Tools</h4>
+          <ul class="tools-list"><li>Python 3 (standard library math — no deps)</li><li>optional: statsmodels.stats.proportion.proportion_confint to cross-check your hand-rolled interval</li></ul>
+        </div>
+    </div></div>
   </section>
 
   
