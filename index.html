@@ -563,7 +563,39 @@ details[open] > summary::before {
     <details class="answers">
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> Delaying the start of pretraining from November to January, mainly to improve security and alignment.</li><li><span class="quiz-q-num">2.</span> 60-90 days</li><li><span class="quiz-q-num">3.</span> Perplexity (pretraining loss).</li><li><span class="quiz-q-num">4.</span> False — it runs several independent reviewers across different models and merges their findings into one review.</li><li><span class="quiz-q-num">5.</span> Self-speculative decoding that drafts a block of future tokens in parallel via a lightweight LoRA adapter, losslessly speeding up inference by up to 7.5x.</li><li><span class="quiz-q-num">6.</span> Over 97%.</li><li><span class="quiz-q-num">7.</span> The agent harness/environment — Codex vs. Antigravity.</li><li><span class="quiz-q-num">8.</span> Not Antigravity itself — a combination of a long-dormant account and an activated gifted trial period tripped Google&#x27;s automated fraud signals.</li><li><span class="quiz-q-num">9.</span> Anthropic (Dario Amodei, pacing) and OpenAI (human empowerment/capability thresholds).</li><li><span class="quiz-q-num">10.</span> Import AI 483 had already been fully covered the previous day, and Tech Brew&#x27;s newsletter body came through scrambled/unreadable and couldn&#x27;t be recovered via search.</li></ol>
-    </details><h3 class="section-label">Build idea</h3><p class="build-pending">Build idea lands at 11:30am</p></div>
+    </details><h3 class="section-label">Build idea</h3>
+    <div class="build-card">
+      <div class="build-head">
+        <span class="badge badge-category">agent/tool-building</span>
+      </div>
+      <p class="build-pitch">Been quiet on these — here&#x27;s a quick one to jump back in with: run two differently-briefed AI code reviewers on the same snippet, then watch a 5-line merge catch what either alone would miss.</p>
+      <div class="build-field">
+        <h4>Why</h4>
+        <p>Today&#x27;s GitHub Blog piece (item 2) describes Copilot&#x27;s rebuilt code review: run several independent reviewers across different models, then reconcile disagreements into one output instead of trusting a single model&#x27;s blind spots. This is the smallest working version of that pattern — two reviewer personas instead of many models, one merge step instead of a production pipeline — so you feel directly why &#x27;more reviewers, reconciled&#x27; catches things a lone reviewer misses.</p>
+      </div>
+      <div class="build-field">
+        <h4>Plan</h4>
+        <ol class="plan-list"><li><span class="plan-step">Paste in a 15-20 line code snippet with two deliberate issues baked in: one security bug (e.g. unsanitized input) and one readability/perf smell (e.g. an O(n^2) loop or unclear naming).</span>
+            <span class="badge badge-mono">5 min</span></li><li><span class="plan-step">Call the model twice on the same snippet with two different system prompts: &#x27;You are a security-focused code reviewer&#x27; and &#x27;You are a performance/readability-focused code reviewer&#x27;.</span>
+            <span class="badge badge-mono">10 min</span></li><li><span class="plan-step">Write a tiny merge function: normalize each reviewer&#x27;s findings to short tags, then print two sections — &#x27;both flagged&#x27; and &#x27;only one flagged&#x27;.</span>
+            <span class="badge badge-mono">8 min</span></li><li><span class="plan-step">Run it on your snippet, read the merged output, and note the one finding that only a single persona caught.</span>
+            <span class="badge badge-mono">5 min</span></li></ol>
+      </div>
+      <div class="build-field">
+        <h4>Done looks like</h4>
+        <p>One script run that prints a merged review of a single code snippet, split into &#x27;both reviewers flagged&#x27; and &#x27;only one flagged&#x27; sections, from two separate model calls.</p>
+      </div>
+      
+        <div class="build-field">
+          <h4>Stretch goal</h4>
+          <p>Add a third persona (&#x27;API-design reviewer&#x27;) and see if a 3-way merge surfaces anything new — or run it against a real snippet from one of your own repos instead of a toy one.</p>
+        </div>
+      
+        <div class="build-field">
+          <h4>Tools</h4>
+          <ul class="tools-list"><li>Anthropic API (anthropic Python SDK)</li><li>claude-haiku-5-5 for cheap/fast reviewer calls</li><li>Python</li></ul>
+        </div>
+    </div></div>
   </section>
 
   

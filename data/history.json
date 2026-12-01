@@ -14476,6 +14476,35 @@
         }
       ]
     },
-    "build": null
+    "build": {
+      "pitch": "Been quiet on these — here's a quick one to jump back in with: run two differently-briefed AI code reviewers on the same snippet, then watch a 5-line merge catch what either alone would miss.",
+      "category": "agent/tool-building",
+      "why": "Today's GitHub Blog piece (item 2) describes Copilot's rebuilt code review: run several independent reviewers across different models, then reconcile disagreements into one output instead of trusting a single model's blind spots. This is the smallest working version of that pattern — two reviewer personas instead of many models, one merge step instead of a production pipeline — so you feel directly why 'more reviewers, reconciled' catches things a lone reviewer misses.",
+      "plan": [
+        {
+          "step": "Paste in a 15-20 line code snippet with two deliberate issues baked in: one security bug (e.g. unsanitized input) and one readability/perf smell (e.g. an O(n^2) loop or unclear naming).",
+          "minutes": 5
+        },
+        {
+          "step": "Call the model twice on the same snippet with two different system prompts: 'You are a security-focused code reviewer' and 'You are a performance/readability-focused code reviewer'.",
+          "minutes": 10
+        },
+        {
+          "step": "Write a tiny merge function: normalize each reviewer's findings to short tags, then print two sections — 'both flagged' and 'only one flagged'.",
+          "minutes": 8
+        },
+        {
+          "step": "Run it on your snippet, read the merged output, and note the one finding that only a single persona caught.",
+          "minutes": 5
+        }
+      ],
+      "done_looks_like": "One script run that prints a merged review of a single code snippet, split into 'both reviewers flagged' and 'only one flagged' sections, from two separate model calls.",
+      "stretch_goal": "Add a third persona ('API-design reviewer') and see if a 3-way merge surfaces anything new — or run it against a real snippet from one of your own repos instead of a toy one.",
+      "tools": [
+        "Anthropic API (anthropic Python SDK)",
+        "claude-haiku-5-5 for cheap/fast reviewer calls",
+        "Python"
+      ]
+    }
   }
 ]
