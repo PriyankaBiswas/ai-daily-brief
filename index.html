@@ -462,8 +462,126 @@ details[open] > summary::before {
   </header>
 
   <section class="today">
-    <h2 class="day-heading">Monday, November 30, 2026</h2>
-    <div class="day-content"><p class="day-intro">A quiet newsletter day — only Import AI and TLDR AI landed with genuinely new material (Latent Space&#x27;s Clay episode and TLDR&#x27;s Nov 27 send were already covered). Today&#x27;s seven lean heavily on Import AI 483 and TLDR AI&#x27;s Nov 30 edition: a sharp insider critique of Anthropic&#x27;s strategy, three fresh AI-vs-physical-world benchmarks (robotics, electrical engineering, materials science), and two practical notes for builders on evals and prompt framing.</p><h3 class="section-label">Reading list</h3><ol class="reading-list">
+    <h2 class="day-heading">Tuesday, December 1, 2026</h2>
+    <div class="day-content"><p class="day-intro">No reply on yesterday&#x27;s list (none expected — this is purely optional feedback, not tracked as a streak). Import AI and Morning Brew didn&#x27;t yield anything new today (Import AI 483 was already fully used yesterday; Tech Brew&#x27;s &quot;Clippy, watch your back&quot; send came through with a scrambled, unreadable body and didn&#x27;t turn up via search), so today leans on TLDR AI&#x27;s Dec 1 morning edition plus a few leftover items from its Nov 30 send that didn&#x27;t make yesterday&#x27;s cut, with one practical builder piece from Towards Data Science.</p><h3 class="section-label">Reading list</h3><ol class="reading-list">
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2" target="_blank" rel="noopener">Dario Amodei proposes pacing the frontier — and delays Anthropic&#x27;s own next pretraining run to do it</a>
+            <span class="badge badge-mono">12 min</span>
+          </div>
+          <div class="item-source">darioamodei.com (via TLDR AI)</div>
+          <p class="item-why">Anthropic is pushing its next model&#x27;s pretraining start from November to January, mainly for security and alignment work, and Amodei is floating actual frontier-AI law proposals — like a mandatory 60-90 day wait before a very capable model can help build its successor. A CEO constraining his own company&#x27;s timeline is a stronger signal than another safety essay.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://links.tldrnewsletter.com/TuMojT" target="_blank" rel="noopener">OpenAI stakes out its own safety story: human empowerment, capability thresholds, and perplexity as a shared progress metric</a>
+            <span class="badge badge-mono">8 min</span>
+          </div>
+          <div class="item-source">OpenAI (via TLDR AI)</div>
+          <p class="item-why">Released the same week as Amodei&#x27;s piece, OpenAI&#x27;s framing is different — not pacing, but preserving human agency as capability grows, with evolving thresholds that trigger safeguard requirements. It also commits to publishing perplexity (pretraining loss) over time as a public, comparable progress number, explicitly aimed at labs like Anthropic and Google. Worth reading alongside item 1 as the two biggest labs&#x27; competing public positions on frontier risk.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/" target="_blank" rel="noopener">GitHub rebuilt Copilot code review to run several independent AI reviewers across different models, then merge their findings</a>
+            <span class="badge badge-mono">12 min</span>
+          </div>
+          <div class="item-source">GitHub Blog (via TLDR AI)</div>
+          <p class="item-why">A concrete architecture pattern for anyone building review or QA tooling on top of LLMs: run the same diff through multiple models/reviewers independently, then reconcile disagreements into one output instead of trusting a single model&#x27;s blind spots.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://arxiv.org/abs/2611.33896" target="_blank" rel="noopener">&quot;Floodgates&quot;: a self-speculative decoding trick makes looped language models up to 7.5x faster</a>
+            <span class="badge badge-mono">6 min</span><span class="badge badge-skip">skip ok</span>
+          </div>
+          <div class="item-source">arXiv (via TLDR AI)</div>
+          <p class="item-why">Shallow loops in a looped model turn out to be decent predictors of several future tokens, so Floodgates drafts a block of future tokens in parallel via a lightweight LoRA adapter instead of one token at a time — losslessly, with no separate draft model needed. Useful if you&#x27;re tracking where inference-speed gains are coming from this year.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://weights-as-code.pages.dev/" target="_blank" rel="noopener">A program written by Gemini 4 Neon can build over 97% of a small language model directly from text statistics — skipping almost all of training</a>
+            <span class="badge badge-mono">5 min</span>
+          </div>
+          <div class="item-source">weights-as-code.pages.dev (via TLDR AI)</div>
+          <p class="item-why">Rather than learning weights via gradient descent, an LLM-written program computes most of a small model&#x27;s weights analytically from corpus statistics, leaving only a small residual network to actually train — and the result still beats a same-size conventionally trained model on held-out text, while being able to learn new facts without retraining. A genuinely different way to think about where a model&#x27;s weights come from.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://towardsdatascience.com/gpt-62-sol-vs-gemini-4-neon-for-coding-in-codex-and-antigravity/" target="_blank" rel="noopener">GPT-6.2 Sol vs. Gemini 4 Neon for coding: the harness matters as much as the model</a>
+            <span class="badge badge-mono">14 min</span>
+          </div>
+          <div class="item-source">Towards Data Science</div>
+          <p class="item-why">Head-to-head coding comparison that holds the task constant but varies the surrounding agent harness (Codex vs. Antigravity) — a useful reminder for anyone benchmarking models for coding work that the scaffolding around the model can move results as much as the model swap itself.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://flaviocopes.com/google-ai-account-bans/" target="_blank" rel="noopener">A Gemini/Antigravity user&#x27;s Google account got banned — turned out unrelated, but it&#x27;s a reminder not to tie a coding subscription to your primary account</a>
+            <span class="badge badge-mono">8 min</span><span class="badge badge-skip">skip ok</span>
+          </div>
+          <div class="item-source">flaviocopes.com (via TLDR AI)</div>
+          <p class="item-why">The ban wasn&#x27;t actually caused by Antigravity usage — a stale account plus a gifted trial tripped Google&#x27;s fraud detection — but the scare is a practical nudge: keep AI coding subscriptions off your primary Google account where possible, since a false-positive ban there costs a lot more than on a throwaway one.</p>
+        </li></ol><h3 class="section-label">Recall quiz</h3><ol class="quiz-list">
+        <li class="quiz-q">
+          <p class="quiz-question">What is Anthropic doing to its next model&#x27;s pretraining schedule, and why?</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">In Dario Amodei&#x27;s frontier-AI-law proposal, roughly how long would a wait period be before a much more capable model could help build its successor?</p>
+          <ul class="quiz-choices"><li>7-14 days</li><li>30 days</li><li>60-90 days</li><li>One year</li></ul>
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">What metric has OpenAI committed to publishing over time to create a shared, comparable measure of AI progress across labs?</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">True or false: GitHub&#x27;s rebuilt Copilot code review relies on a single large model reviewing each pull request.</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">What does the &quot;Floodgates&quot; technique do, and roughly how much does it speed up inference for looped language models?</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">In the weights-as-code approach, what percentage of a small language model&#x27;s weights can an LLM-written program compute directly from text statistics, without gradient training?</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">What did the GPT-6.2 Sol vs. Gemini 4 Neon coding comparison vary besides the model itself?</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">What actually caused the Google account ban associated with Gemini/Antigravity use, according to the follow-up?</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">Which two labs published competing frontier-AI safety framings around the same time this week — one centered on pacing/delay, the other on preserving human control and evolving capability thresholds?</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">Why did today&#x27;s list skip Import AI and lean more heavily on TLDR AI?</p>
+          
+        </li></ol>
+    <details class="answers">
+      <summary>🔒 Answers</summary>
+      <ol class="answer-list"><li><span class="quiz-q-num">1.</span> Delaying the start of pretraining from November to January, mainly to improve security and alignment.</li><li><span class="quiz-q-num">2.</span> 60-90 days</li><li><span class="quiz-q-num">3.</span> Perplexity (pretraining loss).</li><li><span class="quiz-q-num">4.</span> False — it runs several independent reviewers across different models and merges their findings into one review.</li><li><span class="quiz-q-num">5.</span> Self-speculative decoding that drafts a block of future tokens in parallel via a lightweight LoRA adapter, losslessly speeding up inference by up to 7.5x.</li><li><span class="quiz-q-num">6.</span> Over 97%.</li><li><span class="quiz-q-num">7.</span> The agent harness/environment — Codex vs. Antigravity.</li><li><span class="quiz-q-num">8.</span> Not Antigravity itself — a combination of a long-dormant account and an activated gifted trial period tripped Google&#x27;s automated fraud signals.</li><li><span class="quiz-q-num">9.</span> Anthropic (Dario Amodei, pacing) and OpenAI (human empowerment/capability thresholds).</li><li><span class="quiz-q-num">10.</span> Import AI 483 had already been fully covered the previous day, and Tech Brew&#x27;s newsletter body came through scrambled/unreadable and couldn&#x27;t be recovered via search.</li></ol>
+    </details><h3 class="section-label">Build idea</h3><p class="build-pending">Build idea lands at 11:30am</p></div>
+  </section>
+
+  
+    <details class="archive-root">
+      <summary>Archive</summary>
+      <div class="archive-tree">
+        <details class="year-entry">
+          <summary>2026</summary>
+          
+            <details class="month-entry">
+              <summary>November</summary>
+              
+                <details class="week-entry">
+                  <summary>Week of Nov 30 – Dec 6</summary>
+                  
+                    <details class="day-entry">
+                      <summary>Mon, Nov 30</summary>
+                      <div class="day-content"><p class="day-intro">A quiet newsletter day — only Import AI and TLDR AI landed with genuinely new material (Latent Space&#x27;s Clay episode and TLDR&#x27;s Nov 27 send were already covered). Today&#x27;s seven lean heavily on Import AI 483 and TLDR AI&#x27;s Nov 30 edition: a sharp insider critique of Anthropic&#x27;s strategy, three fresh AI-vs-physical-world benchmarks (robotics, electrical engineering, materials science), and two practical notes for builders on evals and prompt framing.</p><h3 class="section-label">Reading list</h3><ol class="reading-list">
         <li class="item">
           <div class="item-head">
             <a class="item-title" href="https://www.lesswrong.com/posts/pGey3PcpSkEhoKrnW/comments-on-anthropic-s-strategy" target="_blank" rel="noopener">Comments on Anthropic&#x27;s strategy</a>
@@ -596,18 +714,8 @@ details[open] > summary::before {
           <ul class="tools-list"><li>Python 3 (standard library math — no deps)</li><li>optional: statsmodels.stats.proportion.proportion_confint to cross-check your hand-rolled interval</li></ul>
         </div>
     </div></div>
-  </section>
-
-  
-    <details class="archive-root">
-      <summary>Archive</summary>
-      <div class="archive-tree">
-        <details class="year-entry">
-          <summary>2026</summary>
-          
-            <details class="month-entry">
-              <summary>November</summary>
-              
+                    </details>
+                </details>
                 <details class="week-entry">
                   <summary>Week of Nov 23 – 29</summary>
                   

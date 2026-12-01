@@ -14364,5 +14364,118 @@
         "optional: statsmodels.stats.proportion.proportion_confint to cross-check your hand-rolled interval"
       ]
     }
+  },
+  {
+    "date": "2026-12-01",
+    "reading": {
+      "intro": "No reply on yesterday's list (none expected — this is purely optional feedback, not tracked as a streak). Import AI and Morning Brew didn't yield anything new today (Import AI 483 was already fully used yesterday; Tech Brew's \"Clippy, watch your back\" send came through with a scrambled, unreadable body and didn't turn up via search), so today leans on TLDR AI's Dec 1 morning edition plus a few leftover items from its Nov 30 send that didn't make yesterday's cut, with one practical builder piece from Towards Data Science.",
+      "items": [
+        {
+          "title": "Dario Amodei proposes pacing the frontier — and delays Anthropic's own next pretraining run to do it",
+          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+          "source": "darioamodei.com (via TLDR AI)",
+          "why": "Anthropic is pushing its next model's pretraining start from November to January, mainly for security and alignment work, and Amodei is floating actual frontier-AI law proposals — like a mandatory 60-90 day wait before a very capable model can help build its successor. A CEO constraining his own company's timeline is a stronger signal than another safety essay.",
+          "minutes": 12,
+          "skip_ok": false
+        },
+        {
+          "title": "OpenAI stakes out its own safety story: human empowerment, capability thresholds, and perplexity as a shared progress metric",
+          "url": "https://links.tldrnewsletter.com/TuMojT",
+          "source": "OpenAI (via TLDR AI)",
+          "why": "Released the same week as Amodei's piece, OpenAI's framing is different — not pacing, but preserving human agency as capability grows, with evolving thresholds that trigger safeguard requirements. It also commits to publishing perplexity (pretraining loss) over time as a public, comparable progress number, explicitly aimed at labs like Anthropic and Google. Worth reading alongside item 1 as the two biggest labs' competing public positions on frontier risk.",
+          "minutes": 8,
+          "skip_ok": false
+        },
+        {
+          "title": "GitHub rebuilt Copilot code review to run several independent AI reviewers across different models, then merge their findings",
+          "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+          "source": "GitHub Blog (via TLDR AI)",
+          "why": "A concrete architecture pattern for anyone building review or QA tooling on top of LLMs: run the same diff through multiple models/reviewers independently, then reconcile disagreements into one output instead of trusting a single model's blind spots.",
+          "minutes": 12,
+          "skip_ok": false
+        },
+        {
+          "title": "\"Floodgates\": a self-speculative decoding trick makes looped language models up to 7.5x faster",
+          "url": "https://arxiv.org/abs/2611.33896",
+          "source": "arXiv (via TLDR AI)",
+          "why": "Shallow loops in a looped model turn out to be decent predictors of several future tokens, so Floodgates drafts a block of future tokens in parallel via a lightweight LoRA adapter instead of one token at a time — losslessly, with no separate draft model needed. Useful if you're tracking where inference-speed gains are coming from this year.",
+          "minutes": 6,
+          "skip_ok": true
+        },
+        {
+          "title": "A program written by Gemini 4 Neon can build over 97% of a small language model directly from text statistics — skipping almost all of training",
+          "url": "https://weights-as-code.pages.dev/",
+          "source": "weights-as-code.pages.dev (via TLDR AI)",
+          "why": "Rather than learning weights via gradient descent, an LLM-written program computes most of a small model's weights analytically from corpus statistics, leaving only a small residual network to actually train — and the result still beats a same-size conventionally trained model on held-out text, while being able to learn new facts without retraining. A genuinely different way to think about where a model's weights come from.",
+          "minutes": 5,
+          "skip_ok": false
+        },
+        {
+          "title": "GPT-6.2 Sol vs. Gemini 4 Neon for coding: the harness matters as much as the model",
+          "url": "https://towardsdatascience.com/gpt-62-sol-vs-gemini-4-neon-for-coding-in-codex-and-antigravity/",
+          "source": "Towards Data Science",
+          "why": "Head-to-head coding comparison that holds the task constant but varies the surrounding agent harness (Codex vs. Antigravity) — a useful reminder for anyone benchmarking models for coding work that the scaffolding around the model can move results as much as the model swap itself.",
+          "minutes": 14,
+          "skip_ok": false
+        },
+        {
+          "title": "A Gemini/Antigravity user's Google account got banned — turned out unrelated, but it's a reminder not to tie a coding subscription to your primary account",
+          "url": "https://flaviocopes.com/google-ai-account-bans/",
+          "source": "flaviocopes.com (via TLDR AI)",
+          "why": "The ban wasn't actually caused by Antigravity usage — a stale account plus a gifted trial tripped Google's fraud detection — but the scare is a practical nudge: keep AI coding subscriptions off your primary Google account where possible, since a false-positive ban there costs a lot more than on a throwaway one.",
+          "minutes": 8,
+          "skip_ok": true
+        }
+      ],
+      "quiz": [
+        {
+          "q": "What is Anthropic doing to its next model's pretraining schedule, and why?",
+          "a": "Delaying the start of pretraining from November to January, mainly to improve security and alignment."
+        },
+        {
+          "q": "In Dario Amodei's frontier-AI-law proposal, roughly how long would a wait period be before a much more capable model could help build its successor?",
+          "choices": [
+            "7-14 days",
+            "30 days",
+            "60-90 days",
+            "One year"
+          ],
+          "a": "60-90 days"
+        },
+        {
+          "q": "What metric has OpenAI committed to publishing over time to create a shared, comparable measure of AI progress across labs?",
+          "a": "Perplexity (pretraining loss)."
+        },
+        {
+          "q": "True or false: GitHub's rebuilt Copilot code review relies on a single large model reviewing each pull request.",
+          "a": "False — it runs several independent reviewers across different models and merges their findings into one review."
+        },
+        {
+          "q": "What does the \"Floodgates\" technique do, and roughly how much does it speed up inference for looped language models?",
+          "a": "Self-speculative decoding that drafts a block of future tokens in parallel via a lightweight LoRA adapter, losslessly speeding up inference by up to 7.5x."
+        },
+        {
+          "q": "In the weights-as-code approach, what percentage of a small language model's weights can an LLM-written program compute directly from text statistics, without gradient training?",
+          "a": "Over 97%."
+        },
+        {
+          "q": "What did the GPT-6.2 Sol vs. Gemini 4 Neon coding comparison vary besides the model itself?",
+          "a": "The agent harness/environment — Codex vs. Antigravity."
+        },
+        {
+          "q": "What actually caused the Google account ban associated with Gemini/Antigravity use, according to the follow-up?",
+          "a": "Not Antigravity itself — a combination of a long-dormant account and an activated gifted trial period tripped Google's automated fraud signals."
+        },
+        {
+          "q": "Which two labs published competing frontier-AI safety framings around the same time this week — one centered on pacing/delay, the other on preserving human control and evolving capability thresholds?",
+          "a": "Anthropic (Dario Amodei, pacing) and OpenAI (human empowerment/capability thresholds)."
+        },
+        {
+          "q": "Why did today's list skip Import AI and lean more heavily on TLDR AI?",
+          "a": "Import AI 483 had already been fully covered the previous day, and Tech Brew's newsletter body came through scrambled/unreadable and couldn't be recovered via search."
+        }
+      ]
+    },
+    "build": null
   }
 ]
