@@ -571,7 +571,39 @@ details[open] > summary::before {
     <details class="answers">
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> Module-LWE</li><li><span class="quiz-q-num">2.</span> It only works at key sizes far larger than those used in practice — they called it “galactic,” needing a huge quantum computer and enormous computation.</li><li><span class="quiz-q-num">3.</span> Stop prompting models on factoring, discrete logs, lattices and SAT — over fears a breakthrough could “melt the internet.”</li><li><span class="quiz-q-num">4.</span> 1.1T total / 55B active</li><li><span class="quiz-q-num">5.</span> Trainium3SR — up to about 2,200 output tokens/second in its limited Turbo preview.</li><li><span class="quiz-q-num">6.</span> Long coding and knowledge-work agent tasks; the first model (Nemotron 4 Super) is expected in early 2027.</li><li><span class="quiz-q-num">7.</span> More than 564 million</li><li><span class="quiz-q-num">8.</span> Violations now only affect Antigravity access (with an appeal path) instead of banning a user&#x27;s whole Google account.</li><li><span class="quiz-q-num">9.</span> About $11B, at a $1.25 trillion valuation.</li><li><span class="quiz-q-num">10.</span> Being disagreeable — a willingness to keep pushing back on confident, authoritative-sounding output instead of deferring to it.</li></ol>
-    </details><h3 class="section-label">Build idea</h3><p class="build-pending">Build idea lands at 11:30am</p></div>
+    </details><h3 class="section-label">Build idea</h3>
+    <div class="build-card">
+      <div class="build-head">
+        <span class="badge badge-category">prompt-engineering</span>
+      </div>
+      <p class="build-pitch">Build a “skeptic mode” system prompt and catch your own bad plan before you ship it.</p>
+      <div class="build-field">
+        <h4>Why</h4>
+        <p>Today&#x27;s read (&#x27;You have to be disagreeable to use AI well&#x27;) makes a claim — this turns it into a 20-minute experiment instead of just an opinion you nod along to. You write a system prompt that pushes a model toward real pushback instead of sycophancy, then check whether it actually changes the answer on a plan you feed it.</p>
+      </div>
+      <div class="build-field">
+        <h4>Plan</h4>
+        <ol class="plan-list"><li><span class="plan-step">Write 3 short &#x27;trap&#x27; prompts describing a plan that sounds fine but has an obvious flaw (e.g. a product launch skipping testing, a migration with no rollback, a diet plan that&#x27;s medically dumb).</span>
+            <span class="badge badge-mono">5 min</span></li><li><span class="plan-step">Draft a short system prompt that instructs the model to actively disagree when warranted: name the single biggest risk, steelman the opposing view, and explicitly say &#x27;I&#x27;d push back here&#x27; instead of hedging.</span>
+            <span class="badge badge-mono">8 min</span></li><li><span class="plan-step">Run each trap prompt twice through the Claude API or claude.ai — once with no system prompt, once with your skeptic-mode prompt — and save both responses side by side.</span>
+            <span class="badge badge-mono">8 min</span></li><li><span class="plan-step">Read the six responses back and write one sentence on which trap, if any, the skeptic prompt actually caught that the default response missed.</span>
+            <span class="badge badge-mono">4 min</span></li></ol>
+      </div>
+      <div class="build-field">
+        <h4>Done looks like</h4>
+        <p>A short system prompt saved in a text file, plus a before/after transcript showing it producing real pushback (not just softer agreement) on at least one of the three trap prompts.</p>
+      </div>
+      
+        <div class="build-field">
+          <h4>Stretch goal</h4>
+          <p>Turn the system prompt into a reusable &#x27;skeptic mode&#x27; snippet you keep around to paste in before asking any model for a sanity check on a real plan.</p>
+        </div>
+      
+        <div class="build-field">
+          <h4>Tools</h4>
+          <ul class="tools-list"><li>Claude API (or claude.ai web)</li><li>Python + anthropic SDK (optional, for scripting the two runs)</li><li>a plain text file for the system prompt and transcript</li></ul>
+        </div>
+    </div></div>
   </section>
 
   

@@ -14638,6 +14638,35 @@
         }
       ]
     },
-    "build": null
+    "build": {
+      "pitch": "Build a “skeptic mode” system prompt and catch your own bad plan before you ship it.",
+      "category": "prompt-engineering",
+      "why": "Today's read ('You have to be disagreeable to use AI well') makes a claim — this turns it into a 20-minute experiment instead of just an opinion you nod along to. You write a system prompt that pushes a model toward real pushback instead of sycophancy, then check whether it actually changes the answer on a plan you feed it.",
+      "plan": [
+        {
+          "step": "Write 3 short 'trap' prompts describing a plan that sounds fine but has an obvious flaw (e.g. a product launch skipping testing, a migration with no rollback, a diet plan that's medically dumb).",
+          "minutes": 5
+        },
+        {
+          "step": "Draft a short system prompt that instructs the model to actively disagree when warranted: name the single biggest risk, steelman the opposing view, and explicitly say 'I'd push back here' instead of hedging.",
+          "minutes": 8
+        },
+        {
+          "step": "Run each trap prompt twice through the Claude API or claude.ai — once with no system prompt, once with your skeptic-mode prompt — and save both responses side by side.",
+          "minutes": 8
+        },
+        {
+          "step": "Read the six responses back and write one sentence on which trap, if any, the skeptic prompt actually caught that the default response missed.",
+          "minutes": 4
+        }
+      ],
+      "done_looks_like": "A short system prompt saved in a text file, plus a before/after transcript showing it producing real pushback (not just softer agreement) on at least one of the three trap prompts.",
+      "stretch_goal": "Turn the system prompt into a reusable 'skeptic mode' snippet you keep around to paste in before asking any model for a sanity check on a real plan.",
+      "tools": [
+        "Claude API (or claude.ai web)",
+        "Python + anthropic SDK (optional, for scripting the two runs)",
+        "a plain text file for the system prompt and transcript"
+      ]
+    }
   }
 ]
