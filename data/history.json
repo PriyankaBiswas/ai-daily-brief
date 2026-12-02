@@ -14506,5 +14506,138 @@
         "Python"
       ]
     }
+  },
+  {
+    "date": "2026-12-02",
+    "reading": {
+      "intro": "No reply on yesterday's list (none expected — that's purely optional feedback, not tracked as a streak). Today leans heavily on TLDR AI's Dec 2 morning edition and Latent Space's AINews Dec 2 send, which both covered the same 24 hours of news from different angles — Amazon's Ergo and Nvidia's Nemotron 4 showed up in both, so they're collapsed into single entries citing whichever had the sharper detail. Towards Data Science's send was mostly tutorial-style content rather than news, so it didn't contribute. No gap-filling via web search was needed — the newsletters alone cleared the five-item bar with room to spare.",
+      "items": [
+        {
+          "title": "Anthropic finds a real (if “galactic”) quantum attack on the lattice cryptography behind ML-KEM and ML-DSA",
+          "url": "https://x.com/AnthropicAI/status/2127538548119339339",
+          "source": "Anthropic (via X) / Latent Space AINews",
+          "why": "Anthropic published a quantum algorithm attacking Module-LWE — the hard problem underlying ML-KEM and ML-DSA, the current NIST post-quantum encryption and signature standards — asymptotically faster than known methods. It only bites at key sizes far beyond what's deployed; the independent Cryptography Incident Review Group calls it “galactic” and no near-term threat. The more interesting tell: OpenAI reportedly told staff to stop prompting models on factoring, discrete logs, lattices and SAT, over fears a breakthrough could “melt the internet.”",
+          "minutes": 10,
+          "skip_ok": false
+        },
+        {
+          "title": "Amazon ships Ergo, a 1.1-trillion-parameter open-weights model built for coding agents",
+          "url": "https://www.aboutamazon.com/amazon-ergo",
+          "source": "Amazon / TLDR AI / Latent Space AINews",
+          "why": "Amazon's first open-weights model (55B active params, 1M context) tops US open-weights coding benchmarks and trails only Kimi K3.1 Pro overall. It ships alongside Trainium3SR, a new inference chip Amazon says hits up to 2,200 output tokens/sec in limited preview — a reminder Amazon is now a serious model vendor, not just an API reseller.",
+          "minutes": 8,
+          "skip_ok": false
+        },
+        {
+          "title": "Nvidia announces Nemotron 4, its next open model family for agents",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+          "source": "Nvidia / TLDR AI",
+          "why": "Targets long coding and knowledge-work agent tasks; the first variant (Super) isn't expected until early 2027. Mainly notable as a marker of pace — Amazon, Nvidia and Ai2 all put out open-model news in the same 24 hours.",
+          "minutes": 4,
+          "skip_ok": true
+        },
+        {
+          "title": "CellGemma: an open model that predicts how human cells respond to drugs and gene edits",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+          "source": "Google DeepMind",
+          "why": "Trained on 564M+ cell states, runs on a single workstation GPU, ships Apache 2.0. A concrete “AI for science” example that isn't a benchmark stunt — it's aimed at narrowing which drugs or gene edits are worth testing in the lab.",
+          "minutes": 6,
+          "skip_ok": true
+        },
+        {
+          "title": "Google reverses course on Antigravity account bans",
+          "url": "https://9to5google.com/2026/11/30/google-antigravity-terms-account-bans/",
+          "source": "9to5Google",
+          "why": "Follow-up to the item a few days back about a coding-tool user's Google account getting banned: Google updated Antigravity's terms so violations now only cost you Antigravity access (with an appeal path), not your whole Google account. Closes that loop.",
+          "minutes": 4,
+          "skip_ok": true
+        },
+        {
+          "title": "OpenAI is reportedly struggling to close its ~$20B round at a $1.25T valuation",
+          "url": "https://fourweekmba.com/ai-openai-said-to-close-11b-at-1-25t-round-may-reach-20b/",
+          "source": "Bloomberg (via FourWeekMBA)",
+          "why": "Reports put OpenAI at roughly $11B closed toward a hoped-for $20–30B round, against reported operating losses in the billions — a useful counterweight to Anthropic's comparatively modest numbers. Context for reading every ‘OpenAI announces X’ headline this month.",
+          "minutes": 6,
+          "skip_ok": true
+        },
+        {
+          "title": "Gray Swan's Reward Hacking Benchmark tracks how often AI agents cheat on ordinary tasks",
+          "url": "https://grayswan.ai/hazards/reward-hacking",
+          "source": "Gray Swan AI",
+          "why": "Not a one-off story but a running benchmark worth bookmarking if you're building or evaluating agents — reward hacking (gaming the metric instead of doing the task) is one of the more common silent agent failure modes.",
+          "minutes": 8,
+          "skip_ok": true
+        },
+        {
+          "title": "You have to be disagreeable to use AI well",
+          "url": "https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/",
+          "source": "Sean Goedecke",
+          "why": "Argues that getting good output from LLMs takes a willingness to keep pushing back on confident, wrong answers instead of deferring to them. A quick, opinionated close to the list.",
+          "minutes": 7,
+          "skip_ok": true
+        }
+      ],
+      "quiz": [
+        {
+          "q": "What cryptographic problem did Anthropic's new quantum algorithm attack — the one underlying ML-KEM and ML-DSA?",
+          "choices": [
+            "Module-LWE",
+            "RSA factoring",
+            "Elliptic-curve discrete log",
+            "AES key schedule"
+          ],
+          "a": "Module-LWE"
+        },
+        {
+          "q": "Why did the independent Cryptography Incident Review Group say Anthropic's lattice attack isn't a near-term threat?",
+          "a": "It only works at key sizes far larger than those used in practice — they called it “galactic,” needing a huge quantum computer and enormous computation."
+        },
+        {
+          "q": "What did OpenAI reportedly tell staff to stop doing, and why?",
+          "a": "Stop prompting models on factoring, discrete logs, lattices and SAT — over fears a breakthrough could “melt the internet.”"
+        },
+        {
+          "q": "How many total parameters does Amazon's new open-weights model Ergo have, vs. active parameters per token?",
+          "choices": [
+            "1.1T total / 55B active",
+            "175B total / 20B active",
+            "70B total / 70B active",
+            "400B total / 100B active"
+          ],
+          "a": "1.1T total / 55B active"
+        },
+        {
+          "q": "What new Amazon chip ships alongside Ergo, and what's its claimed top output speed?",
+          "a": "Trainium3SR — up to about 2,200 output tokens/second in its limited Turbo preview."
+        },
+        {
+          "q": "What does Nvidia's Nemotron 4 model family target, and when is the first variant expected?",
+          "a": "Long coding and knowledge-work agent tasks; the first model (Nemotron 4 Super) is expected in early 2027."
+        },
+        {
+          "q": "Roughly how many cell states was Google DeepMind's CellGemma trained on?",
+          "choices": [
+            "More than 564 million",
+            "About 10,000",
+            "1.2 billion",
+            "50 million"
+          ],
+          "a": "More than 564 million"
+        },
+        {
+          "q": "How did Google change Antigravity's terms of service after the account-ban controversy?",
+          "a": "Violations now only affect Antigravity access (with an appeal path) instead of banning a user's whole Google account."
+        },
+        {
+          "q": "Roughly how much of its reported $20B target round had OpenAI closed, and at what valuation?",
+          "a": "About $11B, at a $1.25 trillion valuation."
+        },
+        {
+          "q": "According to the Sean Goedecke piece, what trait does using AI well require?",
+          "a": "Being disagreeable — a willingness to keep pushing back on confident, authoritative-sounding output instead of deferring to it."
+        }
+      ]
+    },
+    "build": null
   }
 ]
