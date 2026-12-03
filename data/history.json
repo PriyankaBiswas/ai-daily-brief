@@ -14668,5 +14668,134 @@
         "a plain text file for the system prompt and transcript"
       ]
     }
+  },
+  {
+    "date": "2026-12-03",
+    "reading": {
+      "intro": "No reply yet on yesterday's list — that's fine, it's purely optional and not tracked as a streak. Today draws mainly on TLDR AI's Dec 3 morning edition and Latent Space's AINews Dec 3 send; Tech Brew's issue didn't render in plaintext and its usual topic (the ongoing memory-chip shortage) has no fresh December angle, so it's skipped today. Six items survived dedup against the last 7 days — no web-search gap-filling needed.",
+      "items": [
+        {
+          "title": "Google ships Gemini 4 Live and Gemini 4 Live Translate",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+          "source": "Google / TLDR AI",
+          "why": "A real-time voice model that starts responding in 0.39 seconds — more than 3x faster than Gemini 3.8 Live — plus a dedicated live speech-translation mode. Latency this low is the difference between an assistant that feels like a phone call and one that feels like a walkie-talkie; worth a skim to see where voice-agent UX is heading.",
+          "minutes": 6,
+          "skip_ok": true
+        },
+        {
+          "title": "NSA and a coalition of Cloudflare, Amazon, Anthropic, Apple, Google, Microsoft, OpenAI and Oracle push immediate post-quantum crypto migration",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+          "source": "NSA / Latent Space AINews",
+          "why": "Direct follow-up to yesterday's item on Anthropic's “galactic” quantum attack on Module-LWE: the NSA is now telling owners of national-security systems to move to post-quantum crypto “immediately,” and eight major labs/cloud providers jointly backed faster NIST standard adoption. A joint NSA/CISA/White House statement is careful to say this isn't yet an “immediate and widespread threat” — the urgency is about getting ahead of the rollout problem (certs, browsers, hardware trust roots), not a live break.",
+          "minutes": 10,
+          "skip_ok": false
+        },
+        {
+          "title": "OpenAI and AWS expand their partnership: GPT-6.2 Cyber coming to Bedrock, Dots rolls out globally",
+          "url": "https://www.geekwire.com/2026/sam-altman-makes-aws-cameo-as-amazon-and-openai-expand-cybersecurity-partnership/",
+          "source": "OpenAI / AWS / GeekWire",
+          "why": "Two threads in one: (1) OpenAI's cyber-focused models (GPT-6 Cyber now, GPT-6.2 Cyber “coming soon”) land on Bedrock with up to $25M in AWS credits for essential-services customers, plus on-prem deployment via AWS AI Factories; (2) Dots, OpenAI's proactive agents, roll out worldwide across paid tiers with 1Password sign-in and a US wallet for agent-initiated purchases. The pattern worth noticing: distribution deals (Salesforce, SpaceX/Build) stacking up as fast as model releases.",
+          "minutes": 9,
+          "skip_ok": false
+        },
+        {
+          "title": "Jeff Dean's new startup Discovery Loop raises a $1.2B seed",
+          "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+          "source": "TechCrunch / TLDR AI",
+          "why": "Led by Radical Ventures and Khosla, for a startup aimed at running AI-driven research experiments rather than shipping a product yet. Notable mostly as a seed-stage valuation marker and for the detail that it's built its own version control, distributed filesystem and scheduler in-house — infra bets this early signal how seriously it's targeting automated research loops.",
+          "minutes": 5,
+          "skip_ok": true
+        },
+        {
+          "title": "The Bitter Lesson for Agent Memory",
+          "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+          "source": "Hatchery / TLDR AI",
+          "why": "Argues memory-compression systems lose task-relevant detail, while letting an agent run SQL-style queries over its own raw event log and defer compression until query time beats or matches specialized memory systems across major benchmarks — and the advantage grows with model intelligence. If you're building or evaluating agents with memory, this is the most substantive single read today.",
+          "minutes": 18,
+          "skip_ok": false
+        },
+        {
+          "title": "OpenAI open-sources mcpfs, which mounts MCP servers as a filesystem",
+          "url": "https://github.com/openai/mcpfs",
+          "source": "OpenAI / GitHub",
+          "why": "A demo tool that exposes MCP resources as files, skills as directories and tools as executable shell scripts — so you can `ls`, `cat` and `grep` your way through an MCP server instead of writing a client. Explicitly marked not production-ready and “trusted servers only,” but a clean illustration of how far Unix metaphors stretch over agent tooling.",
+          "minutes": 7,
+          "skip_ok": true
+        }
+      ],
+      "quiz": [
+        {
+          "q": "How much faster does Gemini 4 Live start responding compared to Gemini 3.8 Live?",
+          "choices": [
+            "More than 3x faster (0.39s)",
+            "About 2x faster",
+            "10% faster",
+            "It's actually slower but more accurate"
+          ],
+          "a": "More than 3x faster (0.39s)"
+        },
+        {
+          "q": "What new Gemini 4 feature is aimed specifically at live speech translation?",
+          "a": "Gemini 4 Live Translate"
+        },
+        {
+          "q": "Which cryptographic problem connects today's NSA advisory to yesterday's Anthropic quantum item?",
+          "choices": [
+            "Module-LWE (underlying ML-KEM/ML-DSA)",
+            "RSA factoring",
+            "SHA-256 collision resistance",
+            "Elliptic-curve discrete log"
+          ],
+          "a": "Module-LWE (underlying ML-KEM/ML-DSA)"
+        },
+        {
+          "q": "According to the joint NSA/CISA/White House statement, is the current risk an 'immediate and widespread threat' to deployed cryptography?",
+          "a": "No — they say it does not present an immediate and widespread threat yet, but urge upgrading infrastructure ahead of time given how fast capabilities are evolving."
+        },
+        {
+          "q": "Roughly how much in AWS credits is OpenAI providing for cyber use cases in essential-services sectors?",
+          "choices": [
+            "Up to $25M",
+            "Up to $1B",
+            "Up to $500K",
+            "No credits, only discounted pricing"
+          ],
+          "a": "Up to $25M"
+        },
+        {
+          "q": "Name one of the two companies/partners mentioned in new OpenAI distribution deals alongside the AWS expansion.",
+          "a": "Salesforce or SpaceX/Build (either answer counts)"
+        },
+        {
+          "q": "Who led Discovery Loop's $1.2B seed round?",
+          "choices": [
+            "Radical Ventures and Khosla Ventures",
+            "Sequoia and a16z",
+            "Google Ventures alone",
+            "SoftBank"
+          ],
+          "a": "Radical Ventures and Khosla Ventures"
+        },
+        {
+          "q": "What's the core claim of 'The Bitter Lesson for Agent Memory' about compression vs. agentic search over a raw event log?",
+          "a": "Compression-based memory systems lose task-relevant detail; agentic SQL-style search over the raw event log defers compression until query time and beats or matches specialized memory systems, with the advantage growing as the model gets smarter."
+        },
+        {
+          "q": "In mcpfs, what does an MCP 'tool' turn into once the server is mounted as a filesystem?",
+          "choices": [
+            "An executable shell script",
+            "A symlink",
+            "A read-only config file",
+            "A background daemon"
+          ],
+          "a": "An executable shell script"
+        },
+        {
+          "q": "What explicit warning does OpenAI's mcpfs project carry about its readiness?",
+          "a": "It's not production-ready and should only be used with trusted MCP servers."
+        }
+      ]
+    },
+    "build": null
   }
 ]

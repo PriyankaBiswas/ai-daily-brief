@@ -462,8 +462,118 @@ details[open] > summary::before {
   </header>
 
   <section class="today">
-    <h2 class="day-heading">Wednesday, December 2, 2026</h2>
-    <div class="day-content"><p class="day-intro">No reply on yesterday&#x27;s list (none expected — that&#x27;s purely optional feedback, not tracked as a streak). Today leans heavily on TLDR AI&#x27;s Dec 2 morning edition and Latent Space&#x27;s AINews Dec 2 send, which both covered the same 24 hours of news from different angles — Amazon&#x27;s Ergo and Nvidia&#x27;s Nemotron 4 showed up in both, so they&#x27;re collapsed into single entries citing whichever had the sharper detail. Towards Data Science&#x27;s send was mostly tutorial-style content rather than news, so it didn&#x27;t contribute. No gap-filling via web search was needed — the newsletters alone cleared the five-item bar with room to spare.</p><h3 class="section-label">Reading list</h3><ol class="reading-list">
+    <h2 class="day-heading">Thursday, December 3, 2026</h2>
+    <div class="day-content"><p class="day-intro">No reply yet on yesterday&#x27;s list — that&#x27;s fine, it&#x27;s purely optional and not tracked as a streak. Today draws mainly on TLDR AI&#x27;s Dec 3 morning edition and Latent Space&#x27;s AINews Dec 3 send; Tech Brew&#x27;s issue didn&#x27;t render in plaintext and its usual topic (the ongoing memory-chip shortage) has no fresh December angle, so it&#x27;s skipped today. Six items survived dedup against the last 7 days — no web-search gap-filling needed.</p><h3 class="section-label">Reading list</h3><ol class="reading-list">
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/" target="_blank" rel="noopener">Google ships Gemini 4 Live and Gemini 4 Live Translate</a>
+            <span class="badge badge-mono">6 min</span><span class="badge badge-skip">skip ok</span>
+          </div>
+          <div class="item-source">Google / TLDR AI</div>
+          <p class="item-why">A real-time voice model that starts responding in 0.39 seconds — more than 3x faster than Gemini 3.8 Live — plus a dedicated live speech-translation mode. Latency this low is the difference between an assistant that feels like a phone call and one that feels like a walkie-talkie; worth a skim to see where voice-agent UX is heading.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/" target="_blank" rel="noopener">NSA and a coalition of Cloudflare, Amazon, Anthropic, Apple, Google, Microsoft, OpenAI and Oracle push immediate post-quantum crypto migration</a>
+            <span class="badge badge-mono">10 min</span>
+          </div>
+          <div class="item-source">NSA / Latent Space AINews</div>
+          <p class="item-why">Direct follow-up to yesterday&#x27;s item on Anthropic&#x27;s “galactic” quantum attack on Module-LWE: the NSA is now telling owners of national-security systems to move to post-quantum crypto “immediately,” and eight major labs/cloud providers jointly backed faster NIST standard adoption. A joint NSA/CISA/White House statement is careful to say this isn&#x27;t yet an “immediate and widespread threat” — the urgency is about getting ahead of the rollout problem (certs, browsers, hardware trust roots), not a live break.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://www.geekwire.com/2026/sam-altman-makes-aws-cameo-as-amazon-and-openai-expand-cybersecurity-partnership/" target="_blank" rel="noopener">OpenAI and AWS expand their partnership: GPT-6.2 Cyber coming to Bedrock, Dots rolls out globally</a>
+            <span class="badge badge-mono">9 min</span>
+          </div>
+          <div class="item-source">OpenAI / AWS / GeekWire</div>
+          <p class="item-why">Two threads in one: (1) OpenAI&#x27;s cyber-focused models (GPT-6 Cyber now, GPT-6.2 Cyber “coming soon”) land on Bedrock with up to $25M in AWS credits for essential-services customers, plus on-prem deployment via AWS AI Factories; (2) Dots, OpenAI&#x27;s proactive agents, roll out worldwide across paid tiers with 1Password sign-in and a US wallet for agent-initiated purchases. The pattern worth noticing: distribution deals (Salesforce, SpaceX/Build) stacking up as fast as model releases.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/" target="_blank" rel="noopener">Jeff Dean&#x27;s new startup Discovery Loop raises a $1.2B seed</a>
+            <span class="badge badge-mono">5 min</span><span class="badge badge-skip">skip ok</span>
+          </div>
+          <div class="item-source">TechCrunch / TLDR AI</div>
+          <p class="item-why">Led by Radical Ventures and Khosla, for a startup aimed at running AI-driven research experiments rather than shipping a product yet. Notable mostly as a seed-stage valuation marker and for the detail that it&#x27;s built its own version control, distributed filesystem and scheduler in-house — infra bets this early signal how seriously it&#x27;s targeting automated research loops.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://hatchery.build/blog/the-bitter-lesson-for-agent-memory" target="_blank" rel="noopener">The Bitter Lesson for Agent Memory</a>
+            <span class="badge badge-mono">18 min</span>
+          </div>
+          <div class="item-source">Hatchery / TLDR AI</div>
+          <p class="item-why">Argues memory-compression systems lose task-relevant detail, while letting an agent run SQL-style queries over its own raw event log and defer compression until query time beats or matches specialized memory systems across major benchmarks — and the advantage grows with model intelligence. If you&#x27;re building or evaluating agents with memory, this is the most substantive single read today.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://github.com/openai/mcpfs" target="_blank" rel="noopener">OpenAI open-sources mcpfs, which mounts MCP servers as a filesystem</a>
+            <span class="badge badge-mono">7 min</span><span class="badge badge-skip">skip ok</span>
+          </div>
+          <div class="item-source">OpenAI / GitHub</div>
+          <p class="item-why">A demo tool that exposes MCP resources as files, skills as directories and tools as executable shell scripts — so you can `ls`, `cat` and `grep` your way through an MCP server instead of writing a client. Explicitly marked not production-ready and “trusted servers only,” but a clean illustration of how far Unix metaphors stretch over agent tooling.</p>
+        </li></ol><h3 class="section-label">Recall quiz</h3><ol class="quiz-list">
+        <li class="quiz-q">
+          <p class="quiz-question">How much faster does Gemini 4 Live start responding compared to Gemini 3.8 Live?</p>
+          <ul class="quiz-choices"><li>More than 3x faster (0.39s)</li><li>About 2x faster</li><li>10% faster</li><li>It&#x27;s actually slower but more accurate</li></ul>
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">What new Gemini 4 feature is aimed specifically at live speech translation?</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">Which cryptographic problem connects today&#x27;s NSA advisory to yesterday&#x27;s Anthropic quantum item?</p>
+          <ul class="quiz-choices"><li>Module-LWE (underlying ML-KEM/ML-DSA)</li><li>RSA factoring</li><li>SHA-256 collision resistance</li><li>Elliptic-curve discrete log</li></ul>
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">According to the joint NSA/CISA/White House statement, is the current risk an &#x27;immediate and widespread threat&#x27; to deployed cryptography?</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">Roughly how much in AWS credits is OpenAI providing for cyber use cases in essential-services sectors?</p>
+          <ul class="quiz-choices"><li>Up to $25M</li><li>Up to $1B</li><li>Up to $500K</li><li>No credits, only discounted pricing</li></ul>
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">Name one of the two companies/partners mentioned in new OpenAI distribution deals alongside the AWS expansion.</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">Who led Discovery Loop&#x27;s $1.2B seed round?</p>
+          <ul class="quiz-choices"><li>Radical Ventures and Khosla Ventures</li><li>Sequoia and a16z</li><li>Google Ventures alone</li><li>SoftBank</li></ul>
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">What&#x27;s the core claim of &#x27;The Bitter Lesson for Agent Memory&#x27; about compression vs. agentic search over a raw event log?</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">In mcpfs, what does an MCP &#x27;tool&#x27; turn into once the server is mounted as a filesystem?</p>
+          <ul class="quiz-choices"><li>An executable shell script</li><li>A symlink</li><li>A read-only config file</li><li>A background daemon</li></ul>
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">What explicit warning does OpenAI&#x27;s mcpfs project carry about its readiness?</p>
+          
+        </li></ol>
+    <details class="answers">
+      <summary>🔒 Answers</summary>
+      <ol class="answer-list"><li><span class="quiz-q-num">1.</span> More than 3x faster (0.39s)</li><li><span class="quiz-q-num">2.</span> Gemini 4 Live Translate</li><li><span class="quiz-q-num">3.</span> Module-LWE (underlying ML-KEM/ML-DSA)</li><li><span class="quiz-q-num">4.</span> No — they say it does not present an immediate and widespread threat yet, but urge upgrading infrastructure ahead of time given how fast capabilities are evolving.</li><li><span class="quiz-q-num">5.</span> Up to $25M</li><li><span class="quiz-q-num">6.</span> Salesforce or SpaceX/Build (either answer counts)</li><li><span class="quiz-q-num">7.</span> Radical Ventures and Khosla Ventures</li><li><span class="quiz-q-num">8.</span> Compression-based memory systems lose task-relevant detail; agentic SQL-style search over the raw event log defers compression until query time and beats or matches specialized memory systems, with the advantage growing as the model gets smarter.</li><li><span class="quiz-q-num">9.</span> An executable shell script</li><li><span class="quiz-q-num">10.</span> It&#x27;s not production-ready and should only be used with trusted MCP servers.</li></ol>
+    </details><h3 class="section-label">Build idea</h3><p class="build-pending">Build idea lands at 11:30am</p></div>
+  </section>
+
+  
+    <details class="archive-root">
+      <summary>Archive</summary>
+      <div class="archive-tree">
+        <details class="year-entry">
+          <summary>2026</summary>
+          
+            <details class="month-entry">
+              <summary>November</summary>
+              
+                <details class="week-entry">
+                  <summary>Week of Nov 30 – Dec 6</summary>
+                  
+                    <details class="day-entry">
+                      <summary>Wed, Dec 2</summary>
+                      <div class="day-content"><p class="day-intro">No reply on yesterday&#x27;s list (none expected — that&#x27;s purely optional feedback, not tracked as a streak). Today leans heavily on TLDR AI&#x27;s Dec 2 morning edition and Latent Space&#x27;s AINews Dec 2 send, which both covered the same 24 hours of news from different angles — Amazon&#x27;s Ergo and Nvidia&#x27;s Nemotron 4 showed up in both, so they&#x27;re collapsed into single entries citing whichever had the sharper detail. Towards Data Science&#x27;s send was mostly tutorial-style content rather than news, so it didn&#x27;t contribute. No gap-filling via web search was needed — the newsletters alone cleared the five-item bar with room to spare.</p><h3 class="section-label">Reading list</h3><ol class="reading-list">
         <li class="item">
           <div class="item-head">
             <a class="item-title" href="https://x.com/AnthropicAI/status/2127538548119339339" target="_blank" rel="noopener">Anthropic finds a real (if “galactic”) quantum attack on the lattice cryptography behind ML-KEM and ML-DSA</a>
@@ -604,21 +714,7 @@ details[open] > summary::before {
           <ul class="tools-list"><li>Claude API (or claude.ai web)</li><li>Python + anthropic SDK (optional, for scripting the two runs)</li><li>a plain text file for the system prompt and transcript</li></ul>
         </div>
     </div></div>
-  </section>
-
-  
-    <details class="archive-root">
-      <summary>Archive</summary>
-      <div class="archive-tree">
-        <details class="year-entry">
-          <summary>2026</summary>
-          
-            <details class="month-entry">
-              <summary>November</summary>
-              
-                <details class="week-entry">
-                  <summary>Week of Nov 30 – Dec 6</summary>
-                  
+                    </details>
                     <details class="day-entry">
                       <summary>Tue, Dec 1</summary>
                       <div class="day-content"><p class="day-intro">No reply on yesterday&#x27;s list (none expected — this is purely optional feedback, not tracked as a streak). Import AI and Morning Brew didn&#x27;t yield anything new today (Import AI 483 was already fully used yesterday; Tech Brew&#x27;s &quot;Clippy, watch your back&quot; send came through with a scrambled, unreadable body and didn&#x27;t turn up via search), so today leans on TLDR AI&#x27;s Dec 1 morning edition plus a few leftover items from its Nov 30 send that didn&#x27;t make yesterday&#x27;s cut, with one practical builder piece from Towards Data Science.</p><h3 class="section-label">Reading list</h3><ol class="reading-list">
