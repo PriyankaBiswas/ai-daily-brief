@@ -14796,6 +14796,38 @@
         }
       ]
     },
-    "build": null
+    "build": {
+      "pitch": "Been quiet on these — here's a quick one to jump back in with: pit a compressed summary against a raw-log grep on one planted fact, and watch compression actually lose it.",
+      "category": "paper-reimplementation",
+      "why": "Riffs directly on today's reading item 'The Bitter Lesson for Agent Memory' — its claim is that compressing an agent's event log into a summary loses task-relevant detail, while deferring compression and just searching the raw log at query time holds up better. You'll build both sides in miniature and watch the summary actually drop the detail a dumb keyword search finds instantly.",
+      "plan": [
+        {
+          "step": "Write a synthetic event log: ~30 short one-line events (fake chat/tool-call log), with exactly one buried fact (e.g. a changed API key, a rescheduled time) planted once in the middle",
+          "minutes": 6
+        },
+        {
+          "step": "Write a tiny compress() that summarizes the log into 2-3 sentences (keep only 'important-looking' lines by a simple heuristic, like longest lines or ones with certain keywords)",
+          "minutes": 6
+        },
+        {
+          "step": "Write a tiny raw_search(query) that just greps all 30 raw events for keywords — no summarization",
+          "minutes": 5
+        },
+        {
+          "step": "Ask one question whose answer is only in the buried fact; answer it using ONLY compress()'s output, then answer it using ONLY raw_search()'s output",
+          "minutes": 5
+        },
+        {
+          "step": "Print both answers side by side with a verdict line: which one actually found the fact",
+          "minutes": 4
+        }
+      ],
+      "done_looks_like": "Two functions reading the same 30-line log — compress() prints a short summary that quietly drops the planted fact, raw_search() finds it in one line — and you can point at the exact line in compress() where the detail got thrown away.",
+      "stretch_goal": "Swap your toy compress() for a real call to a model (Claude or GPT) asking it to summarize the same log, and see if a real LLM loses the same buried detail your heuristic did — that's the actual experiment the blog post is describing.",
+      "tools": [
+        "Python (stdlib only: re, json)",
+        "optional: anthropic or openai SDK for the stretch goal"
+      ]
+    }
   }
 ]

@@ -555,7 +555,40 @@ details[open] > summary::before {
     <details class="answers">
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> More than 3x faster (0.39s)</li><li><span class="quiz-q-num">2.</span> Gemini 4 Live Translate</li><li><span class="quiz-q-num">3.</span> Module-LWE (underlying ML-KEM/ML-DSA)</li><li><span class="quiz-q-num">4.</span> No — they say it does not present an immediate and widespread threat yet, but urge upgrading infrastructure ahead of time given how fast capabilities are evolving.</li><li><span class="quiz-q-num">5.</span> Up to $25M</li><li><span class="quiz-q-num">6.</span> Salesforce or SpaceX/Build (either answer counts)</li><li><span class="quiz-q-num">7.</span> Radical Ventures and Khosla Ventures</li><li><span class="quiz-q-num">8.</span> Compression-based memory systems lose task-relevant detail; agentic SQL-style search over the raw event log defers compression until query time and beats or matches specialized memory systems, with the advantage growing as the model gets smarter.</li><li><span class="quiz-q-num">9.</span> An executable shell script</li><li><span class="quiz-q-num">10.</span> It&#x27;s not production-ready and should only be used with trusted MCP servers.</li></ol>
-    </details><h3 class="section-label">Build idea</h3><p class="build-pending">Build idea lands at 11:30am</p></div>
+    </details><h3 class="section-label">Build idea</h3>
+    <div class="build-card">
+      <div class="build-head">
+        <span class="badge badge-category">paper-reimplementation</span>
+      </div>
+      <p class="build-pitch">Been quiet on these — here&#x27;s a quick one to jump back in with: pit a compressed summary against a raw-log grep on one planted fact, and watch compression actually lose it.</p>
+      <div class="build-field">
+        <h4>Why</h4>
+        <p>Riffs directly on today&#x27;s reading item &#x27;The Bitter Lesson for Agent Memory&#x27; — its claim is that compressing an agent&#x27;s event log into a summary loses task-relevant detail, while deferring compression and just searching the raw log at query time holds up better. You&#x27;ll build both sides in miniature and watch the summary actually drop the detail a dumb keyword search finds instantly.</p>
+      </div>
+      <div class="build-field">
+        <h4>Plan</h4>
+        <ol class="plan-list"><li><span class="plan-step">Write a synthetic event log: ~30 short one-line events (fake chat/tool-call log), with exactly one buried fact (e.g. a changed API key, a rescheduled time) planted once in the middle</span>
+            <span class="badge badge-mono">6 min</span></li><li><span class="plan-step">Write a tiny compress() that summarizes the log into 2-3 sentences (keep only &#x27;important-looking&#x27; lines by a simple heuristic, like longest lines or ones with certain keywords)</span>
+            <span class="badge badge-mono">6 min</span></li><li><span class="plan-step">Write a tiny raw_search(query) that just greps all 30 raw events for keywords — no summarization</span>
+            <span class="badge badge-mono">5 min</span></li><li><span class="plan-step">Ask one question whose answer is only in the buried fact; answer it using ONLY compress()&#x27;s output, then answer it using ONLY raw_search()&#x27;s output</span>
+            <span class="badge badge-mono">5 min</span></li><li><span class="plan-step">Print both answers side by side with a verdict line: which one actually found the fact</span>
+            <span class="badge badge-mono">4 min</span></li></ol>
+      </div>
+      <div class="build-field">
+        <h4>Done looks like</h4>
+        <p>Two functions reading the same 30-line log — compress() prints a short summary that quietly drops the planted fact, raw_search() finds it in one line — and you can point at the exact line in compress() where the detail got thrown away.</p>
+      </div>
+      
+        <div class="build-field">
+          <h4>Stretch goal</h4>
+          <p>Swap your toy compress() for a real call to a model (Claude or GPT) asking it to summarize the same log, and see if a real LLM loses the same buried detail your heuristic did — that&#x27;s the actual experiment the blog post is describing.</p>
+        </div>
+      
+        <div class="build-field">
+          <h4>Tools</h4>
+          <ul class="tools-list"><li>Python (stdlib only: re, json)</li><li>optional: anthropic or openai SDK for the stretch goal</li></ul>
+        </div>
+    </div></div>
   </section>
 
   
