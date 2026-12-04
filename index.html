@@ -462,8 +462,134 @@ details[open] > summary::before {
   </header>
 
   <section class="today">
-    <h2 class="day-heading">Thursday, December 3, 2026</h2>
-    <div class="day-content"><p class="day-intro">No reply yet on yesterday&#x27;s list — that&#x27;s fine, it&#x27;s purely optional and not tracked as a streak. Today draws mainly on TLDR AI&#x27;s Dec 3 morning edition and Latent Space&#x27;s AINews Dec 3 send; Tech Brew&#x27;s issue didn&#x27;t render in plaintext and its usual topic (the ongoing memory-chip shortage) has no fresh December angle, so it&#x27;s skipped today. Six items survived dedup against the last 7 days — no web-search gap-filling needed.</p><h3 class="section-label">Reading list</h3><ol class="reading-list">
+    <h2 class="day-heading">Friday, December 4, 2026</h2>
+    <div class="day-content"><p class="day-intro">No reply yet on yesterday&#x27;s list — that&#x27;s fine, it&#x27;s optional and not tracked as a streak. Today draws mainly on TLDR AI&#x27;s Dec 4 morning edition and Latent Space&#x27;s AINews Dec 4 send (its Baseten funding link included); Towards Data Science&#x27;s recent sends were mostly tutorials and project write-ups rather than news, so they didn&#x27;t contribute distinct items today. The post-quantum story has a new wrinkle (Cloudflare moving its own switch-over target to 2027), but it&#x27;s the same underlying story as yesterday&#x27;s lead item, so it&#x27;s excluded rather than re-run. Eight items survived dedup against the last 7 days — no web-search gap-filling needed.</p><h3 class="section-label">Reading list</h3><ol class="reading-list">
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence" target="_blank" rel="noopener">AWS&#x27;s honeypot network finds AI systems are the fastest-growing target for threat actors</a>
+            <span class="badge badge-mono">9 min</span>
+          </div>
+          <div class="item-source">AWS / TLDR AI</div>
+          <p class="item-why">AWS&#x27;s MadPot honeypot network recorded roughly 800% growth in exploit attempts against AI-system vulnerabilities between Q1 and Q3 2026, versus about 80% for other technologies. The median time for an exploit to reach a new AI sensor fell from 19.5 hours in 2024 to 107 minutes, and one agent attempted an autonomous intrusion in under 13 minutes. Inference servers, model gateways and MCP servers are the main targets — a concrete number behind the vague sense that &quot;agent security matters now.&quot;</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://www.anthropic.com/research/honeytokens" target="_blank" rel="noopener">Containing AI agents with honeytokens</a>
+            <span class="badge badge-mono">6 min</span>
+          </div>
+          <div class="item-source">Anthropic</div>
+          <p class="item-why">A direct, practical follow-on to the MadPot numbers above: honeytokens are small decoy pieces of data that entice an attacker (human or agent) into revealing itself when it reaches beyond its assigned scope. Anthropic frames this as one layer in a defense-in-depth stack, not a silver bullet — useful if you&#x27;re thinking about how to sandbox or monitor agents with real tool access.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://transformer-circuits.pub/2026/priorities-update/index.html" target="_blank" rel="noopener">Anthropic&#x27;s interpretability team shares a priorities update</a>
+            <span class="badge badge-mono">12 min</span>
+          </div>
+          <div class="item-source">Anthropic / Transformer Circuits</div>
+          <p class="item-why">The team&#x27;s focus has shifted substantially over the past year toward research likely to affect AI safety work in the near-to-medium term, plus work that characterizes model cognition at different levels of abstraction. Worth reading if you track where interpretability research is actually headed versus where it started — it&#x27;s explicit that priorities will keep moving as capabilities do.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/" target="_blank" rel="noopener">Cognition hits $78B, Baseten hits $30B — two AI-infra decacorn rounds in one day</a>
+            <span class="badge badge-mono">7 min</span><span class="badge badge-skip">skip ok</span>
+          </div>
+          <div class="item-source">TechCrunch / Latent Space AINews</div>
+          <p class="item-why">Cognition raised $3B+ at $78B, up from $48B just three months ago, saying its annualized revenue run rate grew from ~$900M to over $1.4B and daily merged Devin PRs rose 95%. Separately (same day), Baseten raised $3B at a $30B valuation across two tranches, with Canva, Coinbase, Datadog and HubSpot as named customers and &gt;400% net dollar retention. Two different companies, same story: agentic-coding and inference infrastructure revenue is compounding fast enough to justify tripling valuations in months.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://huggingface.co/blog/qwen4" target="_blank" rel="noopener">Qwen4-35B-A3B: a multimodal MoE built to run on-device</a>
+            <span class="badge badge-mono">9 min</span>
+          </div>
+          <div class="item-source">Hugging Face / TLDR AI</div>
+          <p class="item-why">256 routed experts, ~35B total parameters with only ~3.8B active per token, a 1M-token context window, and support for text/image/video input. The active-parameter count is the headline: it&#x27;s architected to be cheap enough to actually run locally while still being multimodal — the walkthrough covers how to run and fine-tune it.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://minimax.io/blog/m4" target="_blank" rel="noopener">MiniMax ships M4, a 2.74-trillion-parameter open multimodal model</a>
+            <span class="badge badge-mono">6 min</span><span class="badge badge-skip">skip ok</span>
+          </div>
+          <div class="item-source">MiniMax / TLDR AI</div>
+          <p class="item-why">Live now in MiniMax&#x27;s API and MiniMax Code at $0.80/$3.10 per million input/output tokens, with a 1M-token context window and reports of reduced HBM dependence versus comparable architectures. Open weights are reportedly coming later. Mostly a scale-and-pricing data point for the current open-weight race.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://www.wsj.com/tech/ai/deepseek-could-limit-its-most-powerful-models-citing-cyberattacks-7ba7c756" target="_blank" rel="noopener">DeepSeek says it may limit its most powerful models, citing cyberattack risk</a>
+            <span class="badge badge-mono">4 min</span><span class="badge badge-skip">skip ok</span>
+          </div>
+          <div class="item-source">WSJ / TLDR AI</div>
+          <p class="item-why">DeepSeek says it may hold back open-weight releases once a model&#x27;s risk profile meets or exceeds that of leading frontier models, while insisting it remains committed to open weights generally. Notable as one of the more safety-cautious open-weight statements from a Chinese lab, paired with this week&#x27;s broader AI-cyberattack headlines.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://blog.google/innovation-and-ai/technology/health/medgemma-2/" target="_blank" rel="noopener">Google introduces MedGemma 2</a>
+            <span class="badge badge-mono">3 min</span><span class="badge badge-skip">skip ok</span>
+          </div>
+          <div class="item-source">Google / TLDR AI</div>
+          <p class="item-why">An open model aimed at healthcare — Google says it improves diagnosis accuracy and streamlines medical data analysis. Short item, useful mainly as a marker of Google&#x27;s continued open-model push into vertical/regulated domains.</p>
+        </li></ol><h3 class="section-label">Recall quiz</h3><ol class="quiz-list">
+        <li class="quiz-q">
+          <p class="quiz-question">According to AWS&#x27;s MadPot data, how did exploit-attempt growth against AI systems (Q1→Q3 2026) compare to other technologies?</p>
+          <ul class="quiz-choices"><li>~800% for AI systems vs. ~80% for other tech</li><li>~200% for AI systems vs. ~50% for other tech</li><li>Roughly equal growth for both</li><li>AI systems actually saw a decline</li></ul>
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">What metric fell from 19.5 hours (2024) to 107 minutes in AWS&#x27;s honeypot data?</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">What is a honeytoken, as Anthropic describes it?</p>
+          <ul class="quiz-choices"><li>A decoy piece of data meant to entice and expose an attacker or overreaching agent</li><li>An encrypted API key rotation scheme</li><li>A rate limiter for model API calls</li><li>A compressed summary of an agent&#x27;s event log</li></ul>
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">How has Anthropic&#x27;s interpretability team&#x27;s focus shifted over the past year, per its priorities update?</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">Cognition&#x27;s new valuation, and what it was three months earlier, are:</p>
+          <ul class="quiz-choices"><li>$78B now, up from $48B</li><li>$48B now, up from $78B</li><li>$26B now, flat</li><li>$10B now, up from $5B</li></ul>
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">Name one of the named customers in Baseten&#x27;s $3B funding announcement.</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">Qwen4-35B-A3B&#x27;s architecture is best described as:</p>
+          <ul class="quiz-choices"><li>A multimodal MoE with 256 routed experts, ~35B total/~3.8B active params, 1M context</li><li>A dense 35B-parameter text-only transformer</li><li>A 3.8B total-parameter tiny model</li><li>A 1-trillion-parameter closed model</li></ul>
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">What are MiniMax M4&#x27;s total parameter count and context window?</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">Why is DeepSeek reportedly considering limiting releases of its most powerful models?</p>
+          <ul class="quiz-choices"><li>Citing cyberattack risk once capability meets/exceeds frontier levels</li><li>Running out of training compute</li><li>A regulatory ban from Chinese authorities</li><li>Running out of training data</li></ul>
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">What domain is Google&#x27;s MedGemma 2 designed for?</p>
+          
+        </li></ol>
+    <details class="answers">
+      <summary>🔒 Answers</summary>
+      <ol class="answer-list"><li><span class="quiz-q-num">1.</span> ~800% for AI systems vs. ~80% for other tech</li><li><span class="quiz-q-num">2.</span> The median time for an exploit to reach a newly deployed AI sensor/honeypot.</li><li><span class="quiz-q-num">3.</span> A decoy piece of data meant to entice and expose an attacker or overreaching agent</li><li><span class="quiz-q-num">4.</span> Toward research more likely to affect AI safety work in the near-to-medium term, and toward characterizing model cognition at different levels of abstraction.</li><li><span class="quiz-q-num">5.</span> $78B now, up from $48B</li><li><span class="quiz-q-num">6.</span> Any of: Canva, Coinbase, Datadog, HubSpot, Cognition.</li><li><span class="quiz-q-num">7.</span> A multimodal MoE with 256 routed experts, ~35B total/~3.8B active params, 1M context</li><li><span class="quiz-q-num">8.</span> 2.74 trillion total parameters, 1M-token context window.</li><li><span class="quiz-q-num">9.</span> Citing cyberattack risk once capability meets/exceeds frontier levels</li><li><span class="quiz-q-num">10.</span> Healthcare — improving diagnosis accuracy and medical data analysis.</li></ol>
+    </details><h3 class="section-label">Build idea</h3><p class="build-pending">Build idea lands at 11:30am</p></div>
+  </section>
+
+  
+    <details class="archive-root">
+      <summary>Archive</summary>
+      <div class="archive-tree">
+        <details class="year-entry">
+          <summary>2026</summary>
+          
+            <details class="month-entry">
+              <summary>November</summary>
+              
+                <details class="week-entry">
+                  <summary>Week of Nov 30 – Dec 6</summary>
+                  
+                    <details class="day-entry">
+                      <summary>Thu, Dec 3</summary>
+                      <div class="day-content"><p class="day-intro">No reply yet on yesterday&#x27;s list — that&#x27;s fine, it&#x27;s purely optional and not tracked as a streak. Today draws mainly on TLDR AI&#x27;s Dec 3 morning edition and Latent Space&#x27;s AINews Dec 3 send; Tech Brew&#x27;s issue didn&#x27;t render in plaintext and its usual topic (the ongoing memory-chip shortage) has no fresh December angle, so it&#x27;s skipped today. Six items survived dedup against the last 7 days — no web-search gap-filling needed.</p><h3 class="section-label">Reading list</h3><ol class="reading-list">
         <li class="item">
           <div class="item-head">
             <a class="item-title" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/" target="_blank" rel="noopener">Google ships Gemini 4 Live and Gemini 4 Live Translate</a>
@@ -589,21 +715,7 @@ details[open] > summary::before {
           <ul class="tools-list"><li>Python (stdlib only: re, json)</li><li>optional: anthropic or openai SDK for the stretch goal</li></ul>
         </div>
     </div></div>
-  </section>
-
-  
-    <details class="archive-root">
-      <summary>Archive</summary>
-      <div class="archive-tree">
-        <details class="year-entry">
-          <summary>2026</summary>
-          
-            <details class="month-entry">
-              <summary>November</summary>
-              
-                <details class="week-entry">
-                  <summary>Week of Nov 30 – Dec 6</summary>
-                  
+                    </details>
                     <details class="day-entry">
                       <summary>Wed, Dec 2</summary>
                       <div class="day-content"><p class="day-intro">No reply on yesterday&#x27;s list (none expected — that&#x27;s purely optional feedback, not tracked as a streak). Today leans heavily on TLDR AI&#x27;s Dec 2 morning edition and Latent Space&#x27;s AINews Dec 2 send, which both covered the same 24 hours of news from different angles — Amazon&#x27;s Ergo and Nvidia&#x27;s Nemotron 4 showed up in both, so they&#x27;re collapsed into single entries citing whichever had the sharper detail. Towards Data Science&#x27;s send was mostly tutorial-style content rather than news, so it didn&#x27;t contribute. No gap-filling via web search was needed — the newsletters alone cleared the five-item bar with room to spare.</p><h3 class="section-label">Reading list</h3><ol class="reading-list">

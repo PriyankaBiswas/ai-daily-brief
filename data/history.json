@@ -14829,5 +14829,150 @@
         "optional: anthropic or openai SDK for the stretch goal"
       ]
     }
+  },
+  {
+    "date": "2026-12-04",
+    "reading": {
+      "intro": "No reply yet on yesterday's list — that's fine, it's optional and not tracked as a streak. Today draws mainly on TLDR AI's Dec 4 morning edition and Latent Space's AINews Dec 4 send (its Baseten funding link included); Towards Data Science's recent sends were mostly tutorials and project write-ups rather than news, so they didn't contribute distinct items today. The post-quantum story has a new wrinkle (Cloudflare moving its own switch-over target to 2027), but it's the same underlying story as yesterday's lead item, so it's excluded rather than re-run. Eight items survived dedup against the last 7 days — no web-search gap-filling needed.",
+      "items": [
+        {
+          "title": "AWS's honeypot network finds AI systems are the fastest-growing target for threat actors",
+          "url": "https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence",
+          "source": "AWS / TLDR AI",
+          "why": "AWS's MadPot honeypot network recorded roughly 800% growth in exploit attempts against AI-system vulnerabilities between Q1 and Q3 2026, versus about 80% for other technologies. The median time for an exploit to reach a new AI sensor fell from 19.5 hours in 2024 to 107 minutes, and one agent attempted an autonomous intrusion in under 13 minutes. Inference servers, model gateways and MCP servers are the main targets — a concrete number behind the vague sense that \"agent security matters now.\"",
+          "minutes": 9,
+          "skip_ok": false
+        },
+        {
+          "title": "Containing AI agents with honeytokens",
+          "url": "https://www.anthropic.com/research/honeytokens",
+          "source": "Anthropic",
+          "why": "A direct, practical follow-on to the MadPot numbers above: honeytokens are small decoy pieces of data that entice an attacker (human or agent) into revealing itself when it reaches beyond its assigned scope. Anthropic frames this as one layer in a defense-in-depth stack, not a silver bullet — useful if you're thinking about how to sandbox or monitor agents with real tool access.",
+          "minutes": 6,
+          "skip_ok": false
+        },
+        {
+          "title": "Anthropic's interpretability team shares a priorities update",
+          "url": "https://transformer-circuits.pub/2026/priorities-update/index.html",
+          "source": "Anthropic / Transformer Circuits",
+          "why": "The team's focus has shifted substantially over the past year toward research likely to affect AI safety work in the near-to-medium term, plus work that characterizes model cognition at different levels of abstraction. Worth reading if you track where interpretability research is actually headed versus where it started — it's explicit that priorities will keep moving as capabilities do.",
+          "minutes": 12,
+          "skip_ok": false
+        },
+        {
+          "title": "Cognition hits $78B, Baseten hits $30B — two AI-infra decacorn rounds in one day",
+          "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+          "source": "TechCrunch / Latent Space AINews",
+          "why": "Cognition raised $3B+ at $78B, up from $48B just three months ago, saying its annualized revenue run rate grew from ~$900M to over $1.4B and daily merged Devin PRs rose 95%. Separately (same day), Baseten raised $3B at a $30B valuation across two tranches, with Canva, Coinbase, Datadog and HubSpot as named customers and >400% net dollar retention. Two different companies, same story: agentic-coding and inference infrastructure revenue is compounding fast enough to justify tripling valuations in months.",
+          "minutes": 7,
+          "skip_ok": true
+        },
+        {
+          "title": "Qwen4-35B-A3B: a multimodal MoE built to run on-device",
+          "url": "https://huggingface.co/blog/qwen4",
+          "source": "Hugging Face / TLDR AI",
+          "why": "256 routed experts, ~35B total parameters with only ~3.8B active per token, a 1M-token context window, and support for text/image/video input. The active-parameter count is the headline: it's architected to be cheap enough to actually run locally while still being multimodal — the walkthrough covers how to run and fine-tune it.",
+          "minutes": 9,
+          "skip_ok": false
+        },
+        {
+          "title": "MiniMax ships M4, a 2.74-trillion-parameter open multimodal model",
+          "url": "https://minimax.io/blog/m4",
+          "source": "MiniMax / TLDR AI",
+          "why": "Live now in MiniMax's API and MiniMax Code at $0.80/$3.10 per million input/output tokens, with a 1M-token context window and reports of reduced HBM dependence versus comparable architectures. Open weights are reportedly coming later. Mostly a scale-and-pricing data point for the current open-weight race.",
+          "minutes": 6,
+          "skip_ok": true
+        },
+        {
+          "title": "DeepSeek says it may limit its most powerful models, citing cyberattack risk",
+          "url": "https://www.wsj.com/tech/ai/deepseek-could-limit-its-most-powerful-models-citing-cyberattacks-7ba7c756",
+          "source": "WSJ / TLDR AI",
+          "why": "DeepSeek says it may hold back open-weight releases once a model's risk profile meets or exceeds that of leading frontier models, while insisting it remains committed to open weights generally. Notable as one of the more safety-cautious open-weight statements from a Chinese lab, paired with this week's broader AI-cyberattack headlines.",
+          "minutes": 4,
+          "skip_ok": true
+        },
+        {
+          "title": "Google introduces MedGemma 2",
+          "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+          "source": "Google / TLDR AI",
+          "why": "An open model aimed at healthcare — Google says it improves diagnosis accuracy and streamlines medical data analysis. Short item, useful mainly as a marker of Google's continued open-model push into vertical/regulated domains.",
+          "minutes": 3,
+          "skip_ok": true
+        }
+      ],
+      "quiz": [
+        {
+          "q": "According to AWS's MadPot data, how did exploit-attempt growth against AI systems (Q1→Q3 2026) compare to other technologies?",
+          "choices": [
+            "~800% for AI systems vs. ~80% for other tech",
+            "~200% for AI systems vs. ~50% for other tech",
+            "Roughly equal growth for both",
+            "AI systems actually saw a decline"
+          ],
+          "a": "~800% for AI systems vs. ~80% for other tech"
+        },
+        {
+          "q": "What metric fell from 19.5 hours (2024) to 107 minutes in AWS's honeypot data?",
+          "a": "The median time for an exploit to reach a newly deployed AI sensor/honeypot."
+        },
+        {
+          "q": "What is a honeytoken, as Anthropic describes it?",
+          "choices": [
+            "A decoy piece of data meant to entice and expose an attacker or overreaching agent",
+            "An encrypted API key rotation scheme",
+            "A rate limiter for model API calls",
+            "A compressed summary of an agent's event log"
+          ],
+          "a": "A decoy piece of data meant to entice and expose an attacker or overreaching agent"
+        },
+        {
+          "q": "How has Anthropic's interpretability team's focus shifted over the past year, per its priorities update?",
+          "a": "Toward research more likely to affect AI safety work in the near-to-medium term, and toward characterizing model cognition at different levels of abstraction."
+        },
+        {
+          "q": "Cognition's new valuation, and what it was three months earlier, are:",
+          "choices": [
+            "$78B now, up from $48B",
+            "$48B now, up from $78B",
+            "$26B now, flat",
+            "$10B now, up from $5B"
+          ],
+          "a": "$78B now, up from $48B"
+        },
+        {
+          "q": "Name one of the named customers in Baseten's $3B funding announcement.",
+          "a": "Any of: Canva, Coinbase, Datadog, HubSpot, Cognition."
+        },
+        {
+          "q": "Qwen4-35B-A3B's architecture is best described as:",
+          "choices": [
+            "A multimodal MoE with 256 routed experts, ~35B total/~3.8B active params, 1M context",
+            "A dense 35B-parameter text-only transformer",
+            "A 3.8B total-parameter tiny model",
+            "A 1-trillion-parameter closed model"
+          ],
+          "a": "A multimodal MoE with 256 routed experts, ~35B total/~3.8B active params, 1M context"
+        },
+        {
+          "q": "What are MiniMax M4's total parameter count and context window?",
+          "a": "2.74 trillion total parameters, 1M-token context window."
+        },
+        {
+          "q": "Why is DeepSeek reportedly considering limiting releases of its most powerful models?",
+          "choices": [
+            "Citing cyberattack risk once capability meets/exceeds frontier levels",
+            "Running out of training compute",
+            "A regulatory ban from Chinese authorities",
+            "Running out of training data"
+          ],
+          "a": "Citing cyberattack risk once capability meets/exceeds frontier levels"
+        },
+        {
+          "q": "What domain is Google's MedGemma 2 designed for?",
+          "a": "Healthcare — improving diagnosis accuracy and medical data analysis."
+        }
+      ]
+    },
+    "build": null
   }
 ]
