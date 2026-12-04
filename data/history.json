@@ -14973,6 +14973,36 @@
         }
       ]
     },
-    "build": null
+    "build": {
+      "pitch": "Been quiet on these — here's a quick one to jump back in with: fire the same gnarly prompt at today's two new open-weight model drops and see which one actually gets it.",
+      "category": "API-exploration",
+      "why": "Riffs on two of today's items — Qwen4-35B-A3B (a multimodal MoE sized to run on-device) and MiniMax M4 (a 2.74T-parameter open multimodal model). Reading about a model release tells you its spec sheet; sending it one real prompt tells you how it actually behaves. A quick side-by-side is the fastest way to build intuition for the speed/quality tradeoff between a small on-device MoE and a giant open model.",
+      "plan": [
+        {
+          "step": "Pick a host that serves both models with no local setup (OpenRouter typically has same-day API access to new open releases) and grab or reuse an API key",
+          "minutes": 5
+        },
+        {
+          "step": "Write one test prompt that's slightly tricky — a short multi-step word problem or a small coding task with an obvious edge case",
+          "minutes": 5
+        },
+        {
+          "step": "Send that exact prompt to Qwen4-35B-A3B and to MiniMax M4 via the API — two calls, same params",
+          "minutes": 8
+        },
+        {
+          "step": "Read both outputs side by side and note which got the edge case right, and which felt faster",
+          "minutes": 7
+        }
+      ],
+      "done_looks_like": "Two raw model responses saved side by side against the same prompt, plus one sentence on which you'd reach for first next time and why.",
+      "stretch_goal": "Add a third call to a model you already use often as a baseline, or re-run the same prompt at temperature 0 to check whether either model is inconsistent across runs.",
+      "tools": [
+        "OpenRouter API (or Together/Groq, whichever already has a key)",
+        "Qwen4-35B-A3B",
+        "MiniMax M4",
+        "curl or Python requests"
+      ]
+    }
   }
 ]

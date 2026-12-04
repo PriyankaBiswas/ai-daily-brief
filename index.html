@@ -571,7 +571,39 @@ details[open] > summary::before {
     <details class="answers">
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> ~800% for AI systems vs. ~80% for other tech</li><li><span class="quiz-q-num">2.</span> The median time for an exploit to reach a newly deployed AI sensor/honeypot.</li><li><span class="quiz-q-num">3.</span> A decoy piece of data meant to entice and expose an attacker or overreaching agent</li><li><span class="quiz-q-num">4.</span> Toward research more likely to affect AI safety work in the near-to-medium term, and toward characterizing model cognition at different levels of abstraction.</li><li><span class="quiz-q-num">5.</span> $78B now, up from $48B</li><li><span class="quiz-q-num">6.</span> Any of: Canva, Coinbase, Datadog, HubSpot, Cognition.</li><li><span class="quiz-q-num">7.</span> A multimodal MoE with 256 routed experts, ~35B total/~3.8B active params, 1M context</li><li><span class="quiz-q-num">8.</span> 2.74 trillion total parameters, 1M-token context window.</li><li><span class="quiz-q-num">9.</span> Citing cyberattack risk once capability meets/exceeds frontier levels</li><li><span class="quiz-q-num">10.</span> Healthcare — improving diagnosis accuracy and medical data analysis.</li></ol>
-    </details><h3 class="section-label">Build idea</h3><p class="build-pending">Build idea lands at 11:30am</p></div>
+    </details><h3 class="section-label">Build idea</h3>
+    <div class="build-card">
+      <div class="build-head">
+        <span class="badge badge-category">API-exploration</span>
+      </div>
+      <p class="build-pitch">Been quiet on these — here&#x27;s a quick one to jump back in with: fire the same gnarly prompt at today&#x27;s two new open-weight model drops and see which one actually gets it.</p>
+      <div class="build-field">
+        <h4>Why</h4>
+        <p>Riffs on two of today&#x27;s items — Qwen4-35B-A3B (a multimodal MoE sized to run on-device) and MiniMax M4 (a 2.74T-parameter open multimodal model). Reading about a model release tells you its spec sheet; sending it one real prompt tells you how it actually behaves. A quick side-by-side is the fastest way to build intuition for the speed/quality tradeoff between a small on-device MoE and a giant open model.</p>
+      </div>
+      <div class="build-field">
+        <h4>Plan</h4>
+        <ol class="plan-list"><li><span class="plan-step">Pick a host that serves both models with no local setup (OpenRouter typically has same-day API access to new open releases) and grab or reuse an API key</span>
+            <span class="badge badge-mono">5 min</span></li><li><span class="plan-step">Write one test prompt that&#x27;s slightly tricky — a short multi-step word problem or a small coding task with an obvious edge case</span>
+            <span class="badge badge-mono">5 min</span></li><li><span class="plan-step">Send that exact prompt to Qwen4-35B-A3B and to MiniMax M4 via the API — two calls, same params</span>
+            <span class="badge badge-mono">8 min</span></li><li><span class="plan-step">Read both outputs side by side and note which got the edge case right, and which felt faster</span>
+            <span class="badge badge-mono">7 min</span></li></ol>
+      </div>
+      <div class="build-field">
+        <h4>Done looks like</h4>
+        <p>Two raw model responses saved side by side against the same prompt, plus one sentence on which you&#x27;d reach for first next time and why.</p>
+      </div>
+      
+        <div class="build-field">
+          <h4>Stretch goal</h4>
+          <p>Add a third call to a model you already use often as a baseline, or re-run the same prompt at temperature 0 to check whether either model is inconsistent across runs.</p>
+        </div>
+      
+        <div class="build-field">
+          <h4>Tools</h4>
+          <ul class="tools-list"><li>OpenRouter API (or Together/Groq, whichever already has a key)</li><li>Qwen4-35B-A3B</li><li>MiniMax M4</li><li>curl or Python requests</li></ul>
+        </div>
+    </div></div>
   </section>
 
   
