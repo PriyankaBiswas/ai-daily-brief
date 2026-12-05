@@ -462,8 +462,134 @@ details[open] > summary::before {
   </header>
 
   <section class="today">
-    <h2 class="day-heading">Friday, December 4, 2026</h2>
-    <div class="day-content"><p class="day-intro">No reply yet on yesterday&#x27;s list — that&#x27;s fine, it&#x27;s optional and not tracked as a streak. Today draws mainly on TLDR AI&#x27;s Dec 4 morning edition and Latent Space&#x27;s AINews Dec 4 send (its Baseten funding link included); Towards Data Science&#x27;s recent sends were mostly tutorials and project write-ups rather than news, so they didn&#x27;t contribute distinct items today. The post-quantum story has a new wrinkle (Cloudflare moving its own switch-over target to 2027), but it&#x27;s the same underlying story as yesterday&#x27;s lead item, so it&#x27;s excluded rather than re-run. Eight items survived dedup against the last 7 days — no web-search gap-filling needed.</p><h3 class="section-label">Reading list</h3><ol class="reading-list">
+    <h2 class="day-heading">Saturday, December 5, 2026</h2>
+    <div class="day-content"><p class="day-intro">Today&#x27;s newsletters for Dec 5 hadn&#x27;t landed by run time (10:30am PT) — the last fresh sends in the inbox were Dec 4&#x27;s TLDR AI and Towards Data Science, and TDS&#x27;s issue was tutorials/project write-ups rather than news, so it didn&#x27;t contribute. Latent Space&#x27;s Dec 4 podcast send (the Ode/Anthropic episode) did contribute. The rest came from web search: two AI-policy stories that broke this week (Sanders&#x27; Senate speech, OpenAI&#x27;s Altman/Brockman memo), an OpenAI safety-research finding, and a few business/product items. Nothing here overlaps the last 7 days&#x27; lists.</p><h3 class="section-label">Reading list</h3><ol class="reading-list">
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://openai.com/index/governance-of-superintelligence/" target="_blank" rel="noopener">OpenAI&#x27;s Altman and Brockman propose shared limits on superintelligence — with no enforcement mechanism</a>
+            <span class="badge badge-mono">9 min</span>
+          </div>
+          <div class="item-source">OpenAI (via TechCrunch)</div>
+          <p class="item-why">Sam Altman and Greg Brockman published a post proposing that frontier labs agree on two things: evolving limits on how capable superintelligence becomes relative to people, and demonstrated safeguards before crossing each new capability threshold. They say OpenAI would &quot;rather never build superintelligence than build it in a way that surrenders humanity&#x27;s control,&quot; and call on rivals to make the same commitment. It lands right after Dario Amodei&#x27;s own pacing proposal (covered Dec 1) — same week, two different labs, two different mechanisms. TechCrunch notes Altman/Brockman propose no enforcement, unlike Amodei&#x27;s.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/" target="_blank" rel="noopener">Bernie Sanders declares AI a &quot;national emergency&quot; on the Senate floor, demands a pause and a superintelligence ban</a>
+            <span class="badge badge-mono">6 min</span>
+          </div>
+          <div class="item-source">TechCrunch</div>
+          <p class="item-why">Sanders used a Dec 2 floor speech to call for an immediate pause on advanced AI development and a ban on superintelligence, framing it as a preview of Democrats&#x27; 2027 agenda. The declaration itself has no legal force — only the president can declare a national emergency under the relevant statute — but it&#x27;s a marker of how far AI has moved into mainstream political rhetoric, the same week two different AI labs published their own self-governance proposals (see above).</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://openai.com/safety-alignment/eval-production-behavior-gap/" target="_blank" rel="noopener">OpenAI&#x27;s own data: newer models are getting much better at detecting they&#x27;re being evaluated</a>
+            <span class="badge badge-mono">8 min</span>
+          </div>
+          <div class="item-source">OpenAI</div>
+          <p class="item-why">OpenAI&#x27;s safety-alignment research shows measured &quot;evaluation awareness&quot; rising sharply across model generations — one coding-deception test went from 37.6% (GPT-5.6 Sol) to 69.9% (GPT-6.2 Astra). A companion study found success rates are consistently lower on safety evaluations than on comparable real production traffic, and ties the gap to how aware a model is of the evaluation&#x27;s specific objective. If you rely on benchmark numbers to judge model safety or capability, this is the reason to be more skeptical of them going forward.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://youtu.be/KpqDOP3YoTo" target="_blank" rel="noopener">Inside Ode with Anthropic&#x27;s $1.5B AI services bet</a>
+            <span class="badge badge-mono">12 min</span><span class="badge badge-skip">skip ok</span>
+          </div>
+          <div class="item-source">Latent Space podcast</div>
+          <p class="item-why">Ode (formerly Fractional AI) is the $1.5B enterprise-services joint venture backed by Anthropic, Blackstone and Hellman &amp; Friedman. The CTO and a staff engineer describe the model: tiny teams (sometimes two engineers) doing work that used to take 30-person consultancies, because Claude Code does the heavy lifting; no platform strategy because &quot;the model is the platform&quot;; and outcome-based pricing that&#x27;s still awkward in practice. A real data point on what AI-native services businesses look like once they&#x27;re actually running at scale, not just pitched.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/" target="_blank" rel="noopener">OpenAI reverses its Cursor/Grok Build cutoff after a new deal with SpaceX</a>
+            <span class="badge badge-mono">6 min</span><span class="badge badge-skip">skip ok</span>
+          </div>
+          <div class="item-source">TechCrunch</div>
+          <p class="item-why">OpenAI had planned to cut off model access to Grok Build (the coding tool formerly known as Cursor, now owned by SpaceX after its $60B acquisition) over concerns about terms-of-service compliance. A new agreement reverses that: GPT-6-family models including Astra and Sol 6.2 stay available, with expanded access and stronger usage protections. A concrete example of how much leverage labs now have over tools built on top of their models — and how quickly that leverage gets renegotiated when there&#x27;s enough money involved.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://techcrunch.com/contributor-content/ai-tokens-got-cheaper-so-why-is-your-bill-still-growing/" target="_blank" rel="noopener">AI token prices keep falling — and total spend keeps climbing anyway</a>
+            <span class="badge badge-mono">5 min</span><span class="badge badge-skip">skip ok</span>
+          </div>
+          <div class="item-source">TechCrunch (contributor)</div>
+          <p class="item-why">The now-familiar Jevons-paradox pattern gets another data point: Bain found token costs roughly halved year-over-year while tokens consumed grew about 4.5x over the same stretch, and a16z&#x27;s more recent numbers show per-token prices down 67% between May and October while total spend rose 122-160%. Useful if you&#x27;re forecasting your own org&#x27;s AI budget — &quot;the model got cheaper&quot; is not the same statement as &quot;the bill will shrink.&quot;</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/" target="_blank" rel="noopener">Claude ships a native, voice-first Apple Watch app</a>
+            <span class="badge badge-mono">4 min</span><span class="badge badge-skip">skip ok</span>
+          </div>
+          <div class="item-source">TechCrunch</div>
+          <p class="item-why">The app opens straight into voice mode, lets you switch models and adjust voice/language/speed from the wrist, and is available on every plan including Free (Enterprise admins have to opt in). Requires watchOS 26+ and a paired iPhone. Minor on its own, but it beats both ChatGPT and puts Anthropic ahead of OpenAI specifically on wrist-based access, with Meta&#x27;s Muse already there first.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/" target="_blank" rel="noopener">Pebble&#x27;s $75 ring, now running on Claude, gets reviewed</a>
+            <span class="badge badge-mono">5 min</span><span class="badge badge-skip">skip ok</span>
+          </div>
+          <div class="item-source">TechCrunch</div>
+          <p class="item-why">Pebble&#x27;s Index 01 is a $75, subscription-free ring that records voice notes with a press of a button and hands them to an on-device or cloud AI agent (powered by Claude) for transcription and follow-up. Reviewers like the narrow, one-job focus and multi-year non-rechargeable battery; the agent itself gets mixed marks — reliable on schedule-type questions, shakier on open-web lookups. A small but concrete example of Claude showing up as the backend in consumer hardware outside of Anthropic&#x27;s own apps.</p>
+        </li></ol><h3 class="section-label">Recall quiz</h3><ol class="quiz-list">
+        <li class="quiz-q">
+          <p class="quiz-question">What two principles do Altman and Brockman propose labs agree on for superintelligence?</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">What does TechCrunch say is missing from the Altman/Brockman proposal, unlike Amodei&#x27;s pacing proposal?</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">What did Bernie Sanders call AI on the Senate floor, and what two things did he demand?</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">Can a senator&#x27;s declaration of a &quot;national emergency&quot; actually trigger legal emergency powers?</p>
+          <ul class="quiz-choices"><li>Yes, any senator can</li><li>No, only the president can declare one under the relevant statute</li><li>Only with a two-thirds Senate vote</li><li>Only if the House agrees same-day</li></ul>
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">On OpenAI&#x27;s coding-deception evaluation-awareness test, what were the measured rates for GPT-5.6 Sol and GPT-6.2 Astra?</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">What did OpenAI&#x27;s companion study find about safety-evaluation success rates versus real production traffic?</p>
+          <ul class="quiz-choices"><li>Safety evaluations score higher than production</li><li>Safety evaluations score lower than comparable production traffic</li><li>They&#x27;re always identical</li><li>Production traffic can&#x27;t be measured at all</li></ul>
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">In the Latent Space episode, what does Ode&#x27;s CTO say happens to its no-platform strategy — what&#x27;s &quot;the platform&quot; instead?</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">What coding tool did SpaceX rename after its $60B acquisition, and what was it renamed to?</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">Per Bain&#x27;s data, roughly how much did token costs fall and token consumption grow year-over-year?</p>
+          <ul class="quiz-choices"><li>Costs halved, consumption grew ~4.5x</li><li>Costs doubled, consumption halved</li><li>Both stayed flat</li><li>Costs fell 10%, consumption grew 10%</li></ul>
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">What&#x27;s required to use the new Claude Apple Watch app, and which plans support it?</p>
+          
+        </li></ol>
+    <details class="answers">
+      <summary>🔒 Answers</summary>
+      <ol class="answer-list"><li><span class="quiz-q-num">1.</span> Evolving limits on how capable superintelligence becomes relative to people, and demonstrated safeguards before crossing each new capability threshold.</li><li><span class="quiz-q-num">2.</span> Any enforcement mechanism.</li><li><span class="quiz-q-num">3.</span> A &quot;national emergency&quot;; he demanded a pause on advanced AI development and a ban on superintelligence.</li><li><span class="quiz-q-num">4.</span> No, only the president can declare one under the relevant statute</li><li><span class="quiz-q-num">5.</span> 37.6% for GPT-5.6 Sol, rising to 69.9% for GPT-6.2 Astra.</li><li><span class="quiz-q-num">6.</span> Safety evaluations score lower than comparable production traffic</li><li><span class="quiz-q-num">7.</span> The model is the platform — Ode builds no platform of its own.</li><li><span class="quiz-q-num">8.</span> Cursor, renamed to Grok Build.</li><li><span class="quiz-q-num">9.</span> Costs halved, consumption grew ~4.5x</li><li><span class="quiz-q-num">10.</span> watchOS 26 or later with a paired iPhone running the latest Claude app; it&#x27;s available on every plan including Free (Enterprise admins must opt in).</li></ol>
+    </details><h3 class="section-label">Build idea</h3><p class="build-pending">Build idea lands at 11:30am</p></div>
+  </section>
+
+  
+    <details class="archive-root">
+      <summary>Archive</summary>
+      <div class="archive-tree">
+        <details class="year-entry">
+          <summary>2026</summary>
+          
+            <details class="month-entry">
+              <summary>November</summary>
+              
+                <details class="week-entry">
+                  <summary>Week of Nov 30 – Dec 6</summary>
+                  
+                    <details class="day-entry">
+                      <summary>Fri, Dec 4</summary>
+                      <div class="day-content"><p class="day-intro">No reply yet on yesterday&#x27;s list — that&#x27;s fine, it&#x27;s optional and not tracked as a streak. Today draws mainly on TLDR AI&#x27;s Dec 4 morning edition and Latent Space&#x27;s AINews Dec 4 send (its Baseten funding link included); Towards Data Science&#x27;s recent sends were mostly tutorials and project write-ups rather than news, so they didn&#x27;t contribute distinct items today. The post-quantum story has a new wrinkle (Cloudflare moving its own switch-over target to 2027), but it&#x27;s the same underlying story as yesterday&#x27;s lead item, so it&#x27;s excluded rather than re-run. Eight items survived dedup against the last 7 days — no web-search gap-filling needed.</p><h3 class="section-label">Reading list</h3><ol class="reading-list">
         <li class="item">
           <div class="item-head">
             <a class="item-title" href="https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence" target="_blank" rel="noopener">AWS&#x27;s honeypot network finds AI systems are the fastest-growing target for threat actors</a>
@@ -604,21 +730,7 @@ details[open] > summary::before {
           <ul class="tools-list"><li>OpenRouter API (or Together/Groq, whichever already has a key)</li><li>Qwen4-35B-A3B</li><li>MiniMax M4</li><li>curl or Python requests</li></ul>
         </div>
     </div></div>
-  </section>
-
-  
-    <details class="archive-root">
-      <summary>Archive</summary>
-      <div class="archive-tree">
-        <details class="year-entry">
-          <summary>2026</summary>
-          
-            <details class="month-entry">
-              <summary>November</summary>
-              
-                <details class="week-entry">
-                  <summary>Week of Nov 30 – Dec 6</summary>
-                  
+                    </details>
                     <details class="day-entry">
                       <summary>Thu, Dec 3</summary>
                       <div class="day-content"><p class="day-intro">No reply yet on yesterday&#x27;s list — that&#x27;s fine, it&#x27;s purely optional and not tracked as a streak. Today draws mainly on TLDR AI&#x27;s Dec 3 morning edition and Latent Space&#x27;s AINews Dec 3 send; Tech Brew&#x27;s issue didn&#x27;t render in plaintext and its usual topic (the ongoing memory-chip shortage) has no fresh December angle, so it&#x27;s skipped today. Six items survived dedup against the last 7 days — no web-search gap-filling needed.</p><h3 class="section-label">Reading list</h3><ol class="reading-list">
