@@ -571,7 +571,38 @@ details[open] > summary::before {
     <details class="answers">
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> Evolving limits on how capable superintelligence becomes relative to people, and demonstrated safeguards before crossing each new capability threshold.</li><li><span class="quiz-q-num">2.</span> Any enforcement mechanism.</li><li><span class="quiz-q-num">3.</span> A &quot;national emergency&quot;; he demanded a pause on advanced AI development and a ban on superintelligence.</li><li><span class="quiz-q-num">4.</span> No, only the president can declare one under the relevant statute</li><li><span class="quiz-q-num">5.</span> 37.6% for GPT-5.6 Sol, rising to 69.9% for GPT-6.2 Astra.</li><li><span class="quiz-q-num">6.</span> Safety evaluations score lower than comparable production traffic</li><li><span class="quiz-q-num">7.</span> The model is the platform — Ode builds no platform of its own.</li><li><span class="quiz-q-num">8.</span> Cursor, renamed to Grok Build.</li><li><span class="quiz-q-num">9.</span> Costs halved, consumption grew ~4.5x</li><li><span class="quiz-q-num">10.</span> watchOS 26 or later with a paired iPhone running the latest Claude app; it&#x27;s available on every plan including Free (Enterprise admins must opt in).</li></ol>
-    </details><h3 class="section-label">Build idea</h3><p class="build-pending">Build idea lands at 11:30am</p></div>
+    </details><h3 class="section-label">Build idea</h3>
+    <div class="build-card">
+      <div class="build-head">
+        <span class="badge badge-category">UI-for-AI</span>
+      </div>
+      <p class="build-pitch">Been quiet on these — here&#x27;s a quick one to jump back in with: build a one-sentence AI ‘watch face,’ no chat window allowed.</p>
+      <div class="build-field">
+        <h4>Why</h4>
+        <p>Today&#x27;s reading covers Claude&#x27;s new voice-first Apple Watch app and the Pebble ring now running on Claude — both are glanceable, screen-constrained surfaces with zero chat UI. This is a 25-minute version of that same constraint: force an LLM&#x27;s answer into one short sentence that has to fit inside a tiny circular face, no scrolling, no history.</p>
+      </div>
+      <div class="build-field">
+        <h4>Plan</h4>
+        <ol class="plan-list"><li><span class="plan-step">Pick one of today&#x27;s headlines (the Watch app or the Pebble ring both work well) and call the Claude API asking for a single punchy sentence, max ~12 words, summarizing it — or just hardcode a sentence if you&#x27;d rather skip touching API keys today</span>
+            <span class="badge badge-mono">8 min</span></li><li><span class="plan-step">Build a one-file index.html: a centered circular div styled like a watch or ring face — dark background, big centered text, nothing else on the page</span>
+            <span class="badge badge-mono">10 min</span></li><li><span class="plan-step">Drop the sentence into the circle, open it in a browser, and resize the font until it reads clean at a glance from across the room</span>
+            <span class="badge badge-mono">7 min</span></li></ol>
+      </div>
+      <div class="build-field">
+        <h4>Done looks like</h4>
+        <p>One HTML file that, opened in a browser, shows a single short AI-generated sentence inside a circular watch-face mockup — nothing else on screen.</p>
+      </div>
+      
+        <div class="build-field">
+          <h4>Stretch goal</h4>
+          <p>Wire in the Web Speech API so tapping the circle lets you ask a question out loud, and the spoken answer replaces the sentence — a 10-second voice-first loop.</p>
+        </div>
+      
+        <div class="build-field">
+          <h4>Tools</h4>
+          <ul class="tools-list"><li>Anthropic Claude API (claude-haiku-5-5)</li><li>HTML/CSS</li><li>Web Speech API (stretch)</li></ul>
+        </div>
+    </div></div>
   </section>
 
   

@@ -15136,6 +15136,31 @@
         }
       ]
     },
-    "build": null
+    "build": {
+      "pitch": "Been quiet on these — here's a quick one to jump back in with: build a one-sentence AI ‘watch face,’ no chat window allowed.",
+      "category": "UI-for-AI",
+      "why": "Today's reading covers Claude's new voice-first Apple Watch app and the Pebble ring now running on Claude — both are glanceable, screen-constrained surfaces with zero chat UI. This is a 25-minute version of that same constraint: force an LLM's answer into one short sentence that has to fit inside a tiny circular face, no scrolling, no history.",
+      "plan": [
+        {
+          "step": "Pick one of today's headlines (the Watch app or the Pebble ring both work well) and call the Claude API asking for a single punchy sentence, max ~12 words, summarizing it — or just hardcode a sentence if you'd rather skip touching API keys today",
+          "minutes": 8
+        },
+        {
+          "step": "Build a one-file index.html: a centered circular div styled like a watch or ring face — dark background, big centered text, nothing else on the page",
+          "minutes": 10
+        },
+        {
+          "step": "Drop the sentence into the circle, open it in a browser, and resize the font until it reads clean at a glance from across the room",
+          "minutes": 7
+        }
+      ],
+      "done_looks_like": "One HTML file that, opened in a browser, shows a single short AI-generated sentence inside a circular watch-face mockup — nothing else on screen.",
+      "stretch_goal": "Wire in the Web Speech API so tapping the circle lets you ask a question out loud, and the spoken answer replaces the sentence — a 10-second voice-first loop.",
+      "tools": [
+        "Anthropic Claude API (claude-haiku-5-5)",
+        "HTML/CSS",
+        "Web Speech API (stretch)"
+      ]
+    }
   }
 ]
