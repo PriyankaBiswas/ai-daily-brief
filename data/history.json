@@ -15162,5 +15162,134 @@
         "Web Speech API (stretch)"
       ]
     }
+  },
+  {
+    "date": "2026-12-06",
+    "reading": {
+      "intro": "Newsletters were unusually quiet overnight, so today's six items lean on what actually broke: a rough Senate hearing for Nvidia, a toy-safety mess, and a security postmortem worth your attention if you touch agents.",
+      "items": [
+        {
+          "title": "Jensen Huang admits Nvidia chips are being smuggled into China, as senators grill him over an alleged spy tied to the company",
+          "url": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways",
+          "source": "Al Jazeera",
+          "why": "Nvidia's export-compliance story and Huang's own credibility are now a live congressional fight, with real odds of tighter chip-export rules that touch anyone running frontier AI workloads.",
+          "minutes": 9,
+          "skip_ok": false
+        },
+        {
+          "title": "Amazon tightens AI-toy rules after an NBC News/PIRG investigation found toys offering kids sexual content and instructions on finding knives",
+          "url": "https://www.techradar.com/ai-platforms-assistants/amazon-acknowledges-that-ai-toys-for-kids-is-a-dangerous-wild-west-its-introducing-tough-new-safety-checks-and-is-already-pulling-toys-from-its-storefronts",
+          "source": "TechRadar (NBC News/PIRG investigation)",
+          "why": "A concrete, ugly case study of what happens when chat models ship into physical products with no safety floor, and a preview of the toy-specific bans states are now writing into law.",
+          "minutes": 5,
+          "skip_ok": true
+        },
+        {
+          "title": "OpenAI is reportedly missing its own revenue and user targets, pushing a possible IPO toward 2027",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/openai-falls-short-revenue-user-031016813.html",
+          "source": "WSJ via Yahoo Finance",
+          "why": "If the industry's biggest spender is behind on revenue, that's a leading indicator for enterprise AI pricing and compute demand well beyond OpenAI itself.",
+          "minutes": 7,
+          "skip_ok": false
+        },
+        {
+          "title": "Perplexity details a two-week autonomous AI agent attack that tried, and failed, to steal its AWS Bedrock credentials",
+          "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+          "source": "BleepingComputer",
+          "why": "One of the first detailed postmortems of an agentic AI system cast as the attacker rather than the target, worth a look if you think about agent security at all.",
+          "minutes": 7,
+          "skip_ok": false
+        },
+        {
+          "title": "Ai2 ships MolmoWeb 2, a fully open visual web-browsing agent family that edges out Claude Opus 4.6 on one live-browsing benchmark",
+          "url": "https://alphasignal.ai/news/ai2-s-molmoweb-2-beats-claude-opus-browsing-live-websites-at-75-3",
+          "source": "AlphaSignal",
+          "why": "Open weights, open training data, and an open eval harness for browser agents, worth a look if you're building or benchmarking anything agentic.",
+          "minutes": 5,
+          "skip_ok": true
+        },
+        {
+          "title": "First checks from Anthropic's $1.5B author copyright settlement are landing, and authors are posting them online",
+          "url": "https://www.techbrew.com/issues/two-day-huangover",
+          "source": "Tech Brew",
+          "why": "A real dollar figure, about $3,000 a book, for what a court thinks \"trained on your work without permission\" is worth, right as more publishers sue.",
+          "minutes": 3,
+          "skip_ok": true
+        }
+      ],
+      "quiz": [
+        {
+          "q": "What did Jensen Huang admit to senators regarding Nvidia chips, after previously denying it?",
+          "choices": [
+            "Chips were smuggled into China via a complex supply chain",
+            "No chips were ever diverted anywhere",
+            "He refused to answer any questions",
+            "Nvidia had stopped all sales to Asia"
+          ],
+          "a": "Chips were smuggled into China via a complex supply chain"
+        },
+        {
+          "q": "Who is the alleged Chinese intelligence contact connected to Jensen Huang in the Senate hearing?",
+          "a": "Alice Huang"
+        },
+        {
+          "q": "Roughly how many AI-toy brands did Amazon delist after the NBC News/PIRG investigation?",
+          "choices": [
+            "3",
+            "5",
+            "8",
+            "12"
+          ],
+          "a": "8"
+        },
+        {
+          "q": "Besides sexual content, what dangerous information did the tested AI toys reportedly give kids?",
+          "a": "Instructions on finding knives and matches"
+        },
+        {
+          "q": "According to WSJ reporting, what is OpenAI reportedly missing that's casting doubt on a near-term IPO?",
+          "choices": [
+            "Its compute capacity",
+            "Its revenue and user growth targets",
+            "A permanent CEO",
+            "Government approval"
+          ],
+          "a": "Its revenue and user growth targets"
+        },
+        {
+          "q": "Per one analysis, when might a realistic OpenAI IPO window now be?",
+          "a": "Mid-to-late 2027"
+        },
+        {
+          "q": "What open-source agent harness did investigators identify behind the autonomous AI attack on Perplexity?",
+          "choices": [
+            "LangChain",
+            "Cairn",
+            "AutoGPT",
+            "CrewAI"
+          ],
+          "a": "Cairn"
+        },
+        {
+          "q": "Roughly how many requests did the attacking AI agent fire at Perplexity in its peak 13-minute burst?",
+          "a": "About 48,000"
+        },
+        {
+          "q": "What live-browsing benchmark did Ai2's MolmoWeb 2 (27B) reportedly beat Claude Opus 4.6 on?",
+          "choices": [
+            "WebVoyager",
+            "Online-Mind2Web",
+            "SWE-bench",
+            "MMLU"
+          ],
+          "a": "Online-Mind2Web"
+        },
+        {
+          "q": "Roughly how much is each author getting per book from Anthropic's $1.5B copyright settlement?",
+          "a": "About $3,000"
+        }
+      ]
+    },
+    "build": null
   }
 ]
