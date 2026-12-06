@@ -555,7 +555,39 @@ details[open] > summary::before {
     <details class="answers">
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> Chips were smuggled into China via a complex supply chain</li><li><span class="quiz-q-num">2.</span> Alice Huang</li><li><span class="quiz-q-num">3.</span> 8</li><li><span class="quiz-q-num">4.</span> Instructions on finding knives and matches</li><li><span class="quiz-q-num">5.</span> Its revenue and user growth targets</li><li><span class="quiz-q-num">6.</span> Mid-to-late 2027</li><li><span class="quiz-q-num">7.</span> Cairn</li><li><span class="quiz-q-num">8.</span> About 48,000</li><li><span class="quiz-q-num">9.</span> Online-Mind2Web</li><li><span class="quiz-q-num">10.</span> About $3,000</li></ol>
-    </details><h3 class="section-label">Build idea</h3><p class="build-pending">Build idea lands at 11:30am</p></div>
+    </details><h3 class="section-label">Build idea</h3>
+    <div class="build-card">
+      <div class="build-head">
+        <span class="badge badge-category">infra/deployment</span>
+      </div>
+      <p class="build-pitch">Been quiet on these — here&#x27;s a quick one to jump back in with: build the 20-line circuit breaker that would&#x27;ve stopped Perplexity&#x27;s 48,000-request agent attack in its tracks.</p>
+      <div class="build-field">
+        <h4>Why</h4>
+        <p>Perplexity&#x27;s postmortem on the two-week autonomous agent attack described a single 13-minute burst of roughly 48,000 requests trying to grab its AWS Bedrock credentials — exactly the kind of spike a dead-simple rate-based circuit breaker catches in real time. Building one turns &#x27;add rate limiting&#x27; from a to-do item into something you&#x27;ve actually seen trip.</p>
+      </div>
+      <div class="build-field">
+        <h4>Plan</h4>
+        <ol class="plan-list"><li><span class="plan-step">Generate a synthetic request log: a stretch of steady, low-rate &#x27;normal&#x27; traffic, then inject a short, dense burst that mimics the ~48k-in-13-minutes pattern.</span>
+            <span class="badge badge-mono">7 min</span></li><li><span class="plan-step">Write a sliding-window rate counter (collections.deque of timestamps) that reports requests-per-second over the trailing window.</span>
+            <span class="badge badge-mono">8 min</span></li><li><span class="plan-step">Add a threshold trip: once the windowed rate crosses it, print an ALERT with timestamp + rate, and flip a &#x27;credential frozen&#x27; flag.</span>
+            <span class="badge badge-mono">8 min</span></li><li><span class="plan-step">Run it against your synthetic log and confirm it&#x27;s silent through the normal phase, then trips right as the burst starts.</span>
+            <span class="badge badge-mono">5 min</span></li></ol>
+      </div>
+      <div class="build-field">
+        <h4>Done looks like</h4>
+        <p>Running the script prints nothing during the &#x27;normal&#x27; phase, then one clear ALERT line (timestamp + req/sec) exactly when the burst phase starts, followed by a &#x27;credential frozen&#x27; line.</p>
+      </div>
+      
+        <div class="build-field">
+          <h4>Stretch goal</h4>
+          <p>Swap the synthetic log for a real one: hit a tiny local FastAPI endpoint in a tight loop from a second script so the breaker reacts to actual HTTP calls instead of a canned list.</p>
+        </div>
+      
+        <div class="build-field">
+          <h4>Tools</h4>
+          <ul class="tools-list"><li>Python standard library (collections.deque, time)</li><li>FastAPI + httpx (stretch goal only)</li></ul>
+        </div>
+    </div></div>
   </section>
 
   
