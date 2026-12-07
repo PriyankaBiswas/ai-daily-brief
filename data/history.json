@@ -15445,6 +15445,33 @@
         }
       ]
     },
-    "build": null
+    "build": {
+      "pitch": "Been quiet on these — here's a quick one to jump back in with: build a tiny code verifier, then watch it get fooled — the same gap behind today's 30% false-reject stat.",
+      "category": "data/eval exercise",
+      "why": "Riffs on \"Benchmarking the benchmarks\" from today's reading: official verifiers on benchmarks like Terminal-Bench reportedly reject ~30% of valid solutions and pass ~21% of faulty ones. You'll write a naive string/regex verifier like the ones benchmarks often use, then hand-craft two solutions — one correct-but-differently-worded, one wrong-but-matching-the-pattern — and watch it misjudge both. Re-entry pick: no API keys, no setup, just Python and a clear within-reach win.",
+      "plan": [
+        {
+          "step": "Write a tiny coding task (e.g. \"return the list sorted descending\") with one obviously correct reference solution.",
+          "minutes": 5
+        },
+        {
+          "step": "Write a naive verifier that checks the submission's output text against an expected string/regex, the way many benchmark harnesses do.",
+          "minutes": 8
+        },
+        {
+          "step": "Write two adversarial submissions: a correct one that formats output slightly differently (should be rejected — false negative), and a wrong one that happens to match the expected string (should be accepted — false positive). Run both through the verifier.",
+          "minutes": 10
+        },
+        {
+          "step": "Confirm the verifier gets at least one of the two wrong, and write one sentence on which failure mode (false reject vs false accept) is worse for a benchmark leaderboard.",
+          "minutes": 5
+        }
+      ],
+      "done_looks_like": "A single Python file that prints PASS/FAIL for the reference solution plus both adversarial submissions, showing the naive verifier flip at least one of them the wrong way.",
+      "stretch_goal": "Patch the verifier to fix the false negative (accept reasonable output variations), then check whether your fix accidentally opens a new false-accept hole — the same whack-a-mole problem real benchmark maintainers face.",
+      "tools": [
+        "Python 3 (stdlib only: re, difflib)"
+      ]
+    }
   }
 ]
