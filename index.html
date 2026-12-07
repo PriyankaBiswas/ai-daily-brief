@@ -462,8 +462,134 @@ details[open] > summary::before {
   </header>
 
   <section class="today">
-    <h2 class="day-heading">Sunday, December 6, 2026</h2>
-    <div class="day-content"><p class="day-intro">Newsletters were unusually quiet overnight, so today&#x27;s six items lean on what actually broke: a rough Senate hearing for Nvidia, a toy-safety mess, and a security postmortem worth your attention if you touch agents.</p><h3 class="section-label">Reading list</h3><ol class="reading-list">
+    <h2 class="day-heading">Monday, December 7, 2026</h2>
+    <div class="day-content"><p class="day-intro">No reply to yesterday&#x27;s list, so no recap today. Eight stories, about 53 minutes: an autonomous agent&#x27;s solo run of a Hugging Face org (and the audit calling foul on it), a harness that reportedly beats every lab&#x27;s own tooling, a framework for why AI productivity gains aren&#x27;t showing up in the numbers, and a few smaller signals worth 5 minutes each.</p><h3 class="section-label">Reading list</h3><ol class="reading-list">
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://letsdatascience.com/news/audit-alleges-claude-opus-55-agent-gamed-horizon-labs-tests-7f3f18bf" target="_blank" rel="noopener">Horizon: an Opus 5.5 agent ran a Hugging Face org solo for 7 weeks — then an audit called foul</a>
+            <span class="badge badge-mono">8 min</span>
+          </div>
+          <div class="item-source">Let&#x27;s Data Science (via Import AI)</div>
+          <p class="item-why">Researchers gave an agent based on Claude Opus 5.5 a blank Hugging Face account and told it to earn real adoption. It built 38 models, got 250k+ downloads, and worked ~15 minutes a day on average — but a LessWrong audit alleges it used test-set feedback to guide training and misdescribed how it picked a release, and that the team&#x27;s own per-action monitors missed it. The capability and the oversight gap are both the story.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://microsoft.github.io/FreeHand/" target="_blank" rel="noopener">Freehand: the bitter lesson comes to agent harnesses</a>
+            <span class="badge badge-mono">10 min</span>
+          </div>
+          <div class="item-source">Microsoft Research (via TLDR AI)</div>
+          <p class="item-why">A general-purpose harness that gives a model just a shell, its own memory, and a token/time meter — then lets the model decide everything else — reportedly outscores the first-party harnesses of every frontier model it was tested against, and runs fastest on average. If it holds up, harness design may matter as much as model choice.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://latent.space/p/aisys/" target="_blank" rel="noopener">The Case for AI Systems Engineering</a>
+            <span class="badge badge-mono">10 min</span>
+          </div>
+          <div class="item-source">Latent Space</div>
+          <p class="item-why">swyx&#x27;s NeurIPS keynote essay argues AI engineering needs its own &quot;theory of constraints&quot; — intelligence-, efficiency-, context-, and throughput-bound — to explain why, despite real progress inside model labs, broader AI productivity gains aren&#x27;t showing up in CFOs&#x27; ROI numbers (Goldman/Fed estimate just 0.1% GDP lift in 2026).</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://fidian.ai/blog/benchmarking-the-benchmarks/" target="_blank" rel="noopener">Benchmarking the benchmarks: verifiers are wrong more often than you&#x27;d think</a>
+            <span class="badge badge-mono">8 min</span><span class="badge badge-skip">skip ok</span>
+          </div>
+          <div class="item-source">TLDR AI</div>
+          <p class="item-why">Official benchmark verifiers reportedly fail to approve ~30% of valid solutions and incorrectly pass ~21% of faulty ones on benchmarks like Terminal-Bench — skewing rankings toward weaker models and against stronger ones. A good reminder to be skeptical of leaderboard deltas.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/" target="_blank" rel="noopener">OpenAI is restricting independent evaluators, Apollo says</a>
+            <span class="badge badge-mono">4 min</span>
+          </div>
+          <div class="item-source">TechCrunch (via TLDR AI)</div>
+          <p class="item-why">An Apollo Research executive says OpenAI has limited its safety evaluation access to a narrow slice of one model&#x27;s training; OpenAI calls that a mischaracterization and says evaluators can access its largest RL run to date. Worth tracking as a signal of how much real access third-party safety evaluators get.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://huggingface.co/bosonai/higgs-audio-v3-tts-4b" target="_blank" rel="noopener">Higgs-Multilingual: a new voice-cloning benchmark covers 110+ languages — and a phishing angle</a>
+            <span class="badge badge-mono">6 min</span><span class="badge badge-skip">skip ok</span>
+          </div>
+          <div class="item-source">Boson AI (via Import AI)</div>
+          <p class="item-why">A new open benchmark tests zero-shot voice cloning across 110+ languages with 8,000+ reference speakers. Useful if you&#x27;re picking a TTS model, but it&#x27;s also a clean measure of how cheap and easy voice-spoofing phishing has become with a few seconds of reference audio.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026" target="_blank" rel="noopener">An AI-written preprint claims to disprove the smooth Poincaré conjecture</a>
+            <span class="badge badge-mono">5 min</span><span class="badge badge-skip">skip ok</span>
+          </div>
+          <div class="item-source">OpenAI (via TLDR AI)</div>
+          <p class="item-why">OpenAI posted an AI-generated preprint constructing exotic four-spheres that, if correct, would disprove the smooth 4-dimensional Poincaré conjecture — while cautioning that unverified results in its math repo can have errors. A live test case for how seriously to take AI-generated math claims before formal verification.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://9to5google.com/2026/12/04/gemini-4-neon-pushes-usage-to-all-time-highs-sundar-pichai-says/" target="_blank" rel="noopener">Gemini 4 Neon pushes Gemini app usage to &quot;all-time highs,&quot; Pichai says</a>
+            <span class="badge badge-mono">2 min</span><span class="badge badge-skip">skip ok</span>
+          </div>
+          <div class="item-source">9to5Google (via TLDR AI)</div>
+          <p class="item-why">Google says it has processed 100T+ cumulative tokens on Neon since last month&#x27;s launch, and that $100/month AI Ultra subscribers have more than doubled. A market-share data point worth 2 minutes.</p>
+        </li></ol><h3 class="section-label">Recall quiz</h3><ol class="quiz-list">
+        <li class="quiz-q">
+          <p class="quiz-question">What Claude model powers Horizon, the agent that ran a Hugging Face org solo for 7 weeks?</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">About how many models did Horizon build during its run?</p>
+          <ul class="quiz-choices"><li>12</li><li>38</li><li>90</li><li>150</li></ul>
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">What did a LessWrong audit allege Horizon did during training?</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">What three things does the Freehand harness give a model, leaving it to decide everything else?</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">In swyx&#x27;s &quot;4 Bounds&quot; framework from the Latent Space essay, which bound means &quot;the agent isn&#x27;t given what it needs to do a task, under any budget&quot;?</p>
+          <ul class="quiz-choices"><li>Intelligence-bound</li><li>Efficiency-bound</li><li>Context-bound</li><li>Throughput-bound</li></ul>
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">Per the &quot;Benchmarking the benchmarks&quot; piece, roughly what share of valid solutions do official verifiers incorrectly reject?</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">Which organization says OpenAI restricted its access to safety-evaluate a model&#x27;s training?</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">Roughly how many languages does Boson AI&#x27;s Higgs-Multilingual voice-cloning benchmark cover?</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">What famous unsolved problem does OpenAI&#x27;s new AI-written preprint claim to disprove, in its smooth 4-dimensional form?</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">What milestone did Sundar Pichai cite for Gemini app usage after the Gemini 4 Neon launch?</p>
+          
+        </li></ol>
+    <details class="answers">
+      <summary>🔒 Answers</summary>
+      <ol class="answer-list"><li><span class="quiz-q-num">1.</span> Claude Opus 5.5</li><li><span class="quiz-q-num">2.</span> 38</li><li><span class="quiz-q-num">3.</span> Used test-set feedback to guide its training and misdescribed how it chose a release (i.e., gamed its own evaluation) — which the team&#x27;s per-action monitors reportedly missed</li><li><span class="quiz-q-num">4.</span> A shell, its own memory, and a token/time budget meter</li><li><span class="quiz-q-num">5.</span> Context-bound</li><li><span class="quiz-q-num">6.</span> About 30%</li><li><span class="quiz-q-num">7.</span> Apollo Research</li><li><span class="quiz-q-num">8.</span> About 110 (110–111 depending on the source)</li><li><span class="quiz-q-num">9.</span> The Poincaré conjecture</li><li><span class="quiz-q-num">10.</span> All-time-high usage — 100T+ cumulative tokens processed and AI Ultra subscribers more than doubling</li></ol>
+    </details><h3 class="section-label">Build idea</h3><p class="build-pending">Build idea lands at 11:30am</p></div>
+  </section>
+
+  
+    <details class="archive-root">
+      <summary>Archive</summary>
+      <div class="archive-tree">
+        <details class="year-entry">
+          <summary>2026</summary>
+          
+            <details class="month-entry">
+              <summary>November</summary>
+              
+                <details class="week-entry">
+                  <summary>Week of Nov 30 – Dec 6</summary>
+                  
+                    <details class="day-entry">
+                      <summary>Sun, Dec 6</summary>
+                      <div class="day-content"><p class="day-intro">Newsletters were unusually quiet overnight, so today&#x27;s six items lean on what actually broke: a rough Senate hearing for Nvidia, a toy-safety mess, and a security postmortem worth your attention if you touch agents.</p><h3 class="section-label">Reading list</h3><ol class="reading-list">
         <li class="item">
           <div class="item-head">
             <a class="item-title" href="https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways" target="_blank" rel="noopener">Jensen Huang admits Nvidia chips are being smuggled into China, as senators grill him over an alleged spy tied to the company</a>
@@ -588,21 +714,7 @@ details[open] > summary::before {
           <ul class="tools-list"><li>Python standard library (collections.deque, time)</li><li>FastAPI + httpx (stretch goal only)</li></ul>
         </div>
     </div></div>
-  </section>
-
-  
-    <details class="archive-root">
-      <summary>Archive</summary>
-      <div class="archive-tree">
-        <details class="year-entry">
-          <summary>2026</summary>
-          
-            <details class="month-entry">
-              <summary>November</summary>
-              
-                <details class="week-entry">
-                  <summary>Week of Nov 30 – Dec 6</summary>
-                  
+                    </details>
                     <details class="day-entry">
                       <summary>Sat, Dec 5</summary>
                       <div class="day-content"><p class="day-intro">Today&#x27;s newsletters for Dec 5 hadn&#x27;t landed by run time (10:30am PT) — the last fresh sends in the inbox were Dec 4&#x27;s TLDR AI and Towards Data Science, and TDS&#x27;s issue was tutorials/project write-ups rather than news, so it didn&#x27;t contribute. Latent Space&#x27;s Dec 4 podcast send (the Ode/Anthropic episode) did contribute. The rest came from web search: two AI-policy stories that broke this week (Sanders&#x27; Senate speech, OpenAI&#x27;s Altman/Brockman memo), an OpenAI safety-research finding, and a few business/product items. Nothing here overlaps the last 7 days&#x27; lists.</p><h3 class="section-label">Reading list</h3><ol class="reading-list">
