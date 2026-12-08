@@ -15473,5 +15473,132 @@
         "Python 3 (stdlib only: re, difflib)"
       ]
     }
+  },
+  {
+    "date": "2026-12-08",
+    "reading": {
+      "intro": "No reply to yesterday's list either, so still no recap. Eight stories, about 57 minutes: a coding-agent benchmark that puts Claude Code's biggest head-to-head rival in hard numbers, a graph-memory plugin for Claude Code itself, a deep non-determinism debugging log on Qwen4, and a few smaller signals on open ASR, agent-context standards, and dev tooling.",
+      "items": [
+        {
+          "title": "Copilot Fusion reportedly edges past Claude Code with Opus 5.5 on cost — but the index keeps flipping",
+          "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+          "source": "GitHub Blog (via TLDR AI)",
+          "why": "GitHub's Copilot Fusion, which picks the model/workflow/reasoning effort per turn, now reportedly tops the Artificial Analysis Coding Agent Index at about $4.13/task vs. roughly $12.61/task for Claude Code with Opus 5.5 (Max settings). Worth the caveat: the prior version of this same index had Opus 5.5 ahead, and GitHub funded this evaluation — but it's the clearest public benchmark of Claude Code's main head-to-head rival right now.",
+          "minutes": 6,
+          "skip_ok": false
+        },
+        {
+          "title": "Graph memory for coding agents, explained with a Claude Code plugin",
+          "url": "https://towardsdatascience.com/graph-memory-for-coding-agents-explained-with-a-claude-code-plugin/",
+          "source": "Towards Data Science",
+          "why": "A concrete walkthrough of building a graph-based memory layer for coding agents, shipped as an actual Claude Code plugin — directly actionable if you want an agent that remembers codebase structure across sessions instead of re-deriving it from scratch every run.",
+          "minutes": 10,
+          "skip_ok": false
+        },
+        {
+          "title": "Nine strange things Qwen4 did on one rented GPU",
+          "url": "https://siddhantkhare.com/writing/nine-strange-things-qwen4-did",
+          "source": "siddhantkhare.com (via TLDR AI)",
+          "why": "A hands-on debugging log of Qwen4 non-determinism at temperature 0 on rented hardware: sparse-attention and block-order shifts starting around token 2,052 flip outputs via floating-point addition order changes in expert routing, and quantization plus prefix caching make it worse. A useful gut-check if you've ever assumed 'same input, same output.'",
+          "minutes": 10,
+          "skip_ok": false
+        },
+        {
+          "title": "\"Unverifiable\" tasks won't stop AI progress",
+          "url": "https://benjamintodd.org/p/verifiable-tasks",
+          "source": "Benjamin Todd (via TLDR AI)",
+          "why": "Argues verifiability is a matter of degree, not a hard wall — the standard RL/eval techniques still work on \"unverifiable\" tasks, they just take longer. Four more years of current trends, especially with more efficient learning algorithms, could plausibly produce superhuman performance even on today's fuzziest tasks.",
+          "minutes": 12,
+          "skip_ok": false
+        },
+        {
+          "title": "OpenAI quietly routes some Codex users to an unannounced model, \"Astra Next\"",
+          "url": "https://www.testingcatalog.com/openai-routes-some-codex-users-to-gpt-6-3-astra/",
+          "source": "TestingCatalog (via TLDR AI)",
+          "why": "An early look at what's likely GPT-6.3: testers report tasks completing 30-50% faster than GPT-6.2 Astra, attributed mainly to token efficiency rather than raw throughput.",
+          "minutes": 4,
+          "skip_ok": true
+        },
+        {
+          "title": "Cohere ships Transcribe 2, an open-weight ASR model it says has the lowest English word-error rate of any open model",
+          "url": "https://cohere.com/blog/transcribe-2",
+          "source": "Cohere",
+          "why": "Apache-2.0 licensed, in two sizes (standard and Nano) — a real option if you need self-hostable speech-to-text without API lock-in.",
+          "minutes": 5,
+          "skip_ok": true
+        },
+        {
+          "title": "Interoperable context: the case for MCP, AGENTS.md and friends as a shared layer, not a moat",
+          "url": "https://interoperable-context.org/letter",
+          "source": "interoperable-context.org (via TLDR AI)",
+          "why": "A short argument that growing adoption of MCP, AGENTS.md, Agent Skills and Agent Plugins shows your context — the thing that makes an agent useful to you specifically — should move freely between tools instead of staying locked to one vendor.",
+          "minutes": 5,
+          "skip_ok": true
+        },
+        {
+          "title": "pip vs. Poetry vs. uv, tested: uv wins cached installs at 6.89 seconds",
+          "url": "https://towardsdatascience.com/pip-vs-poetry-vs-uv-tested-uv-wins-cached-installs-at-689-seconds/",
+          "source": "Towards Data Science",
+          "why": "An actual timed benchmark, not vibes — if you're still on pip or Poetry for Python environments, this is the concrete number behind why everyone's switching to uv.",
+          "minutes": 5,
+          "skip_ok": true
+        }
+      ],
+      "quiz": [
+        {
+          "q": "On the Artificial Analysis Coding Agent Index (the version GitHub cites), about what per-task cost does it report for Copilot Fusion vs. Claude Code with Opus 5.5?",
+          "a": "About $4.13 for Fusion vs. about $12.61 for Claude Code with Opus 5.5 — roughly a third the cost."
+        },
+        {
+          "q": "Who funded the Copilot Fusion benchmark evaluation?",
+          "a": "GitHub itself."
+        },
+        {
+          "q": "What does the \"Graph Memory for Coding Agents\" piece build its memory layer as?",
+          "choices": [
+            "A standalone REST API",
+            "A Claude Code plugin",
+            "A VS Code extension",
+            "A Postgres migration"
+          ],
+          "a": "A Claude Code plugin"
+        },
+        {
+          "q": "In \"Nine strange things Qwen4 did,\" at roughly what token position do block-order changes start flipping outputs?",
+          "a": "Around token 2,052"
+        },
+        {
+          "q": "What's the main mechanical cause of the output flips described in the Qwen4 piece?",
+          "a": "Floating-point addition order changes from sparse-attention/block-order shifts affecting expert routing paths"
+        },
+        {
+          "q": "According to \"'Unverifiable' tasks won't stop AI progress,\" what's the essay's core claim about verifiability?",
+          "choices": [
+            "It's a hard binary — a task either can or can't be verified",
+            "It's a matter of degree — the same techniques work, just slower",
+            "Verification is already a solved problem",
+            "Only RLHF can verify unverifiable tasks"
+          ],
+          "a": "It's a matter of degree — the same techniques work, just slower"
+        },
+        {
+          "q": "What is OpenAI's unannounced model being routed to some Codex users reportedly called?",
+          "a": "\"Astra Next\" (expected to be GPT-6.3)"
+        },
+        {
+          "q": "What's notable about Cohere's Transcribe 2 release, in terms of license and benchmark result?",
+          "a": "Open-weight under Apache 2.0, with the lowest English word-error-rate of any open-weight model as of December"
+        },
+        {
+          "q": "Which four standards does the \"Interoperable context\" piece cite as evidence that shared agent context is catching on?",
+          "a": "MCP, AGENTS.md, Agent Skills, and Agent Plugins"
+        },
+        {
+          "q": "Per the uv benchmark, how fast were uv's cached installs?",
+          "a": "6.89 seconds"
+        }
+      ]
+    },
+    "build": null
   }
 ]
