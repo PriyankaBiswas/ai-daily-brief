@@ -83,6 +83,9 @@ def render_quiz(quiz):
 def render_build(build):
     if build is None:
         return '<p class="build-pending">Build idea lands at 11:30am</p>'
+    recap_html = ''
+    if build.get('recap'):
+        recap_html = f'<p class="day-intro build-recap">{e(build["recap"])}</p>'
     plan_rows = ''.join(
         f'''<li><span class="plan-step">{e(step.get("step", ""))}</span>
             <span class="badge badge-mono">{e(step.get("minutes", "?"))} min</span></li>'''
@@ -103,6 +106,7 @@ def render_build(build):
           <p>{e(build['stretch_goal'])}</p>
         </div>'''
     return f'''
+    {recap_html}
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">{e(build.get('category', ''))}</span>

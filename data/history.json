@@ -15599,6 +15599,37 @@
         }
       ]
     },
-    "build": null
+    "build": {
+      "recap": "Been quiet on these — here's a quick one to jump back in with.",
+      "pitch": "Pull down Cohere's new open-weight ASR model and get a real transcript out of it in under 10 lines of code.",
+      "category": "API-exploration",
+      "why": "Today's reading flagged Cohere's open-weight transcription model topping the ASR leaderboard at a ~5.4% word error rate — this gets your hands on the actual model instead of just reading the claim about it. Low-friction on purpose: one model, one audio clip, one transcript, no training loop to babysit.",
+      "plan": [
+        {
+          "step": "Grab a short public-domain audio clip (5-15 seconds) — a LibriSpeech dev-clean sample works, or any voice memo on your phone.",
+          "minutes": 5
+        },
+        {
+          "step": "pip install transformers torch, then load CohereLabs/cohere-transcribe-03-2026 from Hugging Face (Apache 2.0, 2B params, Conformer encoder-decoder).",
+          "minutes": 10
+        },
+        {
+          "step": "Run inference on your clip and print the transcript.",
+          "minutes": 8
+        },
+        {
+          "step": "Read it against what you know was actually said — does a 5.4% WER claim feel believable in practice?",
+          "minutes": 5
+        }
+      ],
+      "done_looks_like": "A transcript printed to your terminal from a model you only read about a couple hours ago.",
+      "stretch_goal": "Run the same clip through openai/whisper-base locally and diff the two transcripts word-for-word.",
+      "tools": [
+        "Hugging Face Transformers",
+        "CohereLabs/cohere-transcribe-03-2026 (Apache 2.0)",
+        "PyTorch",
+        "a short audio sample (LibriSpeech or your own voice memo)"
+      ]
+    }
   }
 ]

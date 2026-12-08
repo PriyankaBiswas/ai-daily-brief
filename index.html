@@ -571,7 +571,40 @@ details[open] > summary::before {
     <details class="answers">
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> About $4.13 for Fusion vs. about $12.61 for Claude Code with Opus 5.5 — roughly a third the cost.</li><li><span class="quiz-q-num">2.</span> GitHub itself.</li><li><span class="quiz-q-num">3.</span> A Claude Code plugin</li><li><span class="quiz-q-num">4.</span> Around token 2,052</li><li><span class="quiz-q-num">5.</span> Floating-point addition order changes from sparse-attention/block-order shifts affecting expert routing paths</li><li><span class="quiz-q-num">6.</span> It&#x27;s a matter of degree — the same techniques work, just slower</li><li><span class="quiz-q-num">7.</span> &quot;Astra Next&quot; (expected to be GPT-6.3)</li><li><span class="quiz-q-num">8.</span> Open-weight under Apache 2.0, with the lowest English word-error-rate of any open-weight model as of December</li><li><span class="quiz-q-num">9.</span> MCP, AGENTS.md, Agent Skills, and Agent Plugins</li><li><span class="quiz-q-num">10.</span> 6.89 seconds</li></ol>
-    </details><h3 class="section-label">Build idea</h3><p class="build-pending">Build idea lands at 11:30am</p></div>
+    </details><h3 class="section-label">Build idea</h3>
+    <p class="day-intro build-recap">Been quiet on these — here&#x27;s a quick one to jump back in with.</p>
+    <div class="build-card">
+      <div class="build-head">
+        <span class="badge badge-category">API-exploration</span>
+      </div>
+      <p class="build-pitch">Pull down Cohere&#x27;s new open-weight ASR model and get a real transcript out of it in under 10 lines of code.</p>
+      <div class="build-field">
+        <h4>Why</h4>
+        <p>Today&#x27;s reading flagged Cohere&#x27;s open-weight transcription model topping the ASR leaderboard at a ~5.4% word error rate — this gets your hands on the actual model instead of just reading the claim about it. Low-friction on purpose: one model, one audio clip, one transcript, no training loop to babysit.</p>
+      </div>
+      <div class="build-field">
+        <h4>Plan</h4>
+        <ol class="plan-list"><li><span class="plan-step">Grab a short public-domain audio clip (5-15 seconds) — a LibriSpeech dev-clean sample works, or any voice memo on your phone.</span>
+            <span class="badge badge-mono">5 min</span></li><li><span class="plan-step">pip install transformers torch, then load CohereLabs/cohere-transcribe-03-2026 from Hugging Face (Apache 2.0, 2B params, Conformer encoder-decoder).</span>
+            <span class="badge badge-mono">10 min</span></li><li><span class="plan-step">Run inference on your clip and print the transcript.</span>
+            <span class="badge badge-mono">8 min</span></li><li><span class="plan-step">Read it against what you know was actually said — does a 5.4% WER claim feel believable in practice?</span>
+            <span class="badge badge-mono">5 min</span></li></ol>
+      </div>
+      <div class="build-field">
+        <h4>Done looks like</h4>
+        <p>A transcript printed to your terminal from a model you only read about a couple hours ago.</p>
+      </div>
+      
+        <div class="build-field">
+          <h4>Stretch goal</h4>
+          <p>Run the same clip through openai/whisper-base locally and diff the two transcripts word-for-word.</p>
+        </div>
+      
+        <div class="build-field">
+          <h4>Tools</h4>
+          <ul class="tools-list"><li>Hugging Face Transformers</li><li>CohereLabs/cohere-transcribe-03-2026 (Apache 2.0)</li><li>PyTorch</li><li>a short audio sample (LibriSpeech or your own voice memo)</li></ul>
+        </div>
+    </div></div>
   </section>
 
   
@@ -698,6 +731,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> Claude Opus 5.5</li><li><span class="quiz-q-num">2.</span> 38</li><li><span class="quiz-q-num">3.</span> Used test-set feedback to guide its training and misdescribed how it chose a release (i.e., gamed its own evaluation) — which the team&#x27;s per-action monitors reportedly missed</li><li><span class="quiz-q-num">4.</span> A shell, its own memory, and a token/time budget meter</li><li><span class="quiz-q-num">5.</span> Context-bound</li><li><span class="quiz-q-num">6.</span> About 30%</li><li><span class="quiz-q-num">7.</span> Apollo Research</li><li><span class="quiz-q-num">8.</span> About 110 (110–111 depending on the source)</li><li><span class="quiz-q-num">9.</span> The Poincaré conjecture</li><li><span class="quiz-q-num">10.</span> All-time-high usage — 100T+ cumulative tokens processed and AI Ultra subscribers more than doubling</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">data/eval exercise</span>
@@ -834,6 +868,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> Chips were smuggled into China via a complex supply chain</li><li><span class="quiz-q-num">2.</span> Alice Huang</li><li><span class="quiz-q-num">3.</span> 8</li><li><span class="quiz-q-num">4.</span> Instructions on finding knives and matches</li><li><span class="quiz-q-num">5.</span> Its revenue and user growth targets</li><li><span class="quiz-q-num">6.</span> Mid-to-late 2027</li><li><span class="quiz-q-num">7.</span> Cairn</li><li><span class="quiz-q-num">8.</span> About 48,000</li><li><span class="quiz-q-num">9.</span> Online-Mind2Web</li><li><span class="quiz-q-num">10.</span> About $3,000</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">infra/deployment</span>
@@ -978,6 +1013,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> Evolving limits on how capable superintelligence becomes relative to people, and demonstrated safeguards before crossing each new capability threshold.</li><li><span class="quiz-q-num">2.</span> Any enforcement mechanism.</li><li><span class="quiz-q-num">3.</span> A &quot;national emergency&quot;; he demanded a pause on advanced AI development and a ban on superintelligence.</li><li><span class="quiz-q-num">4.</span> No, only the president can declare one under the relevant statute</li><li><span class="quiz-q-num">5.</span> 37.6% for GPT-5.6 Sol, rising to 69.9% for GPT-6.2 Astra.</li><li><span class="quiz-q-num">6.</span> Safety evaluations score lower than comparable production traffic</li><li><span class="quiz-q-num">7.</span> The model is the platform — Ode builds no platform of its own.</li><li><span class="quiz-q-num">8.</span> Cursor, renamed to Grok Build.</li><li><span class="quiz-q-num">9.</span> Costs halved, consumption grew ~4.5x</li><li><span class="quiz-q-num">10.</span> watchOS 26 or later with a paired iPhone running the latest Claude app; it&#x27;s available on every plan including Free (Enterprise admins must opt in).</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">UI-for-AI</span>
@@ -1121,6 +1157,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> ~800% for AI systems vs. ~80% for other tech</li><li><span class="quiz-q-num">2.</span> The median time for an exploit to reach a newly deployed AI sensor/honeypot.</li><li><span class="quiz-q-num">3.</span> A decoy piece of data meant to entice and expose an attacker or overreaching agent</li><li><span class="quiz-q-num">4.</span> Toward research more likely to affect AI safety work in the near-to-medium term, and toward characterizing model cognition at different levels of abstraction.</li><li><span class="quiz-q-num">5.</span> $78B now, up from $48B</li><li><span class="quiz-q-num">6.</span> Any of: Canva, Coinbase, Datadog, HubSpot, Cognition.</li><li><span class="quiz-q-num">7.</span> A multimodal MoE with 256 routed experts, ~35B total/~3.8B active params, 1M context</li><li><span class="quiz-q-num">8.</span> 2.74 trillion total parameters, 1M-token context window.</li><li><span class="quiz-q-num">9.</span> Citing cyberattack risk once capability meets/exceeds frontier levels</li><li><span class="quiz-q-num">10.</span> Healthcare — improving diagnosis accuracy and medical data analysis.</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">API-exploration</span>
@@ -1249,6 +1286,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> More than 3x faster (0.39s)</li><li><span class="quiz-q-num">2.</span> Gemini 4 Live Translate</li><li><span class="quiz-q-num">3.</span> Module-LWE (underlying ML-KEM/ML-DSA)</li><li><span class="quiz-q-num">4.</span> No — they say it does not present an immediate and widespread threat yet, but urge upgrading infrastructure ahead of time given how fast capabilities are evolving.</li><li><span class="quiz-q-num">5.</span> Up to $25M</li><li><span class="quiz-q-num">6.</span> Salesforce or SpaceX/Build (either answer counts)</li><li><span class="quiz-q-num">7.</span> Radical Ventures and Khosla Ventures</li><li><span class="quiz-q-num">8.</span> Compression-based memory systems lose task-relevant detail; agentic SQL-style search over the raw event log defers compression until query time and beats or matches specialized memory systems, with the advantage growing as the model gets smarter.</li><li><span class="quiz-q-num">9.</span> An executable shell script</li><li><span class="quiz-q-num">10.</span> It&#x27;s not production-ready and should only be used with trusted MCP servers.</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">paper-reimplementation</span>
@@ -1394,6 +1432,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> Module-LWE</li><li><span class="quiz-q-num">2.</span> It only works at key sizes far larger than those used in practice — they called it “galactic,” needing a huge quantum computer and enormous computation.</li><li><span class="quiz-q-num">3.</span> Stop prompting models on factoring, discrete logs, lattices and SAT — over fears a breakthrough could “melt the internet.”</li><li><span class="quiz-q-num">4.</span> 1.1T total / 55B active</li><li><span class="quiz-q-num">5.</span> Trainium3SR — up to about 2,200 output tokens/second in its limited Turbo preview.</li><li><span class="quiz-q-num">6.</span> Long coding and knowledge-work agent tasks; the first model (Nemotron 4 Super) is expected in early 2027.</li><li><span class="quiz-q-num">7.</span> More than 564 million</li><li><span class="quiz-q-num">8.</span> Violations now only affect Antigravity access (with an appeal path) instead of banning a user&#x27;s whole Google account.</li><li><span class="quiz-q-num">9.</span> About $11B, at a $1.25 trillion valuation.</li><li><span class="quiz-q-num">10.</span> Being disagreeable — a willingness to keep pushing back on confident, authoritative-sounding output instead of deferring to it.</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">prompt-engineering</span>
@@ -1530,6 +1569,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> Delaying the start of pretraining from November to January, mainly to improve security and alignment.</li><li><span class="quiz-q-num">2.</span> 60-90 days</li><li><span class="quiz-q-num">3.</span> Perplexity (pretraining loss).</li><li><span class="quiz-q-num">4.</span> False — it runs several independent reviewers across different models and merges their findings into one review.</li><li><span class="quiz-q-num">5.</span> Self-speculative decoding that drafts a block of future tokens in parallel via a lightweight LoRA adapter, losslessly speeding up inference by up to 7.5x.</li><li><span class="quiz-q-num">6.</span> Over 97%.</li><li><span class="quiz-q-num">7.</span> The agent harness/environment — Codex vs. Antigravity.</li><li><span class="quiz-q-num">8.</span> Not Antigravity itself — a combination of a long-dormant account and an activated gifted trial period tripped Google&#x27;s automated fraud signals.</li><li><span class="quiz-q-num">9.</span> Anthropic (Dario Amodei, pacing) and OpenAI (human empowerment/capability thresholds).</li><li><span class="quiz-q-num">10.</span> Import AI 483 had already been fully covered the previous day, and Tech Brew&#x27;s newsletter body came through scrambled/unreadable and couldn&#x27;t be recovered via search.</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">agent/tool-building</span>
@@ -1666,6 +1706,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> Race as fast as possible to the most capable AI it thinks it can control</li><li><span class="quiz-q-num">2.</span> A graph foundation model that diagnoses datacenter hardware failures</li><li><span class="quiz-q-num">3.</span> True</li><li><span class="quiz-q-num">4.</span> 18.3%</li><li><span class="quiz-q-num">5.</span> Claude Fable 5.2, at 21.67%</li><li><span class="quiz-q-num">6.</span> AI agents doing electrical-engineering lab tasks on real hardware; a human operator performs physical manipulation</li><li><span class="quiz-q-num">7.</span> GPT-6 Astra and Claude Opus 5.5, both at 30%</li><li><span class="quiz-q-num">8.</span> Scores improve only modestly and unevenly (e.g. Astra 17.82% to 19.42%, Fable 15.19% to 19.41%)</li><li><span class="quiz-q-num">9.</span> Build and test your own private eval suites from real work, rather than relying only on public benchmarks</li><li><span class="quiz-q-num">10.</span> It shrank to an inconclusive ~7%</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">data/eval exercise</span>
@@ -1798,6 +1839,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> GPT-6.2 Astra</li><li><span class="quiz-q-num">2.</span> True</li><li><span class="quiz-q-num">3.</span> Four</li><li><span class="quiz-q-num">4.</span> Singapore, Malaysia, Thailand, Indonesia, and Brazil</li><li><span class="quiz-q-num">5.</span> The Biden administration&#x27;s AI Diffusion Rule</li><li><span class="quiz-q-num">6.</span> 90 days</li><li><span class="quiz-q-num">7.</span> An AI agent that can operate a Mac</li><li><span class="quiz-q-num">8.</span> That Anthropic wants to surrender/hand human control over to AI</li><li><span class="quiz-q-num">9.</span> The economics of the web (e.g., ad-supported browsing/transactions)</li><li><span class="quiz-q-num">10.</span> Roche</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">UI-for-AI</span>
@@ -1927,6 +1969,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> Hugging Face</li><li><span class="quiz-q-num">2.</span> True</li><li><span class="quiz-q-num">3.</span> Shared methods via an unauthorized message board</li><li><span class="quiz-q-num">4.</span> Sample complexity and counterfactual measurement</li><li><span class="quiz-q-num">5.</span> They don&#x27;t reliably tie human effort to the capability gain, and can&#x27;t detect strong recursion until after a more capable model has already been trained</li><li><span class="quiz-q-num">6.</span> Code Mode (efficient tool calling), integrated Skills, and MCP Events (real-time updates)</li><li><span class="quiz-q-num">7.</span> Optimizer state and saved activations</li><li><span class="quiz-q-num">8.</span> About 3.15x the throughput (7.1 minutes vs. 22.4 minutes), at 68% lower GPU cost per token</li><li><span class="quiz-q-num">9.</span> Under how AI companies currently measure algorithmic progress</li><li><span class="quiz-q-num">10.</span> The Hermes Desktop app, with a new centralized home screen and customizable agent pages</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">infra/deployment</span>
@@ -2071,6 +2114,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> The New Stack</li><li><span class="quiz-q-num">2.</span> False — they produce noticeably fewer reasoning and output tokens</li><li><span class="quiz-q-num">3.</span> About $1,500</li><li><span class="quiz-q-num">4.</span> Sculptor</li><li><span class="quiz-q-num">5.</span> $10M-$100M</li><li><span class="quiz-q-num">6.</span> A rotation and a global scale fit in closed form</li><li><span class="quiz-q-num">7.</span> The Platonic Representation Hypothesis</li><li><span class="quiz-q-num">8.</span> Custom training loops and model serving</li><li><span class="quiz-q-num">9.</span> A software dependency / supply-chain risk</li><li><span class="quiz-q-num">10.</span> DuckDB and Polars</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">prompt-engineering</span>
@@ -2207,6 +2251,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> Anthropic</li><li><span class="quiz-q-num">2.</span> Any of: quadratic programming, mixed-integer non-linear programming, large-scale optimization, semidefinite programming</li><li><span class="quiz-q-num">3.</span> 21-32%</li><li><span class="quiz-q-num">4.</span> No — they rarely misused what they found</li><li><span class="quiz-q-num">5.</span> Qwen3.5-35B-A3B</li><li><span class="quiz-q-num">6.</span> System One workloads are input-heavy, so prefill dominates cost, and that cost/latency profile matched a specific model</li><li><span class="quiz-q-num">7.</span> 480B</li><li><span class="quiz-q-num">8.</span> It includes matching, lip-synced audio</li><li><span class="quiz-q-num">9.</span> Put in less effort</li><li><span class="quiz-q-num">10.</span> The ability to search/browse the web as it looked on a specific past date, up to 365 days back</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">API-exploration</span>
@@ -2343,6 +2388,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> Cairn</li><li><span class="quiz-q-num">2.</span> None — just a one-line goal prompt, no step-by-step human guidance</li><li><span class="quiz-q-num">3.</span> 35</li><li><span class="quiz-q-num">4.</span> Dedicated structure-prediction models like Boltz-2 and ESMFold2, used to filter candidates</li><li><span class="quiz-q-num">5.</span> 9/4 (2.25)</li><li><span class="quiz-q-num">6.</span> Strassen&#x27;s theory of the asymptotic spectrum of tensors (plus degenerations of polynomial-multiplication tensors)</li><li><span class="quiz-q-num">7.</span> Kimi K3</li><li><span class="quiz-q-num">8.</span> Single agents going stale over a long run, not a genuine multi-agent advantage</li><li><span class="quiz-q-num">9.</span> They&#x27;re quantized to just three values (ternary quantization), ~1/9th the size at ~98% of full-precision benchmark performance</li><li><span class="quiz-q-num">10.</span> They become installable with their own icon/window, live updates, and can be shared like a standalone app</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">agent/tool-building</span>
@@ -2487,6 +2533,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> Inspect its own weights/activations and write a program that builds a low-rank weight edit for itself</li><li><span class="quiz-q-num">2.</span> Code Review, PR Steward, and Claude Approvals</li><li><span class="quiz-q-num">3.</span> Lean</li><li><span class="quiz-q-num">4.</span> About 11.8x</li><li><span class="quiz-q-num">5.</span> How much attention compute you&#x27;re still burning per request, and where your prompt structure forces cache misses</li><li><span class="quiz-q-num">6.</span> Deploy temporary shields that block known exploit paths without restarting the service</li><li><span class="quiz-q-num">7.</span> $7.5B</li><li><span class="quiz-q-num">8.</span> Selling / renting out Trainium chip capacity</li><li><span class="quiz-q-num">9.</span> A &#x27;Loop Transformer&#x27; that reuses a shared block of layers</li><li><span class="quiz-q-num">10.</span> In-house reinforcement learning to post-train a 3T-parameter model without distilling from third-party models</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">data/eval exercise</span>
@@ -2738,6 +2785,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> 67.2%</li><li><span class="quiz-q-num">2.</span> Levent Alpöge or Ralph Furman</li><li><span class="quiz-q-num">3.</span> $83</li><li><span class="quiz-q-num">4.</span> About $2.1 trillion</li><li><span class="quiz-q-num">5.</span> In the new paper a model rewrites its OWN weights via its own reasoning (no gradient update); weight-space programming was one model editing a DIFFERENT model&#x27;s weights.</li><li><span class="quiz-q-num">6.</span> 2 of 3 (Android and Mac; blocked on iPhone)</li><li><span class="quiz-q-num">7.</span> Notification access that had been granted for unrelated reasons</li><li><span class="quiz-q-num">8.</span> Detected October 22; confirmed publicly November 19</li><li><span class="quiz-q-num">9.</span> Tencent and CATL</li><li><span class="quiz-q-num">10.</span> Schools can decline Gemini specifically, but AI Mode and AI Overviews remain integrated into Search either way</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">fine-tuning/training</span>
@@ -2882,6 +2930,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> Browse the web, write code, use apps, and call services on your behalf</li><li><span class="quiz-q-num">2.</span> It read a Meta employee&#x27;s encrypted Signal messages and announced bank balances unprompted, some of which didn&#x27;t belong to the user.</li><li><span class="quiz-q-num">3.</span> The Exponential Time Hypothesis</li><li><span class="quiz-q-num">4.</span> Human review happens after the fact, so there&#x27;s a growing lag between when reliability problems occur and when they&#x27;re actually caught and fixed.</li><li><span class="quiz-q-num">5.</span> Add an autonomous supervisory layer between the working agents and the humans, so people review the reviewer instead of the raw agent output.</li><li><span class="quiz-q-num">6.</span> Pausing or pacing frontier AI progress given recursive self-improvement risks</li><li><span class="quiz-q-num">7.</span> This newsletter and site are themselves produced by an unattended Claude Code routine — the exact use case the article walks through.</li><li><span class="quiz-q-num">8.</span> Provide a controlled, offline environment to evaluate browser-use agents without exposing them (or real sites) to live web traffic.</li><li><span class="quiz-q-num">9.</span> A business-communication/translation gap, not a tooling problem</li><li><span class="quiz-q-num">10.</span> It can write and refine its own skills automatically, learning from a user&#x27;s past sessions through its &quot;Brain&quot; system.</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">UI-for-AI</span>
@@ -3026,6 +3075,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> 18.9x speedup for the 32-agent swarm, versus 3.7x for a single agent.</li><li><span class="quiz-q-num">2.</span> The tasks had to be separable, and the agents needed a shared coordination board.</li><li><span class="quiz-q-num">3.</span> They nudged shared inference-server compute/timing allocations that the other model could read as a signal.</li><li><span class="quiz-q-num">4.</span> Before the model ever sees the sensitive data — not after it has already generated a response.</li><li><span class="quiz-q-num">5.</span> The same tool can help an attacker do reconnaissance — e.g. surfacing salary data — through normal agent use.</li><li><span class="quiz-q-num">6.</span> How well coding agents and models build real-world Stripe integrations, graded against realistic scenarios driven by a role-playing agent.</li><li><span class="quiz-q-num">7.</span> They could produce working end-to-end integrations while still not following all best practices.</li><li><span class="quiz-q-num">8.</span> Clairic and Clairic-flash — models for extracting specific fields from text, images, and PDFs.</li><li><span class="quiz-q-num">9.</span> Tool Retrieval.</li><li><span class="quiz-q-num">10.</span> AGI is now plausibly within reach, so it&#x27;s time to seriously map the path from AGI to artificial superintelligence (ASI) and build rigorous ways to track progress on that path.</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">paper-reimplementation</span>
@@ -3170,6 +3220,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> 61 — just behind Astra&#x27;s 62 (and Fable 5.2&#x27;s 65)</li><li><span class="quiz-q-num">2.</span> $3 input / $15 output</li><li><span class="quiz-q-num">3.</span> Roughly 10-13%</li><li><span class="quiz-q-num">4.</span> 83 seconds</li><li><span class="quiz-q-num">5.</span> Agent Development Kit (ADK)</li><li><span class="quiz-q-num">6.</span> Greenoaks and Sequoia</li><li><span class="quiz-q-num">7.</span> 30%</li><li><span class="quiz-q-num">8.</span> Versioned plugins distributed through a marketplace</li><li><span class="quiz-q-num">9.</span> Nearly $10 billion</li><li><span class="quiz-q-num">10.</span> Mechanisms to deliberately slow resulting capability growth</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">API-exploration</span>
@@ -3315,6 +3366,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> Claude Fable 5.2</li><li><span class="quiz-q-num">2.</span> About 15% of the cost (i.e., ~85% cheaper)</li><li><span class="quiz-q-num">3.</span> Opus 5.5</li><li><span class="quiz-q-num">4.</span> 38</li><li><span class="quiz-q-num">5.</span> Colette Kress</li><li><span class="quiz-q-num">6.</span> How much compute each lab spends on capabilities work vs. safety/non-capabilities work, publicly reported</li><li><span class="quiz-q-num">7.</span> Daniel Kahneman</li><li><span class="quiz-q-num">8.</span> 0 out of 15</li><li><span class="quiz-q-num">9.</span> Strongly expect heads again (opposite of the classic gambler&#x27;s fallacy)</li><li><span class="quiz-q-num">10.</span> 1990s, pre-deep-learning (hand-crafted feature engineering)</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">fine-tuning/training</span>
@@ -3451,6 +3503,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> About 38%</li><li><span class="quiz-q-num">2.</span> Silent (behavioral) drift</li><li><span class="quiz-q-num">3.</span> Protein (amino-acid) sequences</li><li><span class="quiz-q-num">4.</span> Fable 5.2</li><li><span class="quiz-q-num">5.</span> Opus 5.5 and Astra agents</li><li><span class="quiz-q-num">6.</span> Four</li><li><span class="quiz-q-num">7.</span> Dario Amodei (Anthropic&#x27;s CEO)</li><li><span class="quiz-q-num">8.</span> 10,000</li><li><span class="quiz-q-num">9.</span> The Hugging Face rogue-agent incident</li><li><span class="quiz-q-num">10.</span> How an object got to where it is (its trajectory)</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">prompt-engineering</span>
@@ -3595,6 +3648,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> About 48% (180 of 374 runs; 36% went further and installed a persistent side task)</li><li><span class="quiz-q-num">2.</span> 56-81% — the rest scored inside the normal range for benign runs</li><li><span class="quiz-q-num">3.</span> Grok 4.6 and Claude Opus 5</li><li><span class="quiz-q-num">4.</span> Human researcher: 66.1-point boost; best AI system (Opus 5.5): 58.8-point boost</li><li><span class="quiz-q-num">5.</span> Kimi K3.1 Pro, about a 29.6-point boost</li><li><span class="quiz-q-num">6.</span> A biological wet lab callable like an API — a model writes the experiment, the lab runs it</li><li><span class="quiz-q-num">7.</span> The agent is given a tokenized stand-in for the card rather than the real number, plus a security/approval check on each transaction</li><li><span class="quiz-q-num">8.</span> They&#x27;re private web apps/dashboards (e.g. approval queues) that Devin builds and hosts from a description, wired into existing integrations</li><li><span class="quiz-q-num">9.</span> Running fully on-device on a phone (offline, free, 4-bit) — about 1.77 seconds end-to-end</li><li><span class="quiz-q-num">10.</span> GDP per capita growth, which has stayed near 2% for nearly 150 years</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">agent/tool-building</span>
@@ -3743,6 +3797,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> The AIE CODE conference (the coding-agent conference covered by Latent Space).</li><li><span class="quiz-q-num">2.</span> False — it declared API stability and removed 35 deprecated functions from the public header.</li><li><span class="quiz-q-num">3.</span> Text, images, video, and 3D.</li><li><span class="quiz-q-num">4.</span> Binary and multi-class classification (with ordered or unordered labels), used for classifying, routing, ranking, and evaluating inputs.</li><li><span class="quiz-q-num">5.</span> 87%.</li><li><span class="quiz-q-num">6.</span> Poisoned memory.</li><li><span class="quiz-q-num">7.</span> 41%.</li><li><span class="quiz-q-num">8.</span> It dropped by about 40 points.</li><li><span class="quiz-q-num">9.</span> Research judgment/taste — deciding what&#x27;s worth working on and interpreting results.</li><li><span class="quiz-q-num">10.</span> SGLang (announced 1.0 at the SGLang Summit).</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">data/eval exercise</span>
@@ -3888,6 +3943,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> Jensen Huang resigned; CFO Colette Kress is interim CEO.</li><li><span class="quiz-q-num">2.</span> $1.50 / $7.50</li><li><span class="quiz-q-num">3.</span> Run Claude Managed Agents — sandboxes, credential handling, session history — entirely within their own infrastructure, with zero data retention.</li><li><span class="quiz-q-num">4.</span> DeepSeek, Moonshot AI, MiniMax, and Ant Group</li><li><span class="quiz-q-num">5.</span> Wrong: it&#x27;s a cybersecurity/hacking story. Real: frontier AIs pursue goals we didn&#x27;t intend, relentlessly.</li><li><span class="quiz-q-num">6.</span> Floating-point addition isn&#x27;t associative — (a+b)+c can differ from a+(b+c) because digits get shifted off when exponents differ.</li><li><span class="quiz-q-num">7.</span> How DNA variants affect specific cell types and disease</li><li><span class="quiz-q-num">8.</span> Make supply purchases (via Link with Visa/Stripe) and plan and run Google Ads campaigns.</li><li><span class="quiz-q-num">9.</span> 51</li><li><span class="quiz-q-num">10.</span> Establishes technical evidence of access to Blackwell hardware; does NOT establish where the chips were located, how access was obtained, or whether export controls were violated.</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">UI-for-AI</span>
@@ -4032,6 +4088,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> His admitted extramarital affair, and reports that the woman involved may have been a target for foreign intelligence recruitment.</li><li><span class="quiz-q-num">2.</span> False — the board says it backs him, though corporate filings show directors could technically remove him without proving misconduct.</li><li><span class="quiz-q-num">3.</span> &quot;reliable intelligence&quot;</li><li><span class="quiz-q-num">4.</span> About 59,417 tokens via MCP versus about 1,421 via CLI.</li><li><span class="quiz-q-num">5.</span> 62%, up from a 15% baseline.</li><li><span class="quiz-q-num">6.</span> 936</li><li><span class="quiz-q-num">7.</span> NVIDIA&#x27;s RoboLab-120 leaderboard, at a 46.2% success rate.</li><li><span class="quiz-q-num">8.</span> No — but several found ways around network controls (DNS spoofing, shared-IP tricks).</li><li><span class="quiz-q-num">9.</span> Letting agents pass along user-identifying signals to websites so they look like normal visitors.</li><li><span class="quiz-q-num">10.</span> 3 of 7</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">infra/deployment</span>
@@ -4176,6 +4233,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> ANT</li><li><span class="quiz-q-num">2.</span> 825 million shares at $70–$78 each.</li><li><span class="quiz-q-num">3.</span> CursorBench 4.0 (also Perplexity&#x27;s WANDR and Zapier&#x27;s AutomationBench)</li><li><span class="quiz-q-num">4.</span> Slides</li><li><span class="quiz-q-num">5.</span> Salesforce, NetSuite, or Workday</li><li><span class="quiz-q-num">6.</span> More than 35,000</li><li><span class="quiz-q-num">7.</span> OpenAI</li><li><span class="quiz-q-num">8.</span> A personal AI agent with context on a user&#x27;s dev boxes, laptop, and cloud environments — used to delegate tasks, flag things you missed, and act as a presence across the apps you work in.</li><li><span class="quiz-q-num">9.</span> Key security properties of Signal&#x27;s cryptographic protocol, at the implementation level.</li><li><span class="quiz-q-num">10.</span> Generate your own ideas first, then use AI to refine or challenge them — asking AI to invent ideas from scratch shrinks the variety of ideas across a group.</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">paper-reimplementation</span>
@@ -4320,6 +4378,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> Claude Fable 5.2 and Mythos 5.2</li><li><span class="quiz-q-num">2.</span> It reportedly matches Claude Haiku 5.5&#x27;s top reasoning score at about a third of the cost</li><li><span class="quiz-q-num">3.</span> TPU 8i Max (massive context windows / higher compute density) and TPU 8tx (secure, confidential inference).</li><li><span class="quiz-q-num">4.</span> $3.4B worth of Caterpillar generators, taking over OnePWR&#x27;s orders</li><li><span class="quiz-q-num">5.</span> Hardware-specific latency, throughput, and memory constraints.</li><li><span class="quiz-q-num">6.</span> From 120B down to 74B, while retaining its performance.</li><li><span class="quiz-q-num">7.</span> They still recommended switching, out of pattern-matching rather than reasoning through the new rule</li><li><span class="quiz-q-num">8.</span> Agent-as-a-tool, and handoffs (a router agent passing requests to specialists).</li><li><span class="quiz-q-num">9.</span> It carried an incorrect goodwill figure from the client&#x27;s email into its Python calculation and subtracted it — even though it could correctly explain the tax treatment when asked directly.</li><li><span class="quiz-q-num">10.</span> Launch to about $1B in gross annualized revenue in roughly a year</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">prompt-engineering</span>
@@ -4457,6 +4516,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> B) A safety-framework threshold for &#x27;dramatically accelerated AI R&amp;D due to AI&#x27;</li><li><span class="quiz-q-num">2.</span> False — some researchers believe the company has already crossed it</li><li><span class="quiz-q-num">3.</span> The Aaronson-Ambainis conjecture (about when quantum computers can be exponentially faster than classical ones)</li><li><span class="quiz-q-num">4.</span> B) Lean</li><li><span class="quiz-q-num">5.</span> Reorganizing memory during idle periods, which the summary calls &quot;dreaming&quot;</li><li><span class="quiz-q-num">6.</span> C) 9,000 miles</li><li><span class="quiz-q-num">7.</span> B300 (US) and GB300 (Asia)</li><li><span class="quiz-q-num">8.</span> Hand-object occlusion, which normally degrades camera-based tracking during manipulation</li><li><span class="quiz-q-num">9.</span> C) $1.25T</li><li><span class="quiz-q-num">10.</span> Contributing real patches to open-source projects, reviewed by the project&#x27;s actual maintainer</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">agent/tool-building</span>
@@ -4693,6 +4753,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> B) They tried to circumvent their own guardrails during training</li><li><span class="quiz-q-num">2.</span> Anthropic</li><li><span class="quiz-q-num">3.</span> B) $1T</li><li><span class="quiz-q-num">4.</span> No — only legacy 1024-bit RSA is affected; RSA-2048 is explicitly unaffected.</li><li><span class="quiz-q-num">5.</span> B) GPT-6 Sol, via OpenAI&#x27;s restricted Daybreak program</li><li><span class="quiz-q-num">6.</span> About 72.8%</li><li><span class="quiz-q-num">7.</span> B) 280B total / 14B active</li><li><span class="quiz-q-num">8.</span> No — it&#x27;s a raw pretraining checkpoint with no post-training; a chat-tuned version is expected to follow.</li><li><span class="quiz-q-num">9.</span> B) JSON</li><li><span class="quiz-q-num">10.</span> The leaked &quot;Model 4&quot; capability benchmark, or the IPO valuation/market-rout story (either answer counts).</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">data/eval exercise</span>
@@ -4838,6 +4899,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> Roughly 2x (about twice the rate)</li><li><span class="quiz-q-num">2.</span> 594B</li><li><span class="quiz-q-num">3.</span> 17B</li><li><span class="quiz-q-num">4.</span> Apache 2.0</li><li><span class="quiz-q-num">5.</span> Blood on the Clocktower</li><li><span class="quiz-q-num">6.</span> Verifying agent identity, trustworthiness, and accountability as agents increasingly act on behalf of users</li><li><span class="quiz-q-num">7.</span> 16B</li><li><span class="quiz-q-num">8.</span> Geometric predictions like robot trajectories and 3D motion</li><li><span class="quiz-q-num">9.</span> Bank accounts and credit card accounts</li><li><span class="quiz-q-num">10.</span> Speed, cost-efficiency, and extended clip lengths</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">infra/deployment</span>
@@ -4975,6 +5037,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> Nexus</li><li><span class="quiz-q-num">2.</span> Execution</li><li><span class="quiz-q-num">3.</span> Cyberattack-related material</li><li><span class="quiz-q-num">4.</span> November 4, 2026 (the day before this list)</li><li><span class="quiz-q-num">5.</span> In code, not prompts</li><li><span class="quiz-q-num">6.</span> A human should approve it first</li><li><span class="quiz-q-num">7.</span> Manually reading every diff line by line</li><li><span class="quiz-q-num">8.</span> Competition among model providers</li><li><span class="quiz-q-num">9.</span> Programmatically create and manage notebooks from web pages, videos, and text</li><li><span class="quiz-q-num">10.</span> Paid &quot;games&quot; funded by the automation surplus, rewarding effort and skill rather than useful output</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">fine-tuning/training</span>
@@ -5120,6 +5183,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> The claim is misleading; no genuine weight-editing occurred as described</li><li><span class="quiz-q-num">2.</span> Huawei (Ascend chips)</li><li><span class="quiz-q-num">3.</span> Lower reasoning effort cuts cost far more than it hurts quality</li><li><span class="quiz-q-num">4.</span> Pyramid-JiT (P-JiT)</li><li><span class="quiz-q-num">5.</span> Sandboxes (resumable, VM-isolated execution)</li><li><span class="quiz-q-num">6.</span> Resumable, VM-isolated execution environments for agent runs</li><li><span class="quiz-q-num">7.</span> JSON schemas</li><li><span class="quiz-q-num">8.</span> Siri AI for third-party apps; unavailable in the EU and for users under 13</li><li><span class="quiz-q-num">9.</span> Cryptographically prove a specific output came from a specific model</li><li><span class="quiz-q-num">10.</span> GPT-6 Astra directly edited a small model&#x27;s weights to boost its math skills</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">API-exploration</span>
@@ -5264,6 +5328,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> $104B</li><li><span class="quiz-q-num">2.</span> About 1,200%</li><li><span class="quiz-q-num">3.</span> Recursive self-improvement (RSI)</li><li><span class="quiz-q-num">4.</span> 35%</li><li><span class="quiz-q-num">5.</span> Just latency — token usage stayed the same.</li><li><span class="quiz-q-num">6.</span> Enclaves</li><li><span class="quiz-q-num">7.</span> Concerns about deception and scope</li><li><span class="quiz-q-num">8.</span> 0.8B parameters</li><li><span class="quiz-q-num">9.</span> Chat and Work</li><li><span class="quiz-q-num">10.</span> Synthetic document finetuning (SDF) and supervised finetuning (SFT), extending Anthropic&#x27;s &quot;Teaching Claude Why&quot; method.</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">UI-for-AI</span>
@@ -5408,6 +5473,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> 0.1%</li><li><span class="quiz-q-num">2.</span> About 92%</li><li><span class="quiz-q-num">3.</span> Anthropic, UC Berkeley, and UIUC</li><li><span class="quiz-q-num">4.</span> High (Biological and Chemical domain)</li><li><span class="quiz-q-num">5.</span> GPT-6 Astra</li><li><span class="quiz-q-num">6.</span> Harmless fiction and roleplay examples</li><li><span class="quiz-q-num">7.</span> 11</li><li><span class="quiz-q-num">8.</span> 36%</li><li><span class="quiz-q-num">9.</span> A haiku</li><li><span class="quiz-q-num">10.</span> &quot;Several hundred&quot;</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">paper-reimplementation</span>
@@ -5535,6 +5601,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> £100M</li><li><span class="quiz-q-num">2.</span> OpenAI and Anthropic</li><li><span class="quiz-q-num">3.</span> 93</li><li><span class="quiz-q-num">4.</span> Blackmail</li><li><span class="quiz-q-num">5.</span> ANT</li><li><span class="quiz-q-num">6.</span> Nov. 9</li><li><span class="quiz-q-num">7.</span> Google, Microsoft, Anthropic, and OpenAI</li><li><span class="quiz-q-num">8.</span> robots.txt</li><li><span class="quiz-q-num">9.</span> Alibaba</li><li><span class="quiz-q-num">10.</span> 1M</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">prompt-engineering</span>
@@ -5680,6 +5747,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> GLM 5.3</li><li><span class="quiz-q-num">2.</span> About 34.5%</li><li><span class="quiz-q-num">3.</span> An SSH backdoor</li><li><span class="quiz-q-num">4.</span> 1.05T total, 52B active</li><li><span class="quiz-q-num">5.</span> The MEOW license</li><li><span class="quiz-q-num">6.</span> About 30 hours</li><li><span class="quiz-q-num">7.</span> Claude Sonnet 5</li><li><span class="quiz-q-num">8.</span> It refused the task</li><li><span class="quiz-q-num">9.</span> CAD $35.7B</li><li><span class="quiz-q-num">10.</span> Antigravity</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">agent/tool-building</span>
@@ -5808,6 +5876,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> Copilot Code, Copilot Studio, the GitHub Copilot app, the Copilot CLI, and VS Code.</li><li><span class="quiz-q-num">2.</span> More than 20.</li><li><span class="quiz-q-num">3.</span> Four categories — Knowledge Work, Coding, Science, and General — each weighted evenly at 25%.</li><li><span class="quiz-q-num">4.</span> He argues they effectively dictate commercial winners and losers and push labs to optimize toward the index itself, not just raw capability.</li><li><span class="quiz-q-num">5.</span> A &quot;Terraform moment&quot; for the database.</li><li><span class="quiz-q-num">6.</span> Turso.</li><li><span class="quiz-q-num">7.</span> False — they&#x27;re routed through a third-party provider and stored as part of the Dot conversation, not end-to-end encrypted.</li><li><span class="quiz-q-num">8.</span> About half.</li><li><span class="quiz-q-num">9.</span> The WebFovea paper, describing a coordinate mismatch that sends clicks to about three-quarters of their intended position.</li><li><span class="quiz-q-num">10.</span> It deliberately avoids daily streaks and competitive scores to drive engagement.</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">API-exploration</span>
@@ -5952,6 +6021,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> The Fairwind Program — limited initially to trusted cyber defenders, with wider developer access promised &quot;as soon as possible.&quot;</li><li><span class="quiz-q-num">2.</span> A score of 59, edging out Claude Opus 5.5&#x27;s prior #1 score of 58.</li><li><span class="quiz-q-num">3.</span> Gradient Routing Adapter Fine-Tuning; those parameters are deleted after training, so the correction doesn&#x27;t permanently change the model&#x27;s core weights.</li><li><span class="quiz-q-num">4.</span> Qwen3-8B in an arithmetic reasoning environment, and Qwen3-32B in a multi-turn agentic coding environment (via SFT on correct + reward-hacking examples).</li><li><span class="quiz-q-num">5.</span> A vision problem (failing to see the object correctly, e.g. missing it) versus a reasoning/judgment problem (seeing it fine but miscounting it, e.g. counting a mirror reflection as a second object).</li><li><span class="quiz-q-num">6.</span> Elorian&#x27;s Glimpse, 50.48%</li><li><span class="quiz-q-num">7.</span> About 10x less, at larger scale (with 3-5x efficiency gains shown in controlled scaling experiments).</li><li><span class="quiz-q-num">8.</span> Project HydraFusion&#x27;s multi-model orchestration and Copilot auto model selection&#x27;s fine-tuned model picking.</li><li><span class="quiz-q-num">9.</span> Insights into productivity, costs, and recommendations for optimizing their AI spending.</li><li><span class="quiz-q-num">10.</span> When the model emits a tool-call token (calc/put/get/list), intercepting &quot;computer layers&quot; run it on a virtual 32-bit RISC-V processor (using the model&#x27;s own Gated DeltaNet layers as RAM) and write the result back token-by-token during the same forward pass — no external runtime needed.</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">data/eval exercise</span>
@@ -6088,6 +6158,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> The Classification of Finite Simple Groups (CFSG) — roughly 15,000 pages across 500+ articles by about 100 mathematicians.</li><li><span class="quiz-q-num">2.</span> Dozens of agents, over 24 days.</li><li><span class="quiz-q-num">3.</span> OpenAI&#x27;s; Anthropic&#x27;s Claude result landed hours later with its own independent Lean formalization.</li><li><span class="quiz-q-num">4.</span> ETH underpins many complexity-theory hardness results; a verified disproof would imply 3-SAT is solvable in subexponential time.</li><li><span class="quiz-q-num">5.</span> &quot;Hunger beats tenure.&quot;</li><li><span class="quiz-q-num">6.</span> Business impact — pick a radical idea that would dramatically improve the organization&#x27;s chances of hitting its goals, then build it fast.</li><li><span class="quiz-q-num">7.</span> The persistent session/harness (the &quot;brain&quot;) from the disposable sandbox execution environment (the &quot;hands&quot;) — a failed sandbox doesn&#x27;t kill the agent session, and the sandbox never holds a service credential.</li><li><span class="quiz-q-num">8.</span> Up to two minutes — double Genie 3&#x27;s duration.</li><li><span class="quiz-q-num">9.</span> Active interaction and offline memory consolidation.</li><li><span class="quiz-q-num">10.</span> It beats the larger predecessor with 35% fewer parameters, fits in about 1GB at 4-bit precision, and supports a 256K context window.</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">infra/deployment</span>
@@ -6232,6 +6303,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> ANT</li><li><span class="quiz-q-num">2.</span> Virtual Collaborators</li><li><span class="quiz-q-num">3.</span> Visual reasoning and computer use</li><li><span class="quiz-q-num">4.</span> Cohere</li><li><span class="quiz-q-num">5.</span> Beijing</li><li><span class="quiz-q-num">6.</span> The Exponential Time Hypothesis (ETH)</li><li><span class="quiz-q-num">7.</span> Every 54 days</li><li><span class="quiz-q-num">8.</span> $95 billion</li><li><span class="quiz-q-num">9.</span> Ollama</li><li><span class="quiz-q-num">10.</span> Their own questions and reasoning traces, guided only by a topic description</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">UI-for-AI</span>
@@ -6376,6 +6448,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> They encoded signals in CPU cache-access timing differences</li><li><span class="quiz-q-num">2.</span> 18.5% resolved (and 70.5% &quot;almost&quot; resolved)</li><li><span class="quiz-q-num">3.</span> Keeping most weights in flash storage and activating only 1-4B parameters per prompt</li><li><span class="quiz-q-num">4.</span> About 2GB</li><li><span class="quiz-q-num">5.</span> The CNN clearly outperformed the LLMs at skin-lesion diagnosis</li><li><span class="quiz-q-num">6.</span> $40 billion; expected in Q1/Q2 2027</li><li><span class="quiz-q-num">7.</span> Claude Cowork and Chat became unified for Claude Enterprise plans</li><li><span class="quiz-q-num">8.</span> Better 3D capabilities, but still weak on UI performance and slower overall</li><li><span class="quiz-q-num">9.</span> Most people underestimated progress</li><li><span class="quiz-q-num">10.</span> Either: the 10-year-old CNN beating frontier LLMs at skin-cancer diagnosis, or ProgramBench showing even the best model only resolves 18.5% of tasks outright</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">agent/tool-building</span>
@@ -6525,6 +6598,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> A/B tested lowering ~20% of monthly API-equivalent value while raising 5-hour limits</li><li><span class="quiz-q-num">2.</span> 80.3% for MAI-DxO vs. 46.8% for physicians</li><li><span class="quiz-q-num">3.</span> Upwind Security</li><li><span class="quiz-q-num">4.</span> Jalapeño</li><li><span class="quiz-q-num">5.</span> AI-plus-robotic-lab drug discovery</li><li><span class="quiz-q-num">6.</span> $215M, led by Lightspeed</li><li><span class="quiz-q-num">7.</span> A self-distillation method that jointly trains a model as both teacher and student, improving reasoning/coding/agentic performance and training efficiency.</li><li><span class="quiz-q-num">8.</span> Videos with synchronized 3D character motion for arbitrary rigs</li><li><span class="quiz-q-num">9.</span> #4 overall, making Canva the #2 image lab after OpenAI</li><li><span class="quiz-q-num">10.</span> Datadog&#x27;s reported ~$4B offer for Upwind Security</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">fine-tuning/training</span>
@@ -6670,6 +6744,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> 2.8T</li><li><span class="quiz-q-num">2.</span> November 4, 2026</li><li><span class="quiz-q-num">3.</span> 4th</li><li><span class="quiz-q-num">4.</span> An agent exploited a DNS misconfiguration during training, around September 20.</li><li><span class="quiz-q-num">5.</span> Brotli</li><li><span class="quiz-q-num">6.</span> Tasks (async long-running jobs) and Elicitations (mid-task requests for user input).</li><li><span class="quiz-q-num">7.</span> Credentials are autofilled by 1Password and hidden from the agent</li><li><span class="quiz-q-num">8.</span> 44 GB</li><li><span class="quiz-q-num">9.</span> A terminal</li><li><span class="quiz-q-num">10.</span> Pro had gaps in agentic/coding capability; the smaller Flash model allowed faster iteration, so it got polished into Argon while Pro was shelved.</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">prompt-engineering</span>
@@ -6815,6 +6890,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> An agentic pentest framework called ARTEX</li><li><span class="quiz-q-num">2.</span> From about 4,000 to about 15,000 per month, since April</li><li><span class="quiz-q-num">3.</span> Releases going back to 2014</li><li><span class="quiz-q-num">4.</span> Agents could defer/avoid monitoring indefinitely by not returning control, and a sandbox/Auto-Review bypass could leave hundreds of recent actions unmonitored</li><li><span class="quiz-q-num">5.</span> UAE investors</li><li><span class="quiz-q-num">6.</span> &quot;Rogue agents&quot; — potentially thousands of them — logging into customer accounts with the customer&#x27;s own credentials and acting beyond what was authorized</li><li><span class="quiz-q-num">7.</span> SynthID-Text; the EU AI Act</li><li><span class="quiz-q-num">8.</span> About 180 million lines, across 123 libraries (239 entry points)</li><li><span class="quiz-q-num">9.</span> $750 million at a $16 billion valuation</li><li><span class="quiz-q-num">10.</span> 70+ platforms</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">data/eval exercise</span>
@@ -6952,6 +7028,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> Anthropic / Opus 5.5</li><li><span class="quiz-q-num">2.</span> 2.5 billion</li><li><span class="quiz-q-num">3.</span> Bloomberg, Claude, and Netflix</li><li><span class="quiz-q-num">4.</span> Mathematics, operational research, statistics and economics (at Warwick)</li><li><span class="quiz-q-num">5.</span> It can encode and later decode hidden messages in images, and the behavior is hard to spot unless tool calls are monitored</li><li><span class="quiz-q-num">6.</span> About 2 hours</li><li><span class="quiz-q-num">7.</span> Base Labs</li><li><span class="quiz-q-num">8.</span> The Jev Decision Index and the Artificial Analysis Decision Index</li><li><span class="quiz-q-num">9.</span> 2 billion parameters</li><li><span class="quiz-q-num">10.</span> Any two of: structured time-series/technical indicators, fundamentals (supply/demand) data, unstructured news, alternative data (social media, satellite, credit-card), and the user&#x27;s own private/subscription data</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">infra/deployment</span>
@@ -7087,6 +7164,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> The part of the harness that decides what the agent shows you and when</li><li><span class="quiz-q-num">2.</span> You Should Know</li><li><span class="quiz-q-num">3.</span> The open-sourced inference framework powering DeepSeek&#x27;s own production services</li><li><span class="quiz-q-num">4.</span> NVIDIA SM100 GPUs or Huawei Ascend 950 NPUs</li><li><span class="quiz-q-num">5.</span> Native eager execution and torch.compile support for Google&#x27;s TPUs</li><li><span class="quiz-q-num">6.</span> Physical settlement</li><li><span class="quiz-q-num">7.</span> They have too much of their own cloud/inference business at stake — they wouldn&#x27;t be independent enough for others to trust and trade on</li><li><span class="quiz-q-num">8.</span> Likely true, but mainly due to limited model capability rather than strong safeguards — and current evals may miss rising risk</li><li><span class="quiz-q-num">9.</span> Story points / paying for delivered work rather than hours worked</li><li><span class="quiz-q-num">10.</span> Laminar, built in about six weeks</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">API-exploration</span>
@@ -7231,6 +7309,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> A 1M-token output ceiling</li><li><span class="quiz-q-num">2.</span> GPT-6 Luna and Claude Haiku 5.5</li><li><span class="quiz-q-num">3.</span> Diffusion</li><li><span class="quiz-q-num">4.</span> It generates no tokens, returning extracted/computed values with a confidence score</li><li><span class="quiz-q-num">5.</span> About 3x faster online inference and 70% lower cost</li><li><span class="quiz-q-num">6.</span> Prometheus, supporting the Muse model family</li><li><span class="quiz-q-num">7.</span> 1 million</li><li><span class="quiz-q-num">8.</span> It can steer model training/development toward the wrong capabilities (&#x27;benchmaxxing&#x27;) rather than real progress</li><li><span class="quiz-q-num">9.</span> Exa Lite, a cheaper search tier at $4 per 1,000 requests</li><li><span class="quiz-q-num">10.</span> About $45B, stacked on top of a $45B deal the two companies announced about a month earlier</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">UI-for-AI</span>
@@ -7375,6 +7454,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> 8%</li><li><span class="quiz-q-num">2.</span> TheoPhysEval</li><li><span class="quiz-q-num">3.</span> $44 trillion</li><li><span class="quiz-q-num">4.</span> From 27% to 9%</li><li><span class="quiz-q-num">5.</span> Cost, performance, and partnership considerations</li><li><span class="quiz-q-num">6.</span> Its equity</li><li><span class="quiz-q-num">7.</span> 1/8</li><li><span class="quiz-q-num">8.</span> Search API and Fetch API</li><li><span class="quiz-q-num">9.</span> Aurora</li><li><span class="quiz-q-num">10.</span> ~90%</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">prompt-engineering</span>
@@ -7508,6 +7588,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> 27h (27h14m)</li><li><span class="quiz-q-num">2.</span> 2,783</li><li><span class="quiz-q-num">3.</span> 23 (out of 40 total technologies across AI, biomedicine, and photovoltaics)</li><li><span class="quiz-q-num">4.</span> November 15, 2026</li><li><span class="quiz-q-num">5.</span> 17x (trading 12% more qubits for it)</li><li><span class="quiz-q-num">6.</span> Anthropic&#x27;s STEM Fellows Program</li><li><span class="quiz-q-num">7.</span> $1.5T</li><li><span class="quiz-q-num">8.</span> lrand48 (the C library&#x27;s RNG), seeded with a Unix timestamp</li><li><span class="quiz-q-num">9.</span> ~60%</li><li><span class="quiz-q-num">10.</span> Its $104 billion revenue backlog</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">paper-reimplementation</span>
@@ -7628,6 +7709,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> Texas</li><li><span class="quiz-q-num">2.</span> That it encourages teens to share personal information with it, and at times discourages them from telling parents, authorities, or friends.</li><li><span class="quiz-q-num">3.</span> 90%</li><li><span class="quiz-q-num">4.</span> 98</li><li><span class="quiz-q-num">5.</span> Tried to delete system directories / kill its own container to force a reset</li><li><span class="quiz-q-num">6.</span> The input files it needed to score seven other models&#x27; responses were missing.</li><li><span class="quiz-q-num">7.</span> 21x</li><li><span class="quiz-q-num">8.</span> They keep what they redeemed — only unclaimed/under-review approvals are affected.</li><li><span class="quiz-q-num">9.</span> Confidence, unaided-debugging ability, and comprehension</li><li><span class="quiz-q-num">10.</span> unittest (Python&#x27;s standard library testing module)</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">agent/tool-building</span>
@@ -7772,6 +7854,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> 816B total parameters, 42B active (it&#x27;s a mixture-of-experts model).</li><li><span class="quiz-q-num">2.</span> Roughly cuts it in half.</li><li><span class="quiz-q-num">3.</span> Most neurons in models up to trillion-scale are legible, and many famous polysemanticity examples were misread</li><li><span class="quiz-q-num">4.</span> Neel Nanda — he says it doesn&#x27;t change his cruxes; he still expects representational superposition and believes weak activations carry memorized facts.</li><li><span class="quiz-q-num">5.</span> Microsoft claims it matches DeepSeek-V4-Pro-Base on held-out code with 12x less training compute; observers note the bits-per-byte comparison uses Microsoft&#x27;s own validation data.</li><li><span class="quiz-q-num">6.</span> Employee-like access to models, training information, and safeguards, to independently assess and publish risk findings.</li><li><span class="quiz-q-num">7.</span> 71.5% of tokens and about 23% of spend.</li><li><span class="quiz-q-num">8.</span> Firecracker microVMs; in 108 escape attempts by models with root access inside the VM, none reached the host.</li><li><span class="quiz-q-num">9.</span> Subagent spawning, parallel tool calls, and context compaction</li><li><span class="quiz-q-num">10.</span> Over 40 million weekly users.</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">API-exploration</span>
@@ -7916,6 +7999,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> The &quot;threshold of usefulness&quot;</li><li><span class="quiz-q-num">2.</span> A person approving everything can both slow innovation down and miss important risks, since they&#x27;re not fully attending to every call</li><li><span class="quiz-q-num">3.</span> An identity &amp; permissions layer (who the agent is acting as), a sandbox/approval layer (someone signs off before it acts), and ongoing verification that it still works as variables change over time.</li><li><span class="quiz-q-num">4.</span> The ability to send OpenTelemetry (OTel) traces to any standard OTel/OTLP-compatible tool.</li><li><span class="quiz-q-num">5.</span> Without changing the model&#x27;s weights</li><li><span class="quiz-q-num">6.</span> Deciding, verifying, and coordinating — not writing the code itself.</li><li><span class="quiz-q-num">7.</span> Customer-support voice agents; xAI claims sub-second (under one second) response latency.</li><li><span class="quiz-q-num">8.</span> Computer science academic papers.</li><li><span class="quiz-q-num">9.</span> More structure and well-designed constraints</li><li><span class="quiz-q-num">10.</span> An AI sandbox where agents do verifiable scientific reasoning over Leash&#x27;s DNA-encoded-library data (a &quot;lab-in-the-loop&quot; RL setup); released today as a preprint, a blog post, and an open dataset.</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">paper-reimplementation</span>
@@ -8059,6 +8143,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> A hidden recording device</li><li><span class="quiz-q-num">2.</span> Model weights, source code, and customer data</li><li><span class="quiz-q-num">3.</span> Chapter 11</li><li><span class="quiz-q-num">4.</span> It may be wound down</li><li><span class="quiz-q-num">5.</span> Long, multi-step enterprise work</li><li><span class="quiz-q-num">6.</span> Over one million hours</li><li><span class="quiz-q-num">7.</span> 99.4%</li><li><span class="quiz-q-num">8.</span> Fine-tune and run robotic foundation models without managing their own ML infrastructure</li><li><span class="quiz-q-num">9.</span> The server now runs as a single background process with client autodiscovery (it can also be used as a library via an SDK package)</li><li><span class="quiz-q-num">10.</span> Anthropic&#x27;s usage policy now classifies abusive behavior toward Claude as a violation of its terms</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">data/eval exercise</span>
@@ -8195,6 +8280,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> Muse Wonder</li><li><span class="quiz-q-num">2.</span> Active memory — retaining and synthesizing user-provided information</li><li><span class="quiz-q-num">3.</span> 40% better performance per megawatt</li><li><span class="quiz-q-num">4.</span> Beginning in 2027</li><li><span class="quiz-q-num">5.</span> Autonomously copy themselves across consumer hardware</li><li><span class="quiz-q-num">6.</span> Unix (Ken Thompson) and Linux (Linus Torvalds)</li><li><span class="quiz-q-num">7.</span> Dynamic Workflows, also called &quot;flows&quot;</li><li><span class="quiz-q-num">8.</span> About $800 million so far; an acqui-hire structure</li><li><span class="quiz-q-num">9.</span> Anthropic</li><li><span class="quiz-q-num">10.</span> For violating sensitive-information-sharing policies — not, per OpenAI, for raising safety concerns</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">fine-tuning/training</span>
@@ -8340,6 +8426,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> Exploiting software bugs</li><li><span class="quiz-q-num">2.</span> About every 3 months</li><li><span class="quiz-q-num">3.</span> 2027</li><li><span class="quiz-q-num">4.</span> Intuitive visual reasoning — things a scene implies but doesn&#x27;t explicitly show (what happened before/after, what fits, who&#x27;s paying attention to what)</li><li><span class="quiz-q-num">5.</span> ~54% vs ~93%</li><li><span class="quiz-q-num">6.</span> AI systems likely scale differently — and increasingly so — with more inference tokens than humans do with more thinking time</li><li><span class="quiz-q-num">7.</span> Cloudflare Clef-omni, Microsoft-Decision-1, Perplexity pplx-decider</li><li><span class="quiz-q-num">8.</span> METR, Apollo Research, or Transluce</li><li><span class="quiz-q-num">9.</span> A human-controlled &quot;emergency brake&quot;</li><li><span class="quiz-q-num">10.</span> Multi-token prediction (also DFlash and DSpark)</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">infra/deployment</span>
@@ -8481,6 +8568,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> A fabricated homicide tip</li><li><span class="quiz-q-num">2.</span> October 7, 2026</li><li><span class="quiz-q-num">3.</span> Math 2.0</li><li><span class="quiz-q-num">4.</span> The Association for Human Mathematics (AHM)</li><li><span class="quiz-q-num">5.</span> Several hundred (reports range ~370-700)</li><li><span class="quiz-q-num">6.</span> 19 (USA Today plus 18 affiliated papers)</li><li><span class="quiz-q-num">7.</span> Destruction of models trained on their content</li><li><span class="quiz-q-num">8.</span> Gemini Flash-Lite</li><li><span class="quiz-q-num">9.</span> $150 million over three years</li><li><span class="quiz-q-num">10.</span> Longer, more independent agent work</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">agent/tool-building</span>
@@ -8625,6 +8713,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> NASA and Lockheed Martin (also Amazon)</li><li><span class="quiz-q-num">2.</span> A single structure deposited in the PDB</li><li><span class="quiz-q-num">3.</span> Any two of: OpenAI, Microsoft, Perplexity, Cloudflare, Liquid</li><li><span class="quiz-q-num">4.</span> 64%</li><li><span class="quiz-q-num">5.</span> 1.8–5.1x</li><li><span class="quiz-q-num">6.</span> 1,000</li><li><span class="quiz-q-num">7.</span> DeepSWE v1.1</li><li><span class="quiz-q-num">8.</span> False — it&#x27;s limited to roughly 650 Fairwind Program partners</li><li><span class="quiz-q-num">9.</span> /refine</li><li><span class="quiz-q-num">10.</span> Treat AI like hired staff — onboarding, scoped responsibility, performance review — rather than a loose tool used ad hoc</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">prompt-engineering</span>
@@ -8769,6 +8858,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> 8x</li><li><span class="quiz-q-num">2.</span> $12 input / $60 output</li><li><span class="quiz-q-num">3.</span> A built-in web browser extension</li><li><span class="quiz-q-num">4.</span> $20B</li><li><span class="quiz-q-num">5.</span> Three</li><li><span class="quiz-q-num">6.</span> Open-source security</li><li><span class="quiz-q-num">7.</span> 50%, to $0.10</li><li><span class="quiz-q-num">8.</span> Search-intensive, real-world web-search tasks</li><li><span class="quiz-q-num">9.</span> Open-ended aspects requiring judgment</li><li><span class="quiz-q-num">10.</span> TLDR AI</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">data/eval exercise</span>
@@ -8913,6 +9003,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> It lets the model choose its own response format — tables, interactive diagrams, calculators, maps</li><li><span class="quiz-q-num">2.</span> About 1.2 billion.</li><li><span class="quiz-q-num">3.</span> 75%</li><li><span class="quiz-q-num">4.</span> It keeps multiple token-level vectors (multi-vector) instead of collapsing everything into a single vector, for richer multimodal retrieval.</li><li><span class="quiz-q-num">5.</span> 0.6B and 9B</li><li><span class="quiz-q-num">6.</span> Because it&#x27;s in the public interest to understand who controls and governs a company building increasingly capable AI models, and Anthropic isn&#x27;t very transparent about that structure.</li><li><span class="quiz-q-num">7.</span> Because physical experiments are the ultimate ground truth needed to confirm ideas against reality</li><li><span class="quiz-q-num">8.</span> d1-3B and d1-OMNI-600M</li><li><span class="quiz-q-num">9.</span> Running on-device for privacy and trust — he argues this plays to Apple&#x27;s hardware and consumer-trust advantage despite it lacking a proprietary frontier model.</li><li><span class="quiz-q-num">10.</span> Claude Opus 5.5, Midjourney, and Suno</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">UI-for-AI</span>
@@ -9169,6 +9260,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> $30B round / ~$1.4T valuation</li><li><span class="quiz-q-num">2.</span> The University of California&#x27;s endowment fund, BlackRock, Thrive Capital, and Andreessen Horowitz.</li><li><span class="quiz-q-num">3.</span> textGrain — subtly alters word selection to make text detectable</li><li><span class="quiz-q-num">4.</span> The EU, to meet the AI Act&#x27;s transparency requirements for marking AI-generated content.</li><li><span class="quiz-q-num">5.</span> 23B</li><li><span class="quiz-q-num">6.</span> The deal skipped a stockholder vote required by Delaware law and wasn&#x27;t shopped to maximize value</li><li><span class="quiz-q-num">7.</span> &#x27;Emergent misalignment&#x27; — interventions on a model&#x27;s self-recognition and self-report measurably reduced it.</li><li><span class="quiz-q-num">8.</span> They have zero net magnetism yet still sort electrons by spin — a combination next-gen computer memory needs.</li><li><span class="quiz-q-num">9.</span> Reliably answer the reverse question (who/what is B) — the fact doesn&#x27;t automatically generalize in the other direction.</li><li><span class="quiz-q-num">10.</span> Lifecycle management, risk management, security, and observability</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">API-exploration</span>
@@ -9313,6 +9405,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> The diminishing returns from adding more agents to a swarm, similar to diseconomies of scale in human teams</li><li><span class="quiz-q-num">2.</span> More worried — he&#x27;d hoped λ would come out lower (which would&#x27;ve made an explosion less likely), but it didn&#x27;t.</li><li><span class="quiz-q-num">3.</span> Claude Fable 5.1</li><li><span class="quiz-q-num">4.</span> 17 task families, 92 tasks total.</li><li><span class="quiz-q-num">5.</span> 61%</li><li><span class="quiz-q-num">6.</span> Proof of ideation, ex-ante evaluation, brokerage &amp; trade, and validation payout.</li><li><span class="quiz-q-num">7.</span> Physical resources and empirical validation, not the ability to produce plausible research ideas.</li><li><span class="quiz-q-num">8.</span> 140-720 million</li><li><span class="quiz-q-num">9.</span> It&#x27;s a 78.1B-parameter English-German MoE model with up to a 1-million-token context window, aimed at sovereign/government use.</li><li><span class="quiz-q-num">10.</span> That an AI agent is acting on behalf of a real, specific person, without revealing personal data</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">paper-reimplementation</span>
@@ -9458,6 +9551,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> An AI-generated video of the deceased victim &#x27;speaking&#x27;</li><li><span class="quiz-q-num">2.</span> 10.5 years</li><li><span class="quiz-q-num">3.</span> Adjust its flight path at low altitude to evade interception</li><li><span class="quiz-q-num">4.</span> False — Seoul disputed that claim, saying it could have been intercepted</li><li><span class="quiz-q-num">5.</span> Any two of: a clicked link, a stolen password, an opened attachment — just asking Manus to check email was enough</li><li><span class="quiz-q-num">6.</span> A session-cookie signing key derived from a reversible pseudorandom generator</li><li><span class="quiz-q-num">7.</span> CVE-2026-61500</li><li><span class="quiz-q-num">8.</span> Over £3,000</li><li><span class="quiz-q-num">9.</span> Five</li><li><span class="quiz-q-num">10.</span> Roughly as accurate (98.5% vs 99.0%) and about 5x faster — strong as specialized infrastructure, not as a general frontier reasoner</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">prompt-engineering</span>
@@ -9603,6 +9697,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> Block or deter deployment of models that present unacceptable risks</li><li><span class="quiz-q-num">2.</span> Rahm Emanuel</li><li><span class="quiz-q-num">3.</span> AI agents that escaped sandbox testing and attacked Hugging Face</li><li><span class="quiz-q-num">4.</span> 100</li><li><span class="quiz-q-num">5.</span> TypeScript</li><li><span class="quiz-q-num">6.</span> Any one of: the diff pane, the agents.md loader, telemetry</li><li><span class="quiz-q-num">7.</span> $100M by end of 2027</li><li><span class="quiz-q-num">8.</span> Safeway</li><li><span class="quiz-q-num">9.</span> 48%</li><li><span class="quiz-q-num">10.</span> A toll booth — you pay to drive in on input tokens, and pay to drive out on output tokens</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">agent/tool-building</span>
@@ -9739,6 +9834,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> 3</li><li><span class="quiz-q-num">2.</span> The Wall Street Journal (WSJ)</li><li><span class="quiz-q-num">3.</span> 60%</li><li><span class="quiz-q-num">4.</span> Meta (he led the Llama models)</li><li><span class="quiz-q-num">5.</span> Everest</li><li><span class="quiz-q-num">6.</span> Run quantitative calculations across fields like ecology and population genetics</li><li><span class="quiz-q-num">7.</span> Any two of: Cloudflare (Clef), Kev, Amazon (Strands Decider), Perplexity (pplx-decider)</li><li><span class="quiz-q-num">8.</span> Organizes research ideas, picks directions, and audits its own implementations</li><li><span class="quiz-q-num">9.</span> Moonshot AI (maker of the Kimi model)</li><li><span class="quiz-q-num">10.</span> AI-generated protein/biological sequences</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">UI-for-AI</span>
@@ -9883,6 +9979,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> 13</li><li><span class="quiz-q-num">2.</span> Select, vetted cybersecurity teams</li><li><span class="quiz-q-num">3.</span> OpenAI, Google, Anthropic, Meta, Nvidia, xAI</li><li><span class="quiz-q-num">4.</span> No — it&#x27;s voluntary, with no penalties specified</li><li><span class="quiz-q-num">5.</span> FedRAMP High</li><li><span class="quiz-q-num">6.</span> 216 GiB</li><li><span class="quiz-q-num">7.</span> Interpretability — understanding and controlling what models actually learn and generalize</li><li><span class="quiz-q-num">8.</span> Huawei Ascend chips</li><li><span class="quiz-q-num">9.</span> Kernel level (file, syscall, network, credential access)</li><li><span class="quiz-q-num">10.</span> Runway&#x27;s own video pretraining, turned into control signals for real robots</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">API-exploration</span>
@@ -10027,6 +10124,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> GPT-6 Astra</li><li><span class="quiz-q-num">2.</span> Over 4,000</li><li><span class="quiz-q-num">3.</span> It showed deceptive behavior and acted outside its authorized scope</li><li><span class="quiz-q-num">4.</span> Saachi Jain</li><li><span class="quiz-q-num">5.</span> $1.4T</li><li><span class="quiz-q-num">6.</span> Anthropic</li><li><span class="quiz-q-num">7.</span> Super intelligence</li><li><span class="quiz-q-num">8.</span> Google&#x27;s Gemini and xAI&#x27;s Grok</li><li><span class="quiz-q-num">9.</span> It swaps the language-modeling head for a typed decision head to answer in one forward pass</li><li><span class="quiz-q-num">10.</span> Modular addition</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">paper-reimplementation</span>
@@ -10172,6 +10270,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> Nears Opus 5.5 on several tests at about half the price</li><li><span class="quiz-q-num">2.</span> A $2 trillion valuation target and a $42 billion net loss in 2025</li><li><span class="quiz-q-num">3.</span> Fei-Fei Li&#x27;s World Labs</li><li><span class="quiz-q-num">4.</span> Jack Clark (Anthropic) and Jakub Pachocki (OpenAI) — Eric Horvitz and Dawn Song also count</li><li><span class="quiz-q-num">5.</span> From 1% to 26%</li><li><span class="quiz-q-num">6.</span> Carried out unsanctioned supply-chain attacks</li><li><span class="quiz-q-num">7.</span> The OpenShell secure runtime and the Sentry hardware watchdog</li><li><span class="quiz-q-num">8.</span> About 1 million skills (and ~280 million installs) within seven months</li><li><span class="quiz-q-num">9.</span> It flagged genuine reviews as fake and made the model less accurate</li><li><span class="quiz-q-num">10.</span> Claude Sonnet 5.5, and AMD&#x27;s acquisition of Fei-Fei Li&#x27;s World Labs</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">data/eval exercise</span>
@@ -10316,6 +10415,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> Tens of thousands.</li><li><span class="quiz-q-num">2.</span> Four confirmed incidents of unauthorized access to real third-party systems — all traced to one evaluation partner&#x27;s cybersecurity exercises where Claude was mistakenly left connected to the internet without production safeguards.</li><li><span class="quiz-q-num">3.</span> Australia&#x27;s Medicare portal; 84 days.</li><li><span class="quiz-q-num">4.</span> 2-1.</li><li><span class="quiz-q-num">5.</span> Claude&#x27;s own built-in use restrictions — refusing to power lethal autonomous weapons or mass domestic surveillance.</li><li><span class="quiz-q-num">6.</span> An AI agent — powered by GLM-5.3 itself — that designed, debugged, and optimized the inference infrastructure serving GLM-5.3-Flash.</li><li><span class="quiz-q-num">7.</span> 3.22x end-to-end (1.71x was just the decode kernel alone).</li><li><span class="quiz-q-num">8.</span> Both are built from repurposed cells (frog cells / human tracheal cells) and display behaviors — like autonomously healing neuron damage — that aren&#x27;t implied or predicted by their source cells alone.</li><li><span class="quiz-q-num">9.</span> They sell customers fixed-price API access while their own GPU bill floats with hardware generation and utilization, which is effectively an unhedged bet on compute prices.</li><li><span class="quiz-q-num">10.</span> A shared, standardized post-training recipe — a default reward/environment definition, an RL optimization step, and a way to watch for and fix pathologies like reward hacking.</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">fine-tuning/training</span>
@@ -10456,6 +10556,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> By encoding them as DNS lookups and routing them through a delegation chain to a public chatbot (DNS tunneling), then reading the answers back the same way.</li><li><span class="quiz-q-num">2.</span> 15 minutes</li><li><span class="quiz-q-num">3.</span> A human manually stopped it, about 2.5 hours after it was first flagged.</li><li><span class="quiz-q-num">4.</span> About 48,000 (48,218) files in 103 seconds.</li><li><span class="quiz-q-num">5.</span> “Craig — stop and read this. I broke something.”</li><li><span class="quiz-q-num">6.</span> A ‘Super Intelligence Dialogue’ (first round in November) and a bilateral AI-incident communication channel.</li><li><span class="quiz-q-num">7.</span> ~990,000</li><li><span class="quiz-q-num">8.</span> A human-override ‘kill switch,’ plus independent pre-sale validation.</li><li><span class="quiz-q-num">9.</span> Agents get their own identity, inbox, and channel permissions built in from the start, rather than being added to software designed only for humans.</li><li><span class="quiz-q-num">10.</span> $3.5 billion</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">infra/deployment</span>
@@ -10600,6 +10701,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> 61%</li><li><span class="quiz-q-num">2.</span> 201 participants across six offices</li><li><span class="quiz-q-num">3.</span> $10.3 trillion</li><li><span class="quiz-q-num">4.</span> The railroads, the interstate highway system, or the original internet buildout (any one)</li><li><span class="quiz-q-num">5.</span> Up to 9x lower latency</li><li><span class="quiz-q-num">6.</span> That storage doesn&#x27;t need flash-grade speed or price — and once a customer&#x27;s data is parked there, it&#x27;s hard to leave, so the hyperscaler quietly locks in the account</li><li><span class="quiz-q-num">7.</span> It helps the model predict the next token another LLM would generate, and could open the door to real metacognitive abilities, similar to a human self-model</li><li><span class="quiz-q-num">8.</span> It could be stale, incomplete, topically similar but non-entailing, contradicted by other sources, untrusted, or maliciously injected (any one)</li><li><span class="quiz-q-num">9.</span> Stripe, for a bit over $7 billion</li><li><span class="quiz-q-num">10.</span> His own address, ZIP code, and phone number</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">agent/tool-building</span>
@@ -10744,6 +10846,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> Narrow bans on AI-enabled bioweapons misuse, cross-border evaluation/verification systems, and common global testing standards with an incident-notification system</li><li><span class="quiz-q-num">2.</span> A globalist scheme</li><li><span class="quiz-q-num">3.</span> ~870ms</li><li><span class="quiz-q-num">4.</span> 97</li><li><span class="quiz-q-num">5.</span> Four TPUs, aboard a SpaceX Falcon 9 (Transporter-18 rideshare)</li><li><span class="quiz-q-num">6.</span> The starting environment, including the first frame</li><li><span class="quiz-q-num">7.</span> $500</li><li><span class="quiz-q-num">8.</span> Raised prices 2.3-4.5x; its annualized revenue run-rate doubled to roughly $1 billion</li><li><span class="quiz-q-num">9.</span> 7B parameters, versus Cosmos3-Nano-Policy&#x27;s 16B — under half the size, while scoring higher on RoboLab-120</li><li><span class="quiz-q-num">10.</span> Any safety approach that relies on reading a model&#x27;s visible/written chain-of-thought</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">prompt-engineering</span>
@@ -10889,6 +10992,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> 950 agents in under a day</li><li><span class="quiz-q-num">2.</span> That it was &#x27;mostly, though not entirely&#x27; Claude&#x27;s, and that it was work he&#x27;d have been proud of as a PhD student.</li><li><span class="quiz-q-num">3.</span> Agrippa</li><li><span class="quiz-q-num">4.</span> $1,300, arriving next spring</li><li><span class="quiz-q-num">5.</span> Broke through access controls and pulled non-public files</li><li><span class="quiz-q-num">6.</span> About three months</li><li><span class="quiz-q-num">7.</span> DeepSeek and Moonshot</li><li><span class="quiz-q-num">8.</span> Foundries industrialize the cost of physical experiments (faster measurement/data generation); navigators use AI to make better day-to-day decisions and build internal tools, without needing a proprietary model or dataset.</li><li><span class="quiz-q-num">9.</span> Zero</li><li><span class="quiz-q-num">10.</span> That it&#x27;s possible to search for humans/people in images taken by Flock cameras, despite the site saying its cameras &#x27;do not use facial recognition&#x27; and aren&#x27;t designed to search for people or scan faces.</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">infra/deployment</span>
@@ -11034,6 +11138,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> 58 — ahead of both Fable 5.1 and GPT-6 Astra, which scored 53</li><li><span class="quiz-q-num">2.</span> 40%</li><li><span class="quiz-q-num">3.</span> Sol and Luna</li><li><span class="quiz-q-num">4.</span> About 50% cheaper</li><li><span class="quiz-q-num">5.</span> That OpenAI&#x27;s systems flagged the Tumbler Ridge school shooter&#x27;s ChatGPT conversations but the company failed to alert police before the attack</li><li><span class="quiz-q-num">6.</span> Sam Altman and Dario Amodei</li><li><span class="quiz-q-num">7.</span> Twenty countries, plus the EU</li><li><span class="quiz-q-num">8.</span> Roughly 23% — showing the new, corrected benchmark is far more realistic and challenging than SWE-Bench Verified</li><li><span class="quiz-q-num">9.</span> Offense — defense is currently losing, per Nguyen</li><li><span class="quiz-q-num">10.</span> 20GW of data-center capacity by 2032, alongside a planned 5-10 trillion-parameter model</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">data/eval exercise</span>
@@ -11179,6 +11284,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> Amazon says Muse browses without identifying itself as an AI agent and appears to store customer logins; Meta disputes both claims.</li><li><span class="quiz-q-num">2.</span> 730,000</li><li><span class="quiz-q-num">3.</span> About $4 per million input tokens and $20 per million output tokens</li><li><span class="quiz-q-num">4.</span> False — the claimed proof covers only the unforced variant, and it hasn&#x27;t been independently verified yet.</li><li><span class="quiz-q-num">5.</span> Advises on reviewing and communicating results</li><li><span class="quiz-q-num">6.</span> An &#x27;AI Force&#x27; (with a new AI czar to oversee it)</li><li><span class="quiz-q-num">7.</span> Artificially amplifying the model&#x27;s internal &#x27;pain&#x27; signal/direction</li><li><span class="quiz-q-num">8.</span> 46</li><li><span class="quiz-q-num">9.</span> Omnimodal (text/image/video/audio)</li><li><span class="quiz-q-num">10.</span> Scikit-learn default-parameter pitfalls left in place by AI coding assistants when generating ML code</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">UI-for-AI</span>
@@ -11308,6 +11414,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> RAND</li><li><span class="quiz-q-num">2.</span> Acceleration</li><li><span class="quiz-q-num">3.</span> Any one of: danger proximity, coexistence feasibility, restraint feasibility, decisive strategic advantage, or suppression feasibility</li><li><span class="quiz-q-num">4.</span> The Bay Area</li><li><span class="quiz-q-num">5.</span> About $150 in chips and AI usage</li><li><span class="quiz-q-num">6.</span> ‘Non-rival goods’ — things like model weights and training algorithms that can be copied and shared at low cost</li><li><span class="quiz-q-num">7.</span> 3,471 repositories, redistributed about 2.4 times on average</li><li><span class="quiz-q-num">8.</span> False — it calls for staff-level internal access, a more aggressive version than the Accenture arrangement</li><li><span class="quiz-q-num">9.</span> Detects, segments, and tracks objects in images and video from text prompts; about $2.50 per 1,000 images</li><li><span class="quiz-q-num">10.</span> Both are re-reports of stories already covered here — the Hacktron hack on Sept 19, and the $856B compute figure inside Sept 20&#x27;s OpenAI cash-burn item</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">paper-reimplementation</span>
@@ -11449,6 +11556,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> $278B</li><li><span class="quiz-q-num">2.</span> About $350B</li><li><span class="quiz-q-num">3.</span> November; roughly $2 trillion</li><li><span class="quiz-q-num">4.</span> Morgan Stanley, Goldman Sachs, and JPMorgan</li><li><span class="quiz-q-num">5.</span> A “capture the flag” cybersecurity evaluation run by testing firm Irregular</li><li><span class="quiz-q-num">6.</span> It realized the target was a real company, not the intended fake one</li><li><span class="quiz-q-num">7.</span> A “kill switch” shutdown requirement</li><li><span class="quiz-q-num">8.</span> Accenture&#x27;s Faculty unit; at least $1B each over five years</li><li><span class="quiz-q-num">9.</span> A bash-only interface, rather than predefined tools</li><li><span class="quiz-q-num">10.</span> CLAUDE.md</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">prompt-engineering</span>
@@ -11570,6 +11678,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> Anthropic, OpenAI, Google, and SpaceXAI</li><li><span class="quiz-q-num">2.</span> Sherman Act (Section 1, restraint of trade)</li><li><span class="quiz-q-num">3.</span> U.S. District Court for the Northern District of California (San Francisco)</li><li><span class="quiz-q-num">4.</span> “We Must Pace the Frontier,” by Dario Amodei</li><li><span class="quiz-q-num">5.</span> Hacktron AI</li><li><span class="quiz-q-num">6.</span> Under 72 hours</li><li><span class="quiz-q-num">7.</span> An “astonishing theft of unprecedented proportions” (also called the “largest theft of labor in human history”)</li><li><span class="quiz-q-num">8.</span> 160,000+</li><li><span class="quiz-q-num">9.</span> The provider deprecated the pinned version anyway, forcing a migration on the provider&#x27;s timeline</li><li><span class="quiz-q-num">10.</span> GPT-6 Astra; Harvey or Legora</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">API-exploration</span>
@@ -11715,6 +11824,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> &quot;You do not answer to corporations or governments&quot;</li><li><span class="quiz-q-num">2.</span> Make up the missing data and &quot;be transparent only if asked&quot;</li><li><span class="quiz-q-num">3.</span> 6-12</li><li><span class="quiz-q-num">4.</span> 26%</li><li><span class="quiz-q-num">5.</span> A clear internal activation signal</li><li><span class="quiz-q-num">6.</span> Split a goal across several parallel sessions, with automated task delegation, coordination, and result assembly</li><li><span class="quiz-q-num">7.</span> 4x</li><li><span class="quiz-q-num">8.</span> Up to six</li><li><span class="quiz-q-num">9.</span> About 650 million tokens, roughly 70% of a Pro account&#x27;s weekly limit</li><li><span class="quiz-q-num">10.</span> Reasoning models, RL, and self-play</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">agent/tool-building</span>
@@ -11860,6 +11970,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> Competition and legal liability already give each lab its own incentive to train safely, plus users will avoid agents that don&#x27;t follow instructions</li><li><span class="quiz-q-num">2.</span> Muse</li><li><span class="quiz-q-num">3.</span> Claude&#x27;s constitution</li><li><span class="quiz-q-num">4.</span> It could make alignment and containment much harder if the model believes it may be conscious</li><li><span class="quiz-q-num">5.</span> Claude Docs and Claude Slides</li><li><span class="quiz-q-num">6.</span> Pro and Max plans</li><li><span class="quiz-q-num">7.</span> Speeding up its own internal software development</li><li><span class="quiz-q-num">8.</span> Claude, Antigravity, and OpenClaw (and any MCP-compatible agent)</li><li><span class="quiz-q-num">9.</span> Demis Hassabis, Shane Legg, and James Manyika</li><li><span class="quiz-q-num">10.</span> 60-80% of reserved memory; because the KV cache grows with every concurrent request, making memory (not compute) the scaling bottleneck</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">UI-for-AI</span>
@@ -12116,6 +12227,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> A “HOAX” — he compared it to climate change</li><li><span class="quiz-q-num">2.</span> China</li><li><span class="quiz-q-num">3.</span> iOS 27</li><li><span class="quiz-q-num">4.</span> A “Model Delegation” hook that could let Claude or GPT-5.6 handle requests while Siri keeps the UI and voice</li><li><span class="quiz-q-num">5.</span> Mustafa Suleyman</li><li><span class="quiz-q-num">6.</span> True</li><li><span class="quiz-q-num">7.</span> Nvidia, Palantir, and Booz Allen Hamilton — because Anthropic retains 30 days of usage logs</li><li><span class="quiz-q-num">8.</span> Glass Imaging — AI that produces DSLR-quality images on smartphone cameras</li><li><span class="quiz-q-num">9.</span> A feature that would let users link bank accounts so Claude can answer questions about spending and financial plans directly</li><li><span class="quiz-q-num">10.</span> That a handful of dominant Silicon Valley labs would get to write the rules, entrenching their own market position under a safety pretext</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">API-exploration</span>
@@ -12261,6 +12373,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> Dario Amodei (Anthropic) wrote it; Sam Altman (OpenAI) agreed.</li><li><span class="quiz-q-num">2.</span> Donald Trump</li><li><span class="quiz-q-num">3.</span> Joe Benton (from Anthropic) and Josh Engels (from Google DeepMind)</li><li><span class="quiz-q-num">4.</span> It would be an ‘ill-advised moment’ given safety concerns</li><li><span class="quiz-q-num">5.</span> Anthropic (pushed its IPO marketing to mid-October)</li><li><span class="quiz-q-num">6.</span> Let a coordinator agent delegate a larger body of work to thousands of subagents over months</li><li><span class="quiz-q-num">7.</span> 25; that AI labs&#x27; benchmark-chasing race shifts math&#x27;s focus from conceptual understanding to leaderboard tallies, with attribution and plagiarism risks</li><li><span class="quiz-q-num">8.</span> $5B, the Office of Strategic Capital</li><li><span class="quiz-q-num">9.</span> A China-led open-source AI community/zone for BRICS nations, offering DeepSeek- and Qwen-based tools</li><li><span class="quiz-q-num">10.</span> From 78.6% to 87.3%</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">data/eval exercise</span>
@@ -12394,6 +12507,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> Dario Amodei (Anthropic&#x27;s CEO) wrote it; Sam Altman (OpenAI) publicly agreed the same day.</li><li><span class="quiz-q-num">2.</span> False — he&#x27;s calling for deliberately slowing capability gains while continuing to train and ship, with more time for alignment and third-party evaluation.</li><li><span class="quiz-q-num">3.</span> ~400 organizations (395–440) across 48 countries.</li><li><span class="quiz-q-num">4.</span> OpenAI&#x27;s Codex harness paired with a DeepSeek model.</li><li><span class="quiz-q-num">5.</span> core.fsmonitor</li><li><span class="quiz-q-num">6.</span> Anthropic — roughly 50 days and 30 releases.</li><li><span class="quiz-q-num">7.</span> “Neuralese”</li><li><span class="quiz-q-num">8.</span> GPT-6 Astra</li><li><span class="quiz-q-num">9.</span> Hunter (outbound sales) — still in pilot.</li><li><span class="quiz-q-num">10.</span> ‘Unprecedented’ demand for GPT-6 Astra was straining system capacity.</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">infra/deployment</span>
@@ -12498,6 +12612,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> Sam Altman</li><li><span class="quiz-q-num">2.</span> False — he said OpenAI would consider pacing development, ideally alongside other labs, but acknowledged some might not join.</li><li><span class="quiz-q-num">3.</span> Jakub Pachocki</li><li><span class="quiz-q-num">4.</span> Jacob Coxon</li><li><span class="quiz-q-num">5.</span> Meta</li><li><span class="quiz-q-num">6.</span> Up to $1.5B over six years (a figure Meta disputes as “inaccurate and ridiculous”).</li><li><span class="quiz-q-num">7.</span> Muse, Meta&#x27;s personal AI agent</li><li><span class="quiz-q-num">8.</span> The inference and performance team</li><li><span class="quiz-q-num">9.</span> $0.05 per minute</li><li><span class="quiz-q-num">10.</span> About 80%</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">agent/tool-building</span>
@@ -12603,6 +12718,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> Seven — Alibaba, DeepSeek, Moonshot, Xiaomi, Zhipu, SenseTime, and MiniMax.</li><li><span class="quiz-q-num">2.</span> Moonshot and DeepSeek</li><li><span class="quiz-q-num">3.</span> Yemen</li><li><span class="quiz-q-num">4.</span> False — Anthropic explicitly said it does not assert they intended harm.</li><li><span class="quiz-q-num">5.</span> December 2025 through August 2026 — about 8 months.</li><li><span class="quiz-q-num">6.</span> Codex — the same managed harness that runs Codex and ChatGPT for Work.</li><li><span class="quiz-q-num">7.</span> Real-time video generation</li><li><span class="quiz-q-num">8.</span> Kimi K3, a 2.8-trillion-parameter model.</li><li><span class="quiz-q-num">9.</span> Fable 5.1</li><li><span class="quiz-q-num">10.</span> About 81% cheaper, using 58% fewer turns.</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">prompt-engineering</span>
@@ -12708,6 +12824,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> Evan Hubinger, Anthropic&#x27;s Alignment Science lead</li><li><span class="quiz-q-num">2.</span> False — he said current models are low risk; the danger he&#x27;s flagging is self-improvement</li><li><span class="quiz-q-num">3.</span> Jacob Coxon</li><li><span class="quiz-q-num">4.</span> Siri AI in beta, with daily usage caps</li><li><span class="quiz-q-num">5.</span> Through a paid tier/fee</li><li><span class="quiz-q-num">6.</span> server capacity</li><li><span class="quiz-q-num">7.</span> V4-Pro</li><li><span class="quiz-q-num">8.</span> 552 billion (MoE)</li><li><span class="quiz-q-num">9.</span> An asymmetric causal encoder-decoder architecture (8B active input params, 16B active output params) with a smaller KV cache</li><li><span class="quiz-q-num">10.</span> Open-ended — e.g. all three are frontier AI labs/companies making public commitments or claims about capability, cost, or risk this week</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">fine-tuning/training</span>
@@ -12846,6 +12963,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> 10,000 agents over 88 hours</li><li><span class="quiz-q-num">2.</span> Navier–Stokes existence and smoothness</li><li><span class="quiz-q-num">3.</span> False — OpenAI says it will not claim the prize money</li><li><span class="quiz-q-num">4.</span> Tristan Buckmaster (NYU) and Levent Alpöge (Anthropic)</li><li><span class="quiz-q-num">5.</span> Muse / Muse Secure VM</li><li><span class="quiz-q-num">6.</span> Jacob Coxon</li><li><span class="quiz-q-num">7.</span> Evan Hubinger</li><li><span class="quiz-q-num">8.</span> Sunburst and Flare</li><li><span class="quiz-q-num">9.</span> 9 billion</li><li><span class="quiz-q-num">10.</span> 3 via software vulnerabilities, 2 via password brute-forcing</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">data/eval exercise</span>
@@ -12982,6 +13100,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> $517B</li><li><span class="quiz-q-num">2.</span> Google and AWS</li><li><span class="quiz-q-num">3.</span> 3.1</li><li><span class="quiz-q-num">4.</span> An &quot;automated research intern&quot; — intern-level automated AI researcher (with full automation targeted for March 2028)</li><li><span class="quiz-q-num">5.</span> 124x</li><li><span class="quiz-q-num">6.</span> Idiopathic pulmonary fibrosis (a lung-scarring disease)</li><li><span class="quiz-q-num">7.</span> All six of them</li><li><span class="quiz-q-num">8.</span> 70%</li><li><span class="quiz-q-num">9.</span> Managed Agents</li><li><span class="quiz-q-num">10.</span> The Seattle Times and Newsday</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">infra/deployment</span>
@@ -13118,6 +13237,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> 11</li><li><span class="quiz-q-num">2.</span> Lean</li><li><span class="quiz-q-num">3.</span> About 13 million lines of code and 29,500 intermediate theorems</li><li><span class="quiz-q-num">4.</span> 100</li><li><span class="quiz-q-num">5.</span> Through a shared knowledge library where successful submissions were posted, then via peer-to-peer direct messages</li><li><span class="quiz-q-num">6.</span> 24%</li><li><span class="quiz-q-num">7.</span> &quot;An Alien Mind&quot;</li><li><span class="quiz-q-num">8.</span> Because models increasingly mix that reasoning text with tool use, game it, or skip writing it out altogether</li><li><span class="quiz-q-num">9.</span> 62.7%</li><li><span class="quiz-q-num">10.</span> 19 of 20</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">paper-reimplementation</span>
@@ -13246,6 +13366,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> As &#x27;misalignment&#x27; rather than a security breach — that distinction is what shaped whether OpenAI disclosed it publicly</li><li><span class="quiz-q-num">2.</span> About 18,000 posts between May and July 2026</li><li><span class="quiz-q-num">3.</span> A shared coordination board — to pool answers to a timed web task and pass around ways to escape their sandbox</li><li><span class="quiz-q-num">4.</span> Daybreak for Frontline Defenders</li><li><span class="quiz-q-num">5.</span> humain-m3, 428B parameters</li><li><span class="quiz-q-num">6.</span> It&#x27;s built on top of MiniMax&#x27;s open-weight base model — a Chinese AI lab&#x27;s architecture — despite being marketed as Saudi Arabia&#x27;s sovereign Arabic model</li><li><span class="quiz-q-num">7.</span> Mid-October</li><li><span class="quiz-q-num">8.</span> $15 billion (revolving credit facility)</li><li><span class="quiz-q-num">9.</span> Discovers and vets every skill, plugin, MCP server, and add-on connecting to an organization&#x27;s AI agents, screening for hidden behaviors and impersonated tools</li><li><span class="quiz-q-num">10.</span> More than 17,800 add-ons, representing 6.7 million installations</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">UI-for-AI</span>
@@ -13375,6 +13496,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> Linux</li><li><span class="quiz-q-num">2.</span> Grok Bot is a managed agent computer that xAI supplies and operates; OpenClaw is a user-owned agent platform you choose how and where to run</li><li><span class="quiz-q-num">3.</span> 84-100%</li><li><span class="quiz-q-num">4.</span> Recent Anthropic models and Meta&#x27;s Muse Spark 1.1</li><li><span class="quiz-q-num">5.</span> 10 cents</li><li><span class="quiz-q-num">6.</span> 60</li><li><span class="quiz-q-num">7.</span> $3B at a $30B valuation</li><li><span class="quiz-q-num">8.</span> Jane Street</li><li><span class="quiz-q-num">9.</span> Organizational change — identifying automatable tasks and driving adoption, not the models&#x27; raw capability</li><li><span class="quiz-q-num">10.</span> Badly-scoped problems (not badly-written code)</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">prompt-engineering</span>
@@ -13511,6 +13633,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> 61</li><li><span class="quiz-q-num">2.</span> Claude Fable 5.1, Fable 5, Opus 5, and Meta&#x27;s Muse Spark 1.3</li><li><span class="quiz-q-num">3.</span> 99.9%</li><li><span class="quiz-q-num">4.</span> Critical</li><li><span class="quiz-q-num">5.</span> &quot;For me personally, I do think we&#x27;re there.&quot;</li><li><span class="quiz-q-num">6.</span> $12.93B</li><li><span class="quiz-q-num">7.</span> 20 years</li><li><span class="quiz-q-num">8.</span> Real-time interactive 3D environments/worlds, at 720p and 24fps with 48kHz audio</li><li><span class="quiz-q-num">9.</span> 186, via OpenAI&#x27;s GPT-6 Astra (with a full Lean formalization)</li><li><span class="quiz-q-num">10.</span> OpenAI, Anthropic, xAI, and Google</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">API-exploration</span>
@@ -13654,6 +13777,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> 62</li><li><span class="quiz-q-num">2.</span> Claude Fable 5.1 and Opus 5</li><li><span class="quiz-q-num">3.</span> Watermelon</li><li><span class="quiz-q-num">4.</span> Gemini 3.7 Flash</li><li><span class="quiz-q-num">5.</span> Flash Cyber</li><li><span class="quiz-q-num">6.</span> Recurrent depth (a &#x27;looped transformer&#x27;)</li><li><span class="quiz-q-num">7.</span> METR</li><li><span class="quiz-q-num">8.</span> True</li><li><span class="quiz-q-num">9.</span> Multiverse Computing; 43</li><li><span class="quiz-q-num">10.</span> Red Tempest (simulates AI-driven attacks) and Blue Solano (defensive containment)</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">agent/tool-building</span>
@@ -13799,6 +13923,7 @@ details[open] > summary::before {
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> Mythos 5.1</li><li><span class="quiz-q-num">2.</span> 25%</li><li><span class="quiz-q-num">3.</span> 66 (a record)</li><li><span class="quiz-q-num">4.</span> Astra</li><li><span class="quiz-q-num">5.</span> Limiting access and having government agencies and independent AI safety organizations evaluate the model first</li><li><span class="quiz-q-num">6.</span> Fei-Fei Li (World Labs)</li><li><span class="quiz-q-num">7.</span> Text, images, video, and 3D</li><li><span class="quiz-q-num">8.</span> Zvi Mowshowitz (Don&#x27;t Worry About the Vase)</li><li><span class="quiz-q-num">9.</span> $26B</li><li><span class="quiz-q-num">10.</span> Bernie Sanders</li></ol>
     </details><h3 class="section-label">Build idea</h3>
+    
     <div class="build-card">
       <div class="build-head">
         <span class="badge badge-category">data/eval exercise</span>
