@@ -571,7 +571,40 @@ details[open] > summary::before {
     <details class="answers">
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> Slipping beyond our control</li><li><span class="quiz-q-num">2.</span> Governments and national laboratories</li><li><span class="quiz-q-num">3.</span> 0.008%</li><li><span class="quiz-q-num">4.</span> Alignment faking</li><li><span class="quiz-q-num">5.</span> OAuth</li><li><span class="quiz-q-num">6.</span> Claude Tag and Claude Managed Agents</li><li><span class="quiz-q-num">7.</span> Remove unhelpful structure/scaffolding from the harness rather than adding more</li><li><span class="quiz-q-num">8.</span> November 30, 2026</li><li><span class="quiz-q-num">9.</span> Generating video</li><li><span class="quiz-q-num">10.</span> The Artificial Analysis Intelligence Index</li></ol>
-    </details><h3 class="section-label">Build idea</h3><p class="build-pending">Build idea lands at 11:30am</p></div>
+    </details><h3 class="section-label">Build idea</h3>
+    <p class="day-intro build-recap">Been quiet on these — here&#x27;s a quick one to jump back in with.</p>
+    <div class="build-card">
+      <div class="build-head">
+        <span class="badge badge-category">fine-tuning/training</span>
+      </div>
+      <p class="build-pitch">Feel what a LoRA adapter actually changes — no training required.</p>
+      <div class="build-field">
+        <h4>Why</h4>
+        <p>Today&#x27;s reading flagged lightweight, harness-specific tuning (adapters) as a live trend. This gives you a hands-on, no-setup feel for what an adapter actually changes in a model&#x27;s behavior, before you ever train one yourself — a gentle way back in.</p>
+      </div>
+      <div class="build-field">
+        <h4>Plan</h4>
+        <ol class="plan-list"><li><span class="plan-step">Find a small base model on Hugging Face Hub, then search for a public LoRA adapter trained on top of it (filter by base model tag)</span>
+            <span class="badge badge-mono">7 min</span></li><li><span class="plan-step">Query the base model via the HF Inference API with one tool-calling-style prompt (e.g. &quot;call a get_weather(city) function for Paris&quot;)</span>
+            <span class="badge badge-mono">6 min</span></li><li><span class="plan-step">Query the adapter-tuned variant of the same base model with the identical prompt</span>
+            <span class="badge badge-mono">6 min</span></li><li><span class="plan-step">Diff the two raw outputs side by side and name one concrete behavior the adapter changed (format, tool-call syntax, verbosity, etc.)</span>
+            <span class="badge badge-mono">6 min</span></li></ol>
+      </div>
+      <div class="build-field">
+        <h4>Done looks like</h4>
+        <p>Two raw outputs side by side, with one specific, nameable difference you can attribute to the adapter.</p>
+      </div>
+      
+        <div class="build-field">
+          <h4>Stretch goal</h4>
+          <p>Run a prompt outside the adapter&#x27;s training domain and see where the tuned behavior breaks down.</p>
+        </div>
+      
+        <div class="build-field">
+          <h4>Tools</h4>
+          <ul class="tools-list"><li>Hugging Face Hub (model search)</li><li>Hugging Face Inference API</li><li>PEFT (reference only — no local training needed)</li></ul>
+        </div>
+    </div></div>
   </section>
 
   

@@ -15763,6 +15763,36 @@
         }
       ]
     },
-    "build": null
+    "build": {
+      "recap": "Been quiet on these — here's a quick one to jump back in with.",
+      "pitch": "Feel what a LoRA adapter actually changes — no training required.",
+      "category": "fine-tuning/training",
+      "why": "Today's reading flagged lightweight, harness-specific tuning (adapters) as a live trend. This gives you a hands-on, no-setup feel for what an adapter actually changes in a model's behavior, before you ever train one yourself — a gentle way back in.",
+      "plan": [
+        {
+          "step": "Find a small base model on Hugging Face Hub, then search for a public LoRA adapter trained on top of it (filter by base model tag)",
+          "minutes": 7
+        },
+        {
+          "step": "Query the base model via the HF Inference API with one tool-calling-style prompt (e.g. \"call a get_weather(city) function for Paris\")",
+          "minutes": 6
+        },
+        {
+          "step": "Query the adapter-tuned variant of the same base model with the identical prompt",
+          "minutes": 6
+        },
+        {
+          "step": "Diff the two raw outputs side by side and name one concrete behavior the adapter changed (format, tool-call syntax, verbosity, etc.)",
+          "minutes": 6
+        }
+      ],
+      "done_looks_like": "Two raw outputs side by side, with one specific, nameable difference you can attribute to the adapter.",
+      "stretch_goal": "Run a prompt outside the adapter's training domain and see where the tuned behavior breaks down.",
+      "tools": [
+        "Hugging Face Hub (model search)",
+        "Hugging Face Inference API",
+        "PEFT (reference only — no local training needed)"
+      ]
+    }
   }
 ]
