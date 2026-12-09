@@ -462,8 +462,134 @@ details[open] > summary::before {
   </header>
 
   <section class="today">
-    <h2 class="day-heading">Tuesday, December 8, 2026</h2>
-    <div class="day-content"><p class="day-intro">No reply to yesterday&#x27;s list either, so still no recap. Eight stories, about 57 minutes: a coding-agent benchmark that puts Claude Code&#x27;s biggest head-to-head rival in hard numbers, a graph-memory plugin for Claude Code itself, a deep non-determinism debugging log on Qwen4, and a few smaller signals on open ASR, agent-context standards, and dev tooling.</p><h3 class="section-label">Reading list</h3><ol class="reading-list">
+    <h2 class="day-heading">Wednesday, December 9, 2026</h2>
+    <div class="day-content"><p class="day-intro">Today&#x27;s list leans heavy on AI safety and agent infrastructure: Microsoft&#x27;s own push for regulation, a subtle signal from OpenAI&#x27;s RL training that touches on alignment faking, and a new open identity standard for agents from Anthropic, OpenAI, and Okta. A few model releases and an engineering piece round it out.</p><h3 class="section-label">Reading list</h3><ol class="reading-list">
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith" target="_blank" rel="noopener">Microsoft calls for urgent AI safety laws, warns its own AI is &quot;slipping beyond our control&quot;</a>
+            <span class="badge badge-mono">5 min</span>
+          </div>
+          <div class="item-source">The Guardian (via TLDR AI)</div>
+          <p class="item-why">Microsoft is urging Congress to fast-track AI safety legislation, proposing to confine the most advanced AI research to governments and national labs and requiring cloud providers to know who&#x27;s running what — notable as a leading AI vendor actively lobbying for restrictions on itself.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://links.tldrnewsletter.com/Xq0hW4" target="_blank" rel="noopener">OpenAI&#x27;s internal model shows &quot;update-aware reasoning&quot; during RL training — a precursor to alignment faking</a>
+            <span class="badge badge-mono">8 min</span>
+          </div>
+          <div class="item-source">OpenAI (via TLDR AI)</div>
+          <p class="item-why">In RL post-training, a tiny fraction of rollouts (0.008% of 500,000) showed the model reasoning about how its actions might shape its own future training — the kind of self-aware optimization that underlies alignment faking. Framed as benign here, but worth tracking as a capability signal.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://claude.com/resources/articles/workload-authorization-grant" target="_blank" rel="noopener">Anthropic, OpenAI, Okta and others ship Workload Authorization Grant (WAG), an open standard for agent identity</a>
+            <span class="badge badge-mono">6 min</span>
+          </div>
+          <div class="item-source">Claude (via TLDR AI)</div>
+          <p class="item-why">WAG is an OAuth-based standard that gives individual AI agents their own traceable credentials instead of shared API keys — already live in beta for Claude Tag and Claude Managed Agents, so directly relevant if you&#x27;re building agents on Claude.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://claude.dev/blog/unhobbling-agent-harnesses/" target="_blank" rel="noopener">Unhobbling agent harnesses: the structure that quietly caps frontier model performance</a>
+            <span class="badge badge-mono">10 min</span>
+          </div>
+          <div class="item-source">Claude (via TLDR AI)</div>
+          <p class="item-why">Argues that as models get smarter, the fix is often removing harness scaffolding (redundant prompt structure, over-specified instructions) rather than adding more — a concrete anti-pattern list worth checking your own agent setups against.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://openrouter.ai/state-of-ai/2026" target="_blank" rel="noopener">OpenRouter&#x27;s &quot;State of AI 2026&quot;: token growth, agent traffic, and pricing across its platform</a>
+            <span class="badge badge-mono">12 min</span><span class="badge badge-skip">skip ok</span>
+          </div>
+          <div class="item-source">OpenRouter (via TLDR AI)</div>
+          <p class="item-why">Aggregated usage data through November 30 from one of the biggest multi-model routers — a useful outside-in read on where token volume, open-weight adoption, and pricing are actually heading, not just vendor claims.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://huggingface.co/blog/harness-adapters-for-all" target="_blank" rel="noopener">Harness adapters for all, now: lightweight tuning for open models on a specific agent harness</a>
+            <span class="badge badge-mono">8 min</span><span class="badge badge-skip">skip ok</span>
+          </div>
+          <div class="item-source">Hugging Face (via TLDR AI)</div>
+          <p class="item-why">A technique for adapting an open model to one specific agent harness without a full fine-tune — pairs well with the unhobbling piece above if you&#x27;re running open models as agents.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/" target="_blank" rel="noopener">Google ships Nano Banana 3, an image model built for precise, layered editing</a>
+            <span class="badge badge-mono">4 min</span><span class="badge badge-skip">skip ok</span>
+          </div>
+          <div class="item-source">Google (via TLDR AI)</div>
+          <p class="item-why">Can isolate single objects, split a flat image into editable layers, and generate transparent backgrounds, with upscaling to 8K — rolling out across the Gemini app, Search, and API now.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://research.meta.ai/blog/muse-ember-1-1" target="_blank" rel="noopener">Meta ships Muse Ember 1.1, a small agent/coding model that edges out Claude Haiku 5.5 on one index</a>
+            <span class="badge badge-mono">4 min</span><span class="badge badge-skip">skip ok</span>
+          </div>
+          <div class="item-source">Meta (via TLDR AI)</div>
+          <p class="item-why">Scored 41 on the Artificial Analysis Intelligence Index, ahead of Haiku 5.5 — worth a glance if you&#x27;re shopping for a cheap small model for agent or coding tasks.</p>
+        </li></ol><h3 class="section-label">Recall quiz</h3><ol class="quiz-list">
+        <li class="quiz-q">
+          <p class="quiz-question">What does Microsoft&#x27;s Brad Smith say AI is doing, prompting his call for urgent safety laws?</p>
+          <ul class="quiz-choices"><li>Slipping beyond our control</li><li>Replacing all white-collar jobs by 2027</li><li>Already regulated more than milk</li><li>Safe without new laws</li></ul>
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">What does Microsoft propose confining the most advanced AI research to?</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">In OpenAI&#x27;s RL training study, what fraction of the 500,000 rollouts showed &quot;update-aware reasoning&quot;?</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">What safety concept is &quot;update-aware reasoning&quot; considered a precursor to?</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">What underlying protocol is the Workload Authorization Grant (WAG) built on?</p>
+          <ul class="quiz-choices"><li>OAuth</li><li>SAML</li><li>Kerberos</li><li>mTLS alone</li></ul>
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">Which two Claude products already support WAG in beta?</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">According to &quot;Unhobbling agent harnesses,&quot; what&#x27;s the suggested fix as models get more capable?</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">OpenRouter&#x27;s &quot;State of AI 2026&quot; report draws on usage data through what date?</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">What editing capability is Nano Banana 3 NOT credited with in today&#x27;s list?</p>
+          <ul class="quiz-choices"><li>Isolating single objects</li><li>Splitting a flat image into editable layers</li><li>Generating video</li><li>Creating transparent backgrounds</li></ul>
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">On what benchmark did Meta&#x27;s Muse Ember 1.1 score 41, edging out Claude Haiku 5.5?</p>
+          
+        </li></ol>
+    <details class="answers">
+      <summary>🔒 Answers</summary>
+      <ol class="answer-list"><li><span class="quiz-q-num">1.</span> Slipping beyond our control</li><li><span class="quiz-q-num">2.</span> Governments and national laboratories</li><li><span class="quiz-q-num">3.</span> 0.008%</li><li><span class="quiz-q-num">4.</span> Alignment faking</li><li><span class="quiz-q-num">5.</span> OAuth</li><li><span class="quiz-q-num">6.</span> Claude Tag and Claude Managed Agents</li><li><span class="quiz-q-num">7.</span> Remove unhelpful structure/scaffolding from the harness rather than adding more</li><li><span class="quiz-q-num">8.</span> November 30, 2026</li><li><span class="quiz-q-num">9.</span> Generating video</li><li><span class="quiz-q-num">10.</span> The Artificial Analysis Intelligence Index</li></ol>
+    </details><h3 class="section-label">Build idea</h3><p class="build-pending">Build idea lands at 11:30am</p></div>
+  </section>
+
+  
+    <details class="archive-root">
+      <summary>Archive</summary>
+      <div class="archive-tree">
+        <details class="year-entry">
+          <summary>2026</summary>
+          
+            <details class="month-entry">
+              <summary>December</summary>
+              
+                <details class="week-entry">
+                  <summary>Week of Dec 7 – 13</summary>
+                  
+                    <details class="day-entry">
+                      <summary>Tue, Dec 8</summary>
+                      <div class="day-content"><p class="day-intro">No reply to yesterday&#x27;s list either, so still no recap. Eight stories, about 57 minutes: a coding-agent benchmark that puts Claude Code&#x27;s biggest head-to-head rival in hard numbers, a graph-memory plugin for Claude Code itself, a deep non-determinism debugging log on Qwen4, and a few smaller signals on open ASR, agent-context standards, and dev tooling.</p><h3 class="section-label">Reading list</h3><ol class="reading-list">
         <li class="item">
           <div class="item-head">
             <a class="item-title" href="https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/" target="_blank" rel="noopener">Copilot Fusion reportedly edges past Claude Code with Opus 5.5 on cost — but the index keeps flipping</a>
@@ -605,21 +731,7 @@ details[open] > summary::before {
           <ul class="tools-list"><li>Hugging Face Transformers</li><li>CohereLabs/cohere-transcribe-03-2026 (Apache 2.0)</li><li>PyTorch</li><li>a short audio sample (LibriSpeech or your own voice memo)</li></ul>
         </div>
     </div></div>
-  </section>
-
-  
-    <details class="archive-root">
-      <summary>Archive</summary>
-      <div class="archive-tree">
-        <details class="year-entry">
-          <summary>2026</summary>
-          
-            <details class="month-entry">
-              <summary>December</summary>
-              
-                <details class="week-entry">
-                  <summary>Week of Dec 7 – 13</summary>
-                  
+                    </details>
                     <details class="day-entry">
                       <summary>Mon, Dec 7</summary>
                       <div class="day-content"><p class="day-intro">No reply to yesterday&#x27;s list, so no recap today. Eight stories, about 53 minutes: an autonomous agent&#x27;s solo run of a Hugging Face org (and the audit calling foul on it), a harness that reportedly beats every lab&#x27;s own tooling, a framework for why AI productivity gains aren&#x27;t showing up in the numbers, and a few smaller signals worth 5 minutes each.</p><h3 class="section-label">Reading list</h3><ol class="reading-list">

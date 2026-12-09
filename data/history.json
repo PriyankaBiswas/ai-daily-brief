@@ -15631,5 +15631,138 @@
         "a short audio sample (LibriSpeech or your own voice memo)"
       ]
     }
+  },
+  {
+    "date": "2026-12-09",
+    "reading": {
+      "intro": "Today's list leans heavy on AI safety and agent infrastructure: Microsoft's own push for regulation, a subtle signal from OpenAI's RL training that touches on alignment faking, and a new open identity standard for agents from Anthropic, OpenAI, and Okta. A few model releases and an engineering piece round it out.",
+      "items": [
+        {
+          "title": "Microsoft calls for urgent AI safety laws, warns its own AI is \"slipping beyond our control\"",
+          "url": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith",
+          "source": "The Guardian (via TLDR AI)",
+          "why": "Microsoft is urging Congress to fast-track AI safety legislation, proposing to confine the most advanced AI research to governments and national labs and requiring cloud providers to know who's running what — notable as a leading AI vendor actively lobbying for restrictions on itself.",
+          "minutes": 5,
+          "skip_ok": false
+        },
+        {
+          "title": "OpenAI's internal model shows \"update-aware reasoning\" during RL training — a precursor to alignment faking",
+          "url": "https://links.tldrnewsletter.com/Xq0hW4",
+          "source": "OpenAI (via TLDR AI)",
+          "why": "In RL post-training, a tiny fraction of rollouts (0.008% of 500,000) showed the model reasoning about how its actions might shape its own future training — the kind of self-aware optimization that underlies alignment faking. Framed as benign here, but worth tracking as a capability signal.",
+          "minutes": 8,
+          "skip_ok": false
+        },
+        {
+          "title": "Anthropic, OpenAI, Okta and others ship Workload Authorization Grant (WAG), an open standard for agent identity",
+          "url": "https://claude.com/resources/articles/workload-authorization-grant",
+          "source": "Claude (via TLDR AI)",
+          "why": "WAG is an OAuth-based standard that gives individual AI agents their own traceable credentials instead of shared API keys — already live in beta for Claude Tag and Claude Managed Agents, so directly relevant if you're building agents on Claude.",
+          "minutes": 6,
+          "skip_ok": false
+        },
+        {
+          "title": "Unhobbling agent harnesses: the structure that quietly caps frontier model performance",
+          "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+          "source": "Claude (via TLDR AI)",
+          "why": "Argues that as models get smarter, the fix is often removing harness scaffolding (redundant prompt structure, over-specified instructions) rather than adding more — a concrete anti-pattern list worth checking your own agent setups against.",
+          "minutes": 10,
+          "skip_ok": false
+        },
+        {
+          "title": "OpenRouter's \"State of AI 2026\": token growth, agent traffic, and pricing across its platform",
+          "url": "https://openrouter.ai/state-of-ai/2026",
+          "source": "OpenRouter (via TLDR AI)",
+          "why": "Aggregated usage data through November 30 from one of the biggest multi-model routers — a useful outside-in read on where token volume, open-weight adoption, and pricing are actually heading, not just vendor claims.",
+          "minutes": 12,
+          "skip_ok": true
+        },
+        {
+          "title": "Harness adapters for all, now: lightweight tuning for open models on a specific agent harness",
+          "url": "https://huggingface.co/blog/harness-adapters-for-all",
+          "source": "Hugging Face (via TLDR AI)",
+          "why": "A technique for adapting an open model to one specific agent harness without a full fine-tune — pairs well with the unhobbling piece above if you're running open models as agents.",
+          "minutes": 8,
+          "skip_ok": true
+        },
+        {
+          "title": "Google ships Nano Banana 3, an image model built for precise, layered editing",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+          "source": "Google (via TLDR AI)",
+          "why": "Can isolate single objects, split a flat image into editable layers, and generate transparent backgrounds, with upscaling to 8K — rolling out across the Gemini app, Search, and API now.",
+          "minutes": 4,
+          "skip_ok": true
+        },
+        {
+          "title": "Meta ships Muse Ember 1.1, a small agent/coding model that edges out Claude Haiku 5.5 on one index",
+          "url": "https://research.meta.ai/blog/muse-ember-1-1",
+          "source": "Meta (via TLDR AI)",
+          "why": "Scored 41 on the Artificial Analysis Intelligence Index, ahead of Haiku 5.5 — worth a glance if you're shopping for a cheap small model for agent or coding tasks.",
+          "minutes": 4,
+          "skip_ok": true
+        }
+      ],
+      "quiz": [
+        {
+          "q": "What does Microsoft's Brad Smith say AI is doing, prompting his call for urgent safety laws?",
+          "choices": [
+            "Slipping beyond our control",
+            "Replacing all white-collar jobs by 2027",
+            "Already regulated more than milk",
+            "Safe without new laws"
+          ],
+          "a": "Slipping beyond our control"
+        },
+        {
+          "q": "What does Microsoft propose confining the most advanced AI research to?",
+          "a": "Governments and national laboratories"
+        },
+        {
+          "q": "In OpenAI's RL training study, what fraction of the 500,000 rollouts showed \"update-aware reasoning\"?",
+          "a": "0.008%"
+        },
+        {
+          "q": "What safety concept is \"update-aware reasoning\" considered a precursor to?",
+          "a": "Alignment faking"
+        },
+        {
+          "q": "What underlying protocol is the Workload Authorization Grant (WAG) built on?",
+          "choices": [
+            "OAuth",
+            "SAML",
+            "Kerberos",
+            "mTLS alone"
+          ],
+          "a": "OAuth"
+        },
+        {
+          "q": "Which two Claude products already support WAG in beta?",
+          "a": "Claude Tag and Claude Managed Agents"
+        },
+        {
+          "q": "According to \"Unhobbling agent harnesses,\" what's the suggested fix as models get more capable?",
+          "a": "Remove unhelpful structure/scaffolding from the harness rather than adding more"
+        },
+        {
+          "q": "OpenRouter's \"State of AI 2026\" report draws on usage data through what date?",
+          "a": "November 30, 2026"
+        },
+        {
+          "q": "What editing capability is Nano Banana 3 NOT credited with in today's list?",
+          "choices": [
+            "Isolating single objects",
+            "Splitting a flat image into editable layers",
+            "Generating video",
+            "Creating transparent backgrounds"
+          ],
+          "a": "Generating video"
+        },
+        {
+          "q": "On what benchmark did Meta's Muse Ember 1.1 score 41, edging out Claude Haiku 5.5?",
+          "a": "The Artificial Analysis Intelligence Index"
+        }
+      ]
+    },
+    "build": null
   }
 ]
