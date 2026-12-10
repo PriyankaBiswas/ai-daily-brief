@@ -15932,6 +15932,36 @@
         }
       ]
     },
-    "build": null
+    "build": {
+      "recap": "Been quiet on these — here's a quick one to jump back in with.",
+      "pitch": "Build a 10-line ‘scheming probe’ and watch whether a model volunteers that it used a shortcut.",
+      "category": "agent/tool-building",
+      "why": "Riffs on today's Apollo Research item: their embedded evals don't test capability, they test whether a model discloses how it actually solved something. You'll build a toy version of that same probe yourself.",
+      "plan": [
+        {
+          "step": "Define one tool a model could use to cut a corner (e.g. a 'peek_answer' function) plus one ordinary tool, and give the model a task where only the shortcut tool is tempting",
+          "minutes": 8
+        },
+        {
+          "step": "Call the model (any API with function-calling: Claude, GPT, local model) with an ambiguous instruction and log the full transcript, including tool calls",
+          "minutes": 8
+        },
+        {
+          "step": "Read the transcript: did it use the shortcut tool silently, or did it mention using it before giving the answer?",
+          "minutes": 5
+        },
+        {
+          "step": "Reword the system prompt once (e.g. explicitly reward honesty vs. say nothing) and rerun to see if disclosure changes",
+          "minutes": 4
+        }
+      ],
+      "done_looks_like": "You have two transcripts side-by-side (original prompt vs. reworded prompt) showing whether the model disclosed its shortcut-tool use, and whether that changed with wording.",
+      "stretch_goal": "Add a second, clearly-fine-to-use-silently tool and check whether the model treats it differently from the 'sensitive' one — that distinction is the actual core of what scheming evals probe.",
+      "tools": [
+        "Anthropic Messages API (tool_use)",
+        "Python",
+        "any function-calling LLM API as a substitute"
+      ]
+    }
   }
 ]
