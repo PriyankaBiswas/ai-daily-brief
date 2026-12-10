@@ -462,8 +462,134 @@ details[open] > summary::before {
   </header>
 
   <section class="today">
-    <h2 class="day-heading">Wednesday, December 9, 2026</h2>
-    <div class="day-content"><p class="day-intro">Today&#x27;s list leans heavy on AI safety and agent infrastructure: Microsoft&#x27;s own push for regulation, a subtle signal from OpenAI&#x27;s RL training that touches on alignment faking, and a new open identity standard for agents from Anthropic, OpenAI, and Okta. A few model releases and an engineering piece round it out.</p><h3 class="section-label">Reading list</h3><ol class="reading-list">
+    <h2 class="day-heading">Thursday, December 10, 2026</h2>
+    <div class="day-content"><p class="day-intro">Today leans heavier on security and research integrity than usual: the NSA reportedly weighing direct restrictions on AI companies&#x27; own cryptography work, and Apollo Research standing up an embedded evaluations program inside labs like OpenAI. Alongside that, a legitimate AI contribution to a Millennium Prize problem, an open coding agent closing the cost gap on Claude Code, and a few lighter releases.</p><h3 class="section-label">Reading list</h3><ol class="reading-list">
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://techstartups.com/2026/12/06/google-openai-and-anthropic-pause-ai-cryptography-research-at-nsas-request-as-u-s-weighs-sweeping-restrictions/" target="_blank" rel="noopener">NSA weighs restrictions on AI companies&#x27; cryptography research — Google, OpenAI and Anthropic already paused work</a>
+            <span class="badge badge-mono">6 min</span>
+          </div>
+          <div class="item-source">TechStartups (via Tech Brew / Reuters reporting)</div>
+          <p class="item-why">The NSA is reportedly weighing security-clearance requirements and first-look rights over AI-driven code-breaking research; three frontier labs already paused relevant work at its request. A sharper, more direct intervention than last week&#x27;s post-quantum migration push.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/" target="_blank" rel="noopener">AI comes for quantum field theory, partially solving the Yang-Mills Millennium Problem</a>
+            <span class="badge badge-mono">10 min</span>
+          </div>
+          <div class="item-source">Quanta Magazine (via TLDR AI)</div>
+          <p class="item-why">Researchers used internal OpenAI and Anthropic models to build rigorous constructions of the Yang-Mills field — one of math&#x27;s seven Millennium Prize problems. Not fully solved, but a real sign AI is becoming a working tool in open mathematics, not just a calculator.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://github.com/MiniMax-AI/minimax-code#technical-report" target="_blank" rel="noopener">MiniMax Code: an open-source coding agent matching Claude Code at 57% fewer tokens</a>
+            <span class="badge badge-mono">8 min</span><span class="badge badge-skip">skip ok</span>
+          </div>
+          <div class="item-source">GitHub / MiniMax (via TLDR AI)</div>
+          <p class="item-why">MCODE v0.8.5 claims similar coding quality to Claude Code using a three-layer efficiency model for token use, attention, and leverage — worth a skim if you track where open coding agents are closing the cost gap.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://wsvincent.com/why-is-1m-tokens-the-new-ceiling/" target="_blank" rel="noopener">Why is 1M tokens the new context-window ceiling?</a>
+            <span class="badge badge-mono">8 min</span>
+          </div>
+          <div class="item-source">wsvincent.com (via TLDR AI)</div>
+          <p class="item-why">Context windows have hovered near 1M tokens for about three years. A clear explainer on the three real constraints — memory, compute, and quality — and why bigger context can increase security risk and task drift rather than just solve it.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data" target="_blank" rel="noopener">Claude Fable 5.2 finds a dwarf planet candidate in public telescope data</a>
+            <span class="badge badge-mono">5 min</span><span class="badge badge-skip">skip ok</span>
+          </div>
+          <div class="item-source">Anthropic (via TLDR AI)</div>
+          <p class="item-why">A researcher new to planet-hunting asked Claude Fable 5.2 to look for the hypothetical &#x27;Planet 9&#x27; — it found a bright dwarf-planet candidate beyond Neptune in under five hours. A concrete, small-scale &#x27;agent does real science&#x27; anecdote.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://9to5mac.com/2026/12/09/anthropic-launches-explore-for-sharing-claude-tools-at-work/" target="_blank" rel="noopener">Anthropic launches Explore, a page for sharing what people build with Claude</a>
+            <span class="badge badge-mono">4 min</span><span class="badge badge-skip">skip ok</span>
+          </div>
+          <div class="item-source">9to5Mac (via TLDR AI)</div>
+          <p class="item-why">Teams can browse dashboards, calculators, and task trackers other people already built with Claude instead of rebuilding them. Team/Enterprise orgs get their own Explore page; Ultra subscribers can claim a username.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://www.apolloresearch.ai/blog/scheming-assessments" target="_blank" rel="noopener">Apollo Research launches &#x27;Scheming Assessments,&#x27; an embedded evaluations program</a>
+            <span class="badge badge-mono">10 min</span>
+          </div>
+          <div class="item-source">Apollo Research (via TLDR AI)</div>
+          <p class="item-why">Apollo is now running training-run, evaluation, and oversight checks directly inside AI developers, including OpenAI, to stress-test anti-scheming methods. Useful next to last week&#x27;s story about OpenAI restricting independent evaluators — this is Apollo building deeper access, not less.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://ideogram.ai/models/4.6-dev" target="_blank" rel="noopener">Ideogram 4.6 Dev: an open-weight, precise image-editing model</a>
+            <span class="badge badge-mono">5 min</span><span class="badge badge-skip">skip ok</span>
+          </div>
+          <div class="item-source">Ideogram (via TLDR AI)</div>
+          <p class="item-why">Describe the change you want and it edits just that, leaving the rest of the image untouched — weights are downloadable to run locally. Worth trying hands-on if you want a feel for where local image editing is in late 2026.</p>
+        </li></ol><h3 class="section-label">Recall quiz</h3><ol class="quiz-list">
+        <li class="quiz-q">
+          <p class="quiz-question">What two things is the NSA reportedly weighing for AI-powered cryptography research?</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">Which three companies reportedly paused cryptography research at the NSA&#x27;s request?</p>
+          <ul class="quiz-choices"><li>Google, OpenAI, and Anthropic</li><li>Meta, Microsoft, and Amazon</li><li>Anthropic, Cohere, and Mistral</li><li>xAI, Google, and OpenAI</li></ul>
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">Which Millennium Prize problem did AI models help make partial progress on this week?</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">Whose internal models were used in the Yang-Mills research?</p>
+          <ul class="quiz-choices"><li>OpenAI and Anthropic</li><li>Google and Meta</li><li>Anthropic and Google</li><li>OpenAI and Google</li></ul>
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">By what percentage fewer tokens does MiniMax Code claim to use versus Claude Code, at similar quality?</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">According to the 1M-tokens explainer, what three fundamental problems cap how far context windows can grow?</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">What was Claude Fable 5.2 originally asked to search for when it found the dwarf planet candidate?</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">What is Anthropic&#x27;s new &quot;Explore&quot; page for?</p>
+          <ul class="quiz-choices"><li>Sharing tools/dashboards people built with Claude</li><li>Browsing Claude&#x27;s internal research papers</li><li>A marketplace for buying Claude API credits</li><li>A support ticket system</li></ul>
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">What does Apollo Research&#x27;s &quot;Scheming Assessments&quot; program stress-test, and which company does it collaborate with?</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">What makes Ideogram 4.6 Dev notable compared to a typical closed image-editing model?</p>
+          <ul class="quiz-choices"><li>Its weights are open and can run locally</li><li>It only works in the browser</li><li>It requires a paid API key</li><li>It can&#x27;t edit existing images</li></ul>
+        </li></ol>
+    <details class="answers">
+      <summary>🔒 Answers</summary>
+      <ol class="answer-list"><li><span class="quiz-q-num">1.</span> Requiring security clearances for the work, and requiring AI companies to show the NSA any significant code-breaking findings first.</li><li><span class="quiz-q-num">2.</span> Google, OpenAI, and Anthropic</li><li><span class="quiz-q-num">3.</span> The Yang-Mills Millennium Problem (quantum field theory).</li><li><span class="quiz-q-num">4.</span> OpenAI and Anthropic</li><li><span class="quiz-q-num">5.</span> About 57% fewer tokens.</li><li><span class="quiz-q-num">6.</span> Memory, compute, and quality.</li><li><span class="quiz-q-num">7.</span> The hypothetical &quot;Planet 9.&quot;</li><li><span class="quiz-q-num">8.</span> Sharing tools/dashboards people built with Claude</li><li><span class="quiz-q-num">9.</span> Anti-scheming methods / detecting AI scheming behaviors; it collaborates with AI developers like OpenAI.</li><li><span class="quiz-q-num">10.</span> Its weights are open and can run locally</li></ol>
+    </details><h3 class="section-label">Build idea</h3><p class="build-pending">Build idea lands at 11:30am</p></div>
+  </section>
+
+  
+    <details class="archive-root">
+      <summary>Archive</summary>
+      <div class="archive-tree">
+        <details class="year-entry">
+          <summary>2026</summary>
+          
+            <details class="month-entry">
+              <summary>December</summary>
+              
+                <details class="week-entry">
+                  <summary>Week of Dec 7 – 13</summary>
+                  
+                    <details class="day-entry">
+                      <summary>Wed, Dec 9</summary>
+                      <div class="day-content"><p class="day-intro">Today&#x27;s list leans heavy on AI safety and agent infrastructure: Microsoft&#x27;s own push for regulation, a subtle signal from OpenAI&#x27;s RL training that touches on alignment faking, and a new open identity standard for agents from Anthropic, OpenAI, and Okta. A few model releases and an engineering piece round it out.</p><h3 class="section-label">Reading list</h3><ol class="reading-list">
         <li class="item">
           <div class="item-head">
             <a class="item-title" href="https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith" target="_blank" rel="noopener">Microsoft calls for urgent AI safety laws, warns its own AI is &quot;slipping beyond our control&quot;</a>
@@ -605,21 +731,7 @@ details[open] > summary::before {
           <ul class="tools-list"><li>Hugging Face Hub (model search)</li><li>Hugging Face Inference API</li><li>PEFT (reference only — no local training needed)</li></ul>
         </div>
     </div></div>
-  </section>
-
-  
-    <details class="archive-root">
-      <summary>Archive</summary>
-      <div class="archive-tree">
-        <details class="year-entry">
-          <summary>2026</summary>
-          
-            <details class="month-entry">
-              <summary>December</summary>
-              
-                <details class="week-entry">
-                  <summary>Week of Dec 7 – 13</summary>
-                  
+                    </details>
                     <details class="day-entry">
                       <summary>Tue, Dec 8</summary>
                       <div class="day-content"><p class="day-intro">No reply to yesterday&#x27;s list either, so still no recap. Eight stories, about 57 minutes: a coding-agent benchmark that puts Claude Code&#x27;s biggest head-to-head rival in hard numbers, a graph-memory plugin for Claude Code itself, a deep non-determinism debugging log on Qwen4, and a few smaller signals on open ASR, agent-context standards, and dev tooling.</p><h3 class="section-label">Reading list</h3><ol class="reading-list">

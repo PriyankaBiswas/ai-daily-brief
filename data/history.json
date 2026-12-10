@@ -15794,5 +15794,144 @@
         "PEFT (reference only — no local training needed)"
       ]
     }
+  },
+  {
+    "date": "2026-12-10",
+    "reading": {
+      "intro": "Today leans heavier on security and research integrity than usual: the NSA reportedly weighing direct restrictions on AI companies' own cryptography work, and Apollo Research standing up an embedded evaluations program inside labs like OpenAI. Alongside that, a legitimate AI contribution to a Millennium Prize problem, an open coding agent closing the cost gap on Claude Code, and a few lighter releases.",
+      "items": [
+        {
+          "title": "NSA weighs restrictions on AI companies' cryptography research — Google, OpenAI and Anthropic already paused work",
+          "url": "https://techstartups.com/2026/12/06/google-openai-and-anthropic-pause-ai-cryptography-research-at-nsas-request-as-u-s-weighs-sweeping-restrictions/",
+          "source": "TechStartups (via Tech Brew / Reuters reporting)",
+          "why": "The NSA is reportedly weighing security-clearance requirements and first-look rights over AI-driven code-breaking research; three frontier labs already paused relevant work at its request. A sharper, more direct intervention than last week's post-quantum migration push.",
+          "minutes": 6,
+          "skip_ok": false
+        },
+        {
+          "title": "AI comes for quantum field theory, partially solving the Yang-Mills Millennium Problem",
+          "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
+          "source": "Quanta Magazine (via TLDR AI)",
+          "why": "Researchers used internal OpenAI and Anthropic models to build rigorous constructions of the Yang-Mills field — one of math's seven Millennium Prize problems. Not fully solved, but a real sign AI is becoming a working tool in open mathematics, not just a calculator.",
+          "minutes": 10,
+          "skip_ok": false
+        },
+        {
+          "title": "MiniMax Code: an open-source coding agent matching Claude Code at 57% fewer tokens",
+          "url": "https://github.com/MiniMax-AI/minimax-code#technical-report",
+          "source": "GitHub / MiniMax (via TLDR AI)",
+          "why": "MCODE v0.8.5 claims similar coding quality to Claude Code using a three-layer efficiency model for token use, attention, and leverage — worth a skim if you track where open coding agents are closing the cost gap.",
+          "minutes": 8,
+          "skip_ok": true
+        },
+        {
+          "title": "Why is 1M tokens the new context-window ceiling?",
+          "url": "https://wsvincent.com/why-is-1m-tokens-the-new-ceiling/",
+          "source": "wsvincent.com (via TLDR AI)",
+          "why": "Context windows have hovered near 1M tokens for about three years. A clear explainer on the three real constraints — memory, compute, and quality — and why bigger context can increase security risk and task drift rather than just solve it.",
+          "minutes": 8,
+          "skip_ok": false
+        },
+        {
+          "title": "Claude Fable 5.2 finds a dwarf planet candidate in public telescope data",
+          "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+          "source": "Anthropic (via TLDR AI)",
+          "why": "A researcher new to planet-hunting asked Claude Fable 5.2 to look for the hypothetical 'Planet 9' — it found a bright dwarf-planet candidate beyond Neptune in under five hours. A concrete, small-scale 'agent does real science' anecdote.",
+          "minutes": 5,
+          "skip_ok": true
+        },
+        {
+          "title": "Anthropic launches Explore, a page for sharing what people build with Claude",
+          "url": "https://9to5mac.com/2026/12/09/anthropic-launches-explore-for-sharing-claude-tools-at-work/",
+          "source": "9to5Mac (via TLDR AI)",
+          "why": "Teams can browse dashboards, calculators, and task trackers other people already built with Claude instead of rebuilding them. Team/Enterprise orgs get their own Explore page; Ultra subscribers can claim a username.",
+          "minutes": 4,
+          "skip_ok": true
+        },
+        {
+          "title": "Apollo Research launches 'Scheming Assessments,' an embedded evaluations program",
+          "url": "https://www.apolloresearch.ai/blog/scheming-assessments",
+          "source": "Apollo Research (via TLDR AI)",
+          "why": "Apollo is now running training-run, evaluation, and oversight checks directly inside AI developers, including OpenAI, to stress-test anti-scheming methods. Useful next to last week's story about OpenAI restricting independent evaluators — this is Apollo building deeper access, not less.",
+          "minutes": 10,
+          "skip_ok": false
+        },
+        {
+          "title": "Ideogram 4.6 Dev: an open-weight, precise image-editing model",
+          "url": "https://ideogram.ai/models/4.6-dev",
+          "source": "Ideogram (via TLDR AI)",
+          "why": "Describe the change you want and it edits just that, leaving the rest of the image untouched — weights are downloadable to run locally. Worth trying hands-on if you want a feel for where local image editing is in late 2026.",
+          "minutes": 5,
+          "skip_ok": true
+        }
+      ],
+      "quiz": [
+        {
+          "q": "What two things is the NSA reportedly weighing for AI-powered cryptography research?",
+          "a": "Requiring security clearances for the work, and requiring AI companies to show the NSA any significant code-breaking findings first."
+        },
+        {
+          "q": "Which three companies reportedly paused cryptography research at the NSA's request?",
+          "choices": [
+            "Google, OpenAI, and Anthropic",
+            "Meta, Microsoft, and Amazon",
+            "Anthropic, Cohere, and Mistral",
+            "xAI, Google, and OpenAI"
+          ],
+          "a": "Google, OpenAI, and Anthropic"
+        },
+        {
+          "q": "Which Millennium Prize problem did AI models help make partial progress on this week?",
+          "a": "The Yang-Mills Millennium Problem (quantum field theory)."
+        },
+        {
+          "q": "Whose internal models were used in the Yang-Mills research?",
+          "choices": [
+            "OpenAI and Anthropic",
+            "Google and Meta",
+            "Anthropic and Google",
+            "OpenAI and Google"
+          ],
+          "a": "OpenAI and Anthropic"
+        },
+        {
+          "q": "By what percentage fewer tokens does MiniMax Code claim to use versus Claude Code, at similar quality?",
+          "a": "About 57% fewer tokens."
+        },
+        {
+          "q": "According to the 1M-tokens explainer, what three fundamental problems cap how far context windows can grow?",
+          "a": "Memory, compute, and quality."
+        },
+        {
+          "q": "What was Claude Fable 5.2 originally asked to search for when it found the dwarf planet candidate?",
+          "a": "The hypothetical \"Planet 9.\""
+        },
+        {
+          "q": "What is Anthropic's new \"Explore\" page for?",
+          "choices": [
+            "Sharing tools/dashboards people built with Claude",
+            "Browsing Claude's internal research papers",
+            "A marketplace for buying Claude API credits",
+            "A support ticket system"
+          ],
+          "a": "Sharing tools/dashboards people built with Claude"
+        },
+        {
+          "q": "What does Apollo Research's \"Scheming Assessments\" program stress-test, and which company does it collaborate with?",
+          "a": "Anti-scheming methods / detecting AI scheming behaviors; it collaborates with AI developers like OpenAI."
+        },
+        {
+          "q": "What makes Ideogram 4.6 Dev notable compared to a typical closed image-editing model?",
+          "choices": [
+            "Its weights are open and can run locally",
+            "It only works in the browser",
+            "It requires a paid API key",
+            "It can't edit existing images"
+          ],
+          "a": "Its weights are open and can run locally"
+        }
+      ]
+    },
+    "build": null
   }
 ]
