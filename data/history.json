@@ -16101,6 +16101,36 @@
         }
       ]
     },
-    "build": null
+    "build": {
+      "recap": "Been quiet on these — here's a quick one to jump back in with.",
+      "pitch": "Make an LLM draw with code instead of words, then see if it can actually edit its own drawing.",
+      "category": "prompt-engineering",
+      "why": "Today's Qwen-SVG item bets that representing visual content as structured, editable code beats generating it as a continuous signal. This tests that claim directly and cheaply: ask an LLM to describe simple scenes as SVG code vs. as plain prose, render both, and see which representation actually holds up to a follow-up edit.",
+      "plan": [
+        {
+          "step": "Pick 3 simple scenes to describe (e.g. 'a red circle overlapping a blue square', 'a 5-bar bar chart with labeled values', 'a stick figure waving')",
+          "minutes": 5
+        },
+        {
+          "step": "For each scene, ask a chat LLM (Claude.ai or ChatGPT, no API needed) for an SVG code description, then separately for a plain-English visual description",
+          "minutes": 10
+        },
+        {
+          "step": "Paste each SVG into a blank .html file and open it in the browser to render it; compare against what the plain-English description implies",
+          "minutes": 5
+        },
+        {
+          "step": "Write 2-3 lines on which representation was more precise and why",
+          "minutes": 5
+        }
+      ],
+      "done_looks_like": "3 rendered SVGs open in a browser tab that visibly match their scenes, plus a couple sentences comparing code-as-description vs. prose-as-description.",
+      "stretch_goal": "Ask the LLM to edit one SVG with a plain instruction ('make the circle twice as big and move it left') without regenerating from scratch, and see if the edit lands cleanly — that's the real test of Qwen-SVG's 'editable' claim.",
+      "tools": [
+        "Claude.ai or ChatGPT (chat only, no API key)",
+        "a plain .html file + browser",
+        "optionally codepen.io for quick SVG preview"
+      ]
+    }
   }
 ]
