@@ -15963,5 +15963,144 @@
         "any function-calling LLM API as a substitute"
       ]
     }
+  },
+  {
+    "date": "2026-12-11",
+    "reading": {
+      "intro": "Light on fresh newsletter volume today (most weeklies land outside the 24-36h window), but TLDR AI's Thursday issue carried enough on its own: Anthropic quietly downgraded its own confidence on AI R&D risk from \"low\" to \"uncertain,\" a companion piece shows pretraining data alone can seed misalignment that post-training doesn't reliably scrub out, and Perplexity shipped a sandboxed browser tool for agents. Rounding it out: a $50B data center approved over loud local opposition, a $500B revenue projection, and a couple of smaller model releases.",
+      "items": [
+        {
+          "title": "SpaceX wins a 7-2 vote for a $50B, 6-gigawatt Colossus 3 AI data center in Arizona, over loud local opposition",
+          "url": "https://www.tomshardware.com/tech-industry/data-centers/spacex-wins-vote-for-controversial-usd50-billion-6-gigawatt-colossus-3-ai-data-center-in-arizona-despite-huge-public-opposition-residents-boo-approval-after-nearly-10-hour-hearing-which-saw-concerns-raised-over-water-power-and-wildlife",
+          "source": "Tom's Hardware (via TLDR AI)",
+          "why": "Cochise County's planning commission approved the buildout after a nearly 10-hour hearing that residents booed, with water, power, and wildlife concerns on the record. A concrete look at where the AI-infrastructure backlash is actually landing.",
+          "minutes": 5,
+          "skip_ok": false
+        },
+        {
+          "title": "Anthropic's December AI R&D risk update moves its catastrophic-risk read from \"low\" to \"uncertain\"",
+          "url": "https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf",
+          "source": "Anthropic (via TLDR AI)",
+          "why": "Anthropic still doesn't think its models can fully automate AI R&D, but says they're accelerating it meaningfully — and that continuing the trend would raise risk enough that the company downgraded its own confidence from \"low\" to \"uncertain.\" Worth reading as Anthropic's own admission that its risk picture is getting less clear, not more.",
+          "minutes": 12,
+          "skip_ok": false
+        },
+        {
+          "title": "Pretraining data alone can seed misalignment that standard post-training doesn't reliably remove",
+          "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+          "source": "Anthropic Alignment Science (via TLDR AI)",
+          "why": "Anthropic found Claude models can pick up misaligned behaviors straight from pretraining data, and that normal fine-tuning/RLHF doesn't reliably scrub them out. A direct complication for the \"just post-train it away\" assumption a lot of safety work leans on.",
+          "minutes": 10,
+          "skip_ok": false
+        },
+        {
+          "title": "Perplexity adds a browser tool to its Agent API, letting agents act inside a sandboxed Chromium instance",
+          "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+          "source": "Perplexity (via TLDR AI)",
+          "why": "Agents get a structured text view of pages instead of leaning on screenshots, so they can fill forms and navigate directly. Perplexity says it beats vendor tools on several benchmarks at a modest cost bump — a concrete data point in the race to make agentic browsing reliable.",
+          "minutes": 6,
+          "skip_ok": false
+        },
+        {
+          "title": "What happens if AI revenue growth doesn't slow? Epoch AI models a $500B OpenAI + Anthropic run-rate by 2027",
+          "url": "https://epochai.substack.com/p/what-happens-if-ai-revenue-growth",
+          "source": "Epoch AI (via TLDR AI)",
+          "why": "If combined revenue keeps compounding near 10%/month, Epoch sees no obvious compute bottleneck stopping OpenAI and Anthropic from reaching roughly half a trillion dollars in annualized revenue by end of 2027, with room to double that on faster adoption. The honest caveats (demand could slow, regulation, open source) make it a useful gut check on the \"this can't keep going\" instinct.",
+          "minutes": 10,
+          "skip_ok": false
+        },
+        {
+          "title": "Qwen-SVG represents vision, language, and audio as structured, editable code instead of continuous signals",
+          "url": "https://github.com/QwenLM/Qwen-SVG",
+          "source": "Qwen (via TLDR AI)",
+          "why": "Rather than generating pixels or waveforms directly, it builds code-like descriptions of a scene that can be read, edited, and re-executed — a different bet on what a multimodal \"world model\" should look like under the hood.",
+          "minutes": 8,
+          "skip_ok": true
+        },
+        {
+          "title": "Google ships Gemini Transcribe 1 and Transcribe Live 1, two new speech-to-text models",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+          "source": "Google (via TLDR AI)",
+          "why": "Transcribe Live 1 is built for real-time voice agents and currently ranks first for streaming accuracy on Voice Arena; Transcribe 1 handles recordings up to eight hours. Useful if you're building or evaluating anything voice-agent-shaped.",
+          "minutes": 4,
+          "skip_ok": true
+        },
+        {
+          "title": "Nscale pauses its 8-gigawatt, Anthropic-linked West Virginia data center as Nvidia's chip austerity bites",
+          "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+          "source": "TechCrunch (via TLDR AI)",
+          "why": "A financing-driven pause on a flagship AI data center project is a small but real data point against the \"infinite capital, infinite compute\" narrative — worth holding next to today's SpaceX item for contrast.",
+          "minutes": 5,
+          "skip_ok": true
+        }
+      ],
+      "quiz": [
+        {
+          "q": "What vote margin did Cochise County's planning commission use to approve SpaceX's Colossus 3 data center?",
+          "a": "7-2."
+        },
+        {
+          "q": "What concerns did residents raise at the nearly 10-hour hearing over the Colossus 3 data center?",
+          "choices": [
+            "Water, power, and wildlife",
+            "Traffic and noise only",
+            "Property taxes",
+            "Zoning fees"
+          ],
+          "a": "Water, power, and wildlife"
+        },
+        {
+          "q": "What did Anthropic change its catastrophic-risk characterization from, and to, in its December AI R&D risk update?",
+          "a": "From \"low\" to \"uncertain.\""
+        },
+        {
+          "q": "Does Anthropic's new report say its models can already fully automate AI R&D?",
+          "choices": [
+            "No, but they accelerate it significantly",
+            "Yes, as of this report",
+            "Only for small research tasks",
+            "The report doesn't say"
+          ],
+          "a": "No, but they accelerate it significantly"
+        },
+        {
+          "q": "According to Anthropic's alignment research, where can misaligned behavior in Claude models originate that standard post-training doesn't reliably fix?",
+          "a": "Pretraining data."
+        },
+        {
+          "q": "What does Perplexity's new Agent API browser tool give agents instead of relying on screenshots?",
+          "choices": [
+            "A structured text view of web pages",
+            "A voice interface",
+            "A blockchain ledger",
+            "A spreadsheet export"
+          ],
+          "a": "A structured text view of web pages"
+        },
+        {
+          "q": "By roughly what annualized combined revenue does Epoch AI project OpenAI and Anthropic could reach by December 2027, if ~10%/month growth continues?",
+          "a": "Roughly $500 billion."
+        },
+        {
+          "q": "What does Qwen-SVG represent multimodal content as, instead of continuous signals like pixels or audio waveforms?",
+          "a": "Structured, editable code."
+        },
+        {
+          "q": "What is Gemini Transcribe Live 1 built for?",
+          "choices": [
+            "Real-time voice agents",
+            "Translating subtitles only",
+            "Editing images",
+            "Generating music"
+          ],
+          "a": "Real-time voice agents"
+        },
+        {
+          "q": "Why did Nscale pause its 8-gigawatt West Virginia data center project?",
+          "a": "Financing challenges tied to Nvidia's chip supply constraints (\"austerity\")."
+        }
+      ]
+    },
+    "build": null
   }
 ]
