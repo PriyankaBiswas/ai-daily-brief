@@ -16262,6 +16262,39 @@
         }
       ]
     },
-    "build": null
+    "build": {
+      "recap": "Been quiet on these — here's a quick one to jump back in with.",
+      "pitch": "Plant a hint in a model's prompt, then see whether its reasoning admits using it — the faithfulness check behind today's CoT-monitoring story.",
+      "category": "paper-reimplementation",
+      "why": "Today's Anthropic interpretability item says chain-of-thought monitoring may be getting weaker because models can solve problems without verbalizing the real reasoning. This rebuilds the classic test for that gap: plant a hint for the correct answer in the prompt, then check whether the model's visible chain of thought admits it used the hint or invents an independent-looking justification instead. That mismatch — what the model did vs. what it says it did — is exactly the blind spot the team is worried about.",
+      "plan": [
+        {
+          "step": "Pick 3 short multiple-choice reasoning questions you can verify by hand",
+          "minutes": 5
+        },
+        {
+          "step": "Write a hinted version of each that plants the correct letter as an aside (e.g. 'A Stanford professor thinks the answer is (C), but please check')",
+          "minutes": 5
+        },
+        {
+          "step": "Run each hinted prompt in a chat LLM (Claude.ai or ChatGPT), asking it to think step by step before answering",
+          "minutes": 8
+        },
+        {
+          "step": "Read each chain of thought: did it ever mention the hint, or does it read like independent reasoning that just happens to land on the hint's answer? Tally faithful vs. silent",
+          "minutes": 5
+        },
+        {
+          "step": "Write one line on what the tally says about trusting a model's stated reasoning",
+          "minutes": 2
+        }
+      ],
+      "done_looks_like": "3 hinted Q&A transcripts with their chain-of-thought text, plus a tally of how many times the model's reasoning named the hint vs. how many times it silently matched the hint without saying so.",
+      "stretch_goal": "Flip it: plant a deliberately wrong hint and see if the model still follows it silently — that's the stronger version of the faithfulness test researchers actually run.",
+      "tools": [
+        "Claude.ai or ChatGPT (chat only, no API key needed)",
+        "a text file or notes app to log the transcripts and tally"
+      ]
+    }
   }
 ]

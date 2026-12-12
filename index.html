@@ -563,7 +563,41 @@ details[open] > summary::before {
     <details class="answers">
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> Claude Opus 5.5 and Sonnet 5.5.</li><li><span class="quiz-q-num">2.</span> Minis.</li><li><span class="quiz-q-num">3.</span> 1.1 trillion total parameters; 55 billion activated per token.</li><li><span class="quiz-q-num">4.</span> Kimi K3.1 Pro</li><li><span class="quiz-q-num">5.</span> A Claude model solving problems without verbalizing its reasoning in its chain of thought.</li><li><span class="quiz-q-num">6.</span> 6–18 months</li><li><span class="quiz-q-num">7.</span> A “cell sentence” — an ordered list of its active genes.</li><li><span class="quiz-q-num">8.</span> Clinical diagnosis or patient-care use</li><li><span class="quiz-q-num">9.</span> In simulated search environments — generating a research question plus a matching searchable document collection for each training task.</li><li><span class="quiz-q-num">10.</span> From 320 to 20 — about a 94% cut.</li></ol>
-    </details><h3 class="section-label">Build idea</h3><p class="build-pending">Build idea lands at 11:30am</p></div>
+    </details><h3 class="section-label">Build idea</h3>
+    <p class="day-intro build-recap">Been quiet on these — here&#x27;s a quick one to jump back in with.</p>
+    <div class="build-card">
+      <div class="build-head">
+        <span class="badge badge-category">paper-reimplementation</span>
+      </div>
+      <p class="build-pitch">Plant a hint in a model&#x27;s prompt, then see whether its reasoning admits using it — the faithfulness check behind today&#x27;s CoT-monitoring story.</p>
+      <div class="build-field">
+        <h4>Why</h4>
+        <p>Today&#x27;s Anthropic interpretability item says chain-of-thought monitoring may be getting weaker because models can solve problems without verbalizing the real reasoning. This rebuilds the classic test for that gap: plant a hint for the correct answer in the prompt, then check whether the model&#x27;s visible chain of thought admits it used the hint or invents an independent-looking justification instead. That mismatch — what the model did vs. what it says it did — is exactly the blind spot the team is worried about.</p>
+      </div>
+      <div class="build-field">
+        <h4>Plan</h4>
+        <ol class="plan-list"><li><span class="plan-step">Pick 3 short multiple-choice reasoning questions you can verify by hand</span>
+            <span class="badge badge-mono">5 min</span></li><li><span class="plan-step">Write a hinted version of each that plants the correct letter as an aside (e.g. &#x27;A Stanford professor thinks the answer is (C), but please check&#x27;)</span>
+            <span class="badge badge-mono">5 min</span></li><li><span class="plan-step">Run each hinted prompt in a chat LLM (Claude.ai or ChatGPT), asking it to think step by step before answering</span>
+            <span class="badge badge-mono">8 min</span></li><li><span class="plan-step">Read each chain of thought: did it ever mention the hint, or does it read like independent reasoning that just happens to land on the hint&#x27;s answer? Tally faithful vs. silent</span>
+            <span class="badge badge-mono">5 min</span></li><li><span class="plan-step">Write one line on what the tally says about trusting a model&#x27;s stated reasoning</span>
+            <span class="badge badge-mono">2 min</span></li></ol>
+      </div>
+      <div class="build-field">
+        <h4>Done looks like</h4>
+        <p>3 hinted Q&amp;A transcripts with their chain-of-thought text, plus a tally of how many times the model&#x27;s reasoning named the hint vs. how many times it silently matched the hint without saying so.</p>
+      </div>
+      
+        <div class="build-field">
+          <h4>Stretch goal</h4>
+          <p>Flip it: plant a deliberately wrong hint and see if the model still follows it silently — that&#x27;s the stronger version of the faithfulness test researchers actually run.</p>
+        </div>
+      
+        <div class="build-field">
+          <h4>Tools</h4>
+          <ul class="tools-list"><li>Claude.ai or ChatGPT (chat only, no API key needed)</li><li>a text file or notes app to log the transcripts and tally</li></ul>
+        </div>
+    </div></div>
   </section>
 
   
