@@ -16132,5 +16132,136 @@
         "optionally codepen.io for quick SVG preview"
       ]
     }
+  },
+  {
+    "date": "2026-12-12",
+    "reading": {
+      "intro": "No reply yet on recent lists, so no recap to fold in. Newsletter coverage was unusually thin today — TLDR AI's and Tech Brew's latest issues just repeat what you already read yesterday — so this list leans on direct reporting instead: Google pushing its Gemini Agent out to every business worldwide (with an admin opt-in for Claude models inside it), Amazon's new trillion-parameter open coding model, and Anthropic's interpretability team quietly reprioritizing as chain-of-thought legibility erodes.",
+      "items": [
+        {
+          "title": "Google pushes its Gemini Agent out to every business worldwide — and lets admins opt into Claude Opus 5.5 and Sonnet 5.5 inside it",
+          "url": "https://siliconangle.com/2026/12/09/google-just-unleashed-gemini-agent-to-transform-the-way-people-get-work-done/",
+          "source": "SiliconANGLE",
+          "why": "Global rollout on web and mobile, with “minis” — specialized coworker agents — in preview, 20+ partner plugins (Atlassian, HubSpot, Oracle, ServiceNow, Workday, Zendesk), and admins can already opt into running Claude Opus 5.5/Sonnet 5.5 inside the agent, with OpenAI models expected later. The multi-model framing is the interesting part.",
+          "minutes": 10,
+          "skip_ok": false
+        },
+        {
+          "title": "Amazon ships Ergo, a 1.1-trillion-parameter open-weights model built for agentic coding",
+          "url": "https://letsdatascience.com/news/amazon-releases-ergo-open-weights-agentic-coding-model-dec85f60",
+          "source": "Let's Data Science",
+          "why": "55B active params per token, 1M-token context, a free commercial-use license on Hugging Face, and pricing on Bedrock at $1/$3 per million tokens. Amazon says it beats every other open-weight model on its internal coding benchmark; public benchmarks are more mixed, with Kimi K3.1 Pro still ahead on several. Worth reading for the gap between internal and independent numbers alone.",
+          "minutes": 9,
+          "skip_ok": false
+        },
+        {
+          "title": "Anthropic's interpretability team says chain-of-thought monitoring may get weaker as models get more capable — and is shifting priorities accordingly",
+          "url": "https://transformer-circuits.pub/2026/priorities-update/",
+          "source": "Anthropic (Transformer Circuits)",
+          "why": "The team is moving away from its original “fully map the network” agenda toward work that pays off in 6–18 months, partly because it's already seeing a Claude model solve problems without verbalizing its reasoning in its chain of thought — the literal mechanism a lot of current safety monitoring depends on.",
+          "minutes": 11,
+          "skip_ok": false
+        },
+        {
+          "title": "Google DeepMind ships CellGemma, an open model that predicts how human cells respond to drugs and gene edits",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+          "source": "Google DeepMind (via Google Blog)",
+          "why": "Represents each cell as a “cell sentence” of its active genes, trained on 564M+ cell states, and is a sixth the size of last year's model — small enough to run on one workstation GPU. Self-reported benchmarks only, and the model card explicitly bars clinical use, but it's a clean example of AI-for-bio shipping as an open, inspectable artifact rather than a black-box claim.",
+          "minutes": 7,
+          "skip_ok": true
+        },
+        {
+          "title": "Ai2 ships DR Tulu 2, a 4B deep-research agent trained entirely inside simulated search environments",
+          "url": "https://github.com/allenai/dr-tulu2/wiki",
+          "source": "Ai2 (GitHub)",
+          "why": "Instead of paying for real search-API calls during RL training, the pipeline generates a research question and a matching searchable document collection for every training task — letting rollouts scale without API rate limits or cost. A concrete answer to “how do you RL-train a research agent without going broke on search calls.”",
+          "minutes": 6,
+          "skip_ok": true
+        },
+        {
+          "title": "Apple's iOS 27.3 beta cuts Siri's daily “complex” AI request limit by up to 94%",
+          "url": "https://www.macobserver.com/news/ios-27-3-cuts-siri-ai-daily-usage-limits-by-up-to-94-even-with-icloud",
+          "source": "Mac Observer",
+          "why": "Free and base-tier usage reportedly drops from 320 to 20 requests a day for anything that chains steps or moves data between apps (simple stuff like timers stays unlimited); even 2TB iCloud+ households see a steep cut. Numbers are beta and could shift before release, but the direction — ration the agentic features, not the chat — is the signal.",
+          "minutes": 6,
+          "skip_ok": true
+        },
+        {
+          "title": "TVA connects SpaceX's Colossus 2 data center to the grid — Musk claims nearly 1GW, the utility won't confirm the number",
+          "url": "https://www.gadgetreview.com/spacexs-colossus-2-connects-to-tva-grid-with-musk-claiming-nearly-one-gigawatt",
+          "source": "Gadget Review",
+          "why": "The 500kV tie-in is confirmed by TVA itself; the “nearly 1GW” capacity claim is Musk's alone. Colossus 2 had been running mostly on its own gas turbines because grid capacity lagged construction — the same bottleneck we covered for Colossus 3 yesterday, playing out on the sister site.",
+          "minutes": 6,
+          "skip_ok": true
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which existing models can admins now opt into running inside Google's Gemini Agent?",
+          "choices": [
+            "Claude Opus 5.5 and Sonnet 5.5",
+            "GPT-5.6 Sol only",
+            "Llama 4 only",
+            "No outside models yet"
+          ],
+          "a": "Claude Opus 5.5 and Sonnet 5.5."
+        },
+        {
+          "q": "What's the name of the specialized “coworker” agents Google is rolling out inside Gemini Agent for repeatable jobs?",
+          "a": "Minis."
+        },
+        {
+          "q": "How many parameters does Amazon's new Ergo model have in total, and how many does it activate per token?",
+          "a": "1.1 trillion total parameters; 55 billion activated per token."
+        },
+        {
+          "q": "On public benchmarks like Terminal-Bench 4.0, which open-weight model still outperforms Amazon Ergo on several tasks?",
+          "choices": [
+            "Kimi K3.1 Pro",
+            "Llama 4",
+            "Mistral Medium 3.5",
+            "Gemini 4 Neon"
+          ],
+          "a": "Kimi K3.1 Pro"
+        },
+        {
+          "q": "What specific behavior did Anthropic's interpretability team cite as evidence that chain-of-thought monitoring may be weakening?",
+          "a": "A Claude model solving problems without verbalizing its reasoning in its chain of thought."
+        },
+        {
+          "q": "Anthropic's interpretability team says it's shifting priority toward work that pays off on what timeframe?",
+          "choices": [
+            "6–18 months",
+            "Same day",
+            "5–10 years",
+            "No specific timeframe"
+          ],
+          "a": "6–18 months"
+        },
+        {
+          "q": "What does CellGemma represent each cell as, for the model to process?",
+          "a": "A “cell sentence” — an ordered list of its active genes."
+        },
+        {
+          "q": "What does CellGemma's model card explicitly prohibit?",
+          "choices": [
+            "Clinical diagnosis or patient-care use",
+            "Commercial use of any kind",
+            "Running on a single GPU",
+            "Publishing benchmark results"
+          ],
+          "a": "Clinical diagnosis or patient-care use"
+        },
+        {
+          "q": "Instead of paying for live search-API calls, how does Ai2 train DR Tulu 2's research agent?",
+          "a": "In simulated search environments — generating a research question plus a matching searchable document collection for each training task."
+        },
+        {
+          "q": "Per Apple's iOS 27.3 beta, Siri's daily limit for complex/advanced AI requests reportedly drops from how many to how many?",
+          "a": "From 320 to 20 — about a 94% cut."
+        }
+      ]
+    },
+    "build": null
   }
 ]
