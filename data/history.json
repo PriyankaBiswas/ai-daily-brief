@@ -16296,5 +16296,128 @@
         "a text file or notes app to log the transcripts and tally"
       ]
     }
+  },
+  {
+    "date": "2026-12-13",
+    "reading": {
+      "intro": "Newsletter deliveries stalled almost entirely since Dec 11 — no fresh TLDR AI, Tech Brew, or Towards Data Science issues showed up in the last 36 hours, so today's six items come from web search instead of the usual inbox haul. The throughline: OpenAI's new persistent-mode model, a DOJ case against alleged Nvidia-chip smugglers, and a guardrailed template for agentic AI near critical infrastructure.",
+      "items": [
+        {
+          "title": "OpenAI ships GPT-6.3 Astra, adding native audio/video understanding and a 24-hour persistent mode",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "source": "OpenAI (official announcement)",
+          "why": "New flagship model that can now work on a single request for over 24 hours straight — and it quietly confirms the unannounced \"Astra Next\" model some Codex users were routed to back on Dec 8. API pricing is unchanged from GPT-6.2 Astra.",
+          "minutes": 12,
+          "skip_ok": false
+        },
+        {
+          "title": "DOJ charges a Chinese executive in an alleged $2.5B scheme to divert Nvidia servers to China via Megaspeed",
+          "url": "https://www.justice.gov/opa/pr/three-charged-conspiring-unlawfully-divert-cutting-edge-us-artificial-intelligence",
+          "source": "U.S. Department of Justice",
+          "why": "A direct follow-up to the Dec 6 item where Jensen Huang told senators Nvidia chips were being smuggled into China — the DOJ has now unsealed charges tying the diversion to a company prosecutors link to the Chinese military.",
+          "minutes": 10,
+          "skip_ok": false
+        },
+        {
+          "title": "Hitachi and Sakana AI form an alliance to build agentic AI cyber defense for railways, energy, and manufacturing",
+          "url": "https://www.hitachi.com/en/press/articles/2026/12/1211a/",
+          "source": "Hitachi (press release)",
+          "why": "Pairs Sakana's security-focused LLM/agent platform with Hitachi's operational-technology expertise so AI agents can hunt for infrastructure vulnerabilities and draft fixes — but a human must sign off before anything touches a live system. A concrete, guardrailed template for agentic AI near critical infrastructure.",
+          "minutes": 10,
+          "skip_ok": false
+        },
+        {
+          "title": "Google brings Apple Health and more third-party apps into Gemini",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/",
+          "source": "Google (The Keyword)",
+          "why": "Gemini's \"Connected Apps\" roster keeps growing — fitness data from Apple Health is coming soon, alongside apps like Realtor.com and Calm — but Google still hasn't said how that health data gets handled once it's linked.",
+          "minutes": 10,
+          "skip_ok": true
+        },
+        {
+          "title": "Broadcom's AI chip revenue triples to $22B, and it raises its FY27 AI sales forecast to $125B",
+          "url": "https://siliconangle.com/2026/12/09/its-business-as-usual-for-broadcom-as-ai-chip-sales-surge-245-driving-another-earnings-and-revenue-beat/",
+          "source": "SiliconANGLE",
+          "why": "A real demand signal underneath all the AI-bubble chatter — custom AI silicon revenue up 245% year over year, with Broadcom raising its outlook rather than trimming it.",
+          "minutes": 9,
+          "skip_ok": true
+        },
+        {
+          "title": "Anthropic takes Claude Duet out of research preview, opening it to Pro/Max/Ultra/Team users in 150+ countries",
+          "url": "https://letsdatascience.com/news/anthropic-takes-claude-duet-out-of-research-preview-295b501b",
+          "source": "Let's Data Science",
+          "why": "The proactive, keeps-working-after-you-close-the-app agent graduates from waitlist to general availability less than two months after its October preview — a fast cadence worth tracking if you use Claude day to day.",
+          "minutes": 9,
+          "skip_ok": true
+        }
+      ],
+      "quiz": [
+        {
+          "q": "What new capability does GPT-6.3 Astra add that earlier Astra models lacked?",
+          "choices": [
+            "Native audio and video understanding",
+            "Free API access",
+            "Open-weights release",
+            "Built-in web browsing"
+          ],
+          "a": "Native audio and video understanding"
+        },
+        {
+          "q": "Roughly how long can GPT-6.3 Astra's new persistent mode let it work on a single request?",
+          "a": "Up to 24 hours (sometimes more)"
+        },
+        {
+          "q": "What was the unannounced model some Codex users were quietly routed to on Dec 8 — the one GPT-6.3 Astra's launch effectively confirmed?",
+          "a": "\"Astra Next\""
+        },
+        {
+          "q": "Who did the DOJ charge in the $2.5B Nvidia-server diversion scheme tied to Megaspeed?",
+          "choices": [
+            "Sam Altman",
+            "Shuwei \"Sam\" Shao",
+            "Jensen Huang",
+            "Lip-Bu Tan"
+          ],
+          "a": "Shuwei \"Sam\" Shao"
+        },
+        {
+          "q": "About how much money in Nvidia-equipped servers was allegedly diverted to China in the Megaspeed case?",
+          "a": "About $2.5 billion"
+        },
+        {
+          "q": "In the Hitachi/Sakana AI alliance, what has to happen before an AI-proposed infrastructure fix gets applied to a live system?",
+          "a": "A human expert has to review and approve it first"
+        },
+        {
+          "q": "Which three sectors will Hitachi and Sakana AI test their cyber-defense tech in first?",
+          "choices": [
+            "Banking, retail, healthcare",
+            "Railways, energy, manufacturing",
+            "Telecom, agriculture, shipping",
+            "Defense, aerospace, mining"
+          ],
+          "a": "Railways, energy, manufacturing"
+        },
+        {
+          "q": "By roughly how much did Broadcom's AI chip revenue grow year-over-year last quarter?",
+          "a": "About 245%, to roughly $22B"
+        },
+        {
+          "q": "What did Broadcom do to its fiscal 2027 AI sales forecast?",
+          "choices": [
+            "Cut it from $125B to $115B",
+            "Raised it from $115B to $125B",
+            "Left it unchanged",
+            "Declined to give one"
+          ],
+          "a": "Raised it from $115B to $125B"
+        },
+        {
+          "q": "Name one thing that changed now that Claude Duet has left research preview.",
+          "a": "Any of: the waitlist is gone / it's available in 150+ countries / it's open to Pro, Max, Ultra, and Team plans"
+        }
+      ]
+    },
+    "build": null
   }
 ]
