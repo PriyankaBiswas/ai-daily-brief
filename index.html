@@ -555,7 +555,40 @@ details[open] > summary::before {
     <details class="answers">
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> Native audio and video understanding</li><li><span class="quiz-q-num">2.</span> Up to 24 hours (sometimes more)</li><li><span class="quiz-q-num">3.</span> &quot;Astra Next&quot;</li><li><span class="quiz-q-num">4.</span> Shuwei &quot;Sam&quot; Shao</li><li><span class="quiz-q-num">5.</span> About $2.5 billion</li><li><span class="quiz-q-num">6.</span> A human expert has to review and approve it first</li><li><span class="quiz-q-num">7.</span> Railways, energy, manufacturing</li><li><span class="quiz-q-num">8.</span> About 245%, to roughly $22B</li><li><span class="quiz-q-num">9.</span> Raised it from $115B to $125B</li><li><span class="quiz-q-num">10.</span> Any of: the waitlist is gone / it&#x27;s available in 150+ countries / it&#x27;s open to Pro, Max, Ultra, and Team plans</li></ol>
-    </details><h3 class="section-label">Build idea</h3><p class="build-pending">Build idea lands at 11:30am</p></div>
+    </details><h3 class="section-label">Build idea</h3>
+    <p class="day-intro build-recap">Been quiet on these — here&#x27;s a quick one to jump back in with.</p>
+    <div class="build-card">
+      <div class="build-head">
+        <span class="badge badge-category">UI-for-AI</span>
+      </div>
+      <p class="build-pitch">Build the approve/reject button that has to exist before an AI agent touches a live system.</p>
+      <div class="build-field">
+        <h4>Why</h4>
+        <p>Riffs on today&#x27;s Hitachi/Sakana AI item: their whole pitch for agentic cyber-defense near railways and power grids is that a human has to sign off before any AI-proposed fix gets applied. This builds that exact gate — the UI pattern underneath every &#x27;agentic AI, but guardrailed&#x27; headline — as a tiny, finishable single-page app.</p>
+      </div>
+      <div class="build-field">
+        <h4>Plan</h4>
+        <ol class="plan-list"><li><span class="plan-step">Sketch the flow on paper or in a comment: AI proposes a fix -&gt; card shows what it wants to do -&gt; Approve/Reject buttons -&gt; only Approve &#x27;applies&#x27; it (a stubbed function, not a real system).</span>
+            <span class="badge badge-mono">5 min</span></li><li><span class="plan-step">Build one HTML file with 3 hardcoded mock &#x27;AI-proposed fixes&#x27; (e.g. &#x27;patch firewall rule on substation-04&#x27;, &#x27;restart stalled sensor feed&#x27;, &#x27;rotate expired API key&#x27;) rendered as cards.</span>
+            <span class="badge badge-mono">10 min</span></li><li><span class="plan-step">Wire Approve/Reject buttons: Approve disables the card, stamps it green with a timestamp and logs &#x27;applied&#x27; to a feed below; Reject stamps it grey and logs &#x27;declined&#x27;.</span>
+            <span class="badge badge-mono">5 min</span></li><li><span class="plan-step">Add one fake &#x27;auto-approved, no human in the loop&#x27; card styled in red/crossed-out above the others, as a visual reminder of the failure mode the gate exists to prevent.</span>
+            <span class="badge badge-mono">5 min</span></li></ol>
+      </div>
+      <div class="build-field">
+        <h4>Done looks like</h4>
+        <p>Open the HTML file in a browser, see 4 mock AI-proposed infrastructure fixes, click Approve on some and Reject on others, and watch a running activity log update live below — nothing &#x27;applies&#x27; without your click, and the one auto-approved card sits there crossed out as the counterexample.</p>
+      </div>
+      
+        <div class="build-field">
+          <h4>Stretch goal</h4>
+          <p>Swap the hardcoded fixes for a real call to the OpenAI or Anthropic API that generates the &#x27;proposed fix&#x27; text on page load, still gated behind the same approve button — so the AI part is real but the guardrail still is too.</p>
+        </div>
+      
+        <div class="build-field">
+          <h4>Tools</h4>
+          <ul class="tools-list"><li>plain HTML/CSS/JS (no framework needed)</li><li>optionally: OpenAI API or Anthropic API via fetch() for the stretch goal</li></ul>
+        </div>
+    </div></div>
   </section>
 
   

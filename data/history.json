@@ -16418,6 +16418,35 @@
         }
       ]
     },
-    "build": null
+    "build": {
+      "recap": "Been quiet on these — here's a quick one to jump back in with.",
+      "pitch": "Build the approve/reject button that has to exist before an AI agent touches a live system.",
+      "category": "UI-for-AI",
+      "why": "Riffs on today's Hitachi/Sakana AI item: their whole pitch for agentic cyber-defense near railways and power grids is that a human has to sign off before any AI-proposed fix gets applied. This builds that exact gate — the UI pattern underneath every 'agentic AI, but guardrailed' headline — as a tiny, finishable single-page app.",
+      "plan": [
+        {
+          "step": "Sketch the flow on paper or in a comment: AI proposes a fix -> card shows what it wants to do -> Approve/Reject buttons -> only Approve 'applies' it (a stubbed function, not a real system).",
+          "minutes": 5
+        },
+        {
+          "step": "Build one HTML file with 3 hardcoded mock 'AI-proposed fixes' (e.g. 'patch firewall rule on substation-04', 'restart stalled sensor feed', 'rotate expired API key') rendered as cards.",
+          "minutes": 10
+        },
+        {
+          "step": "Wire Approve/Reject buttons: Approve disables the card, stamps it green with a timestamp and logs 'applied' to a feed below; Reject stamps it grey and logs 'declined'.",
+          "minutes": 5
+        },
+        {
+          "step": "Add one fake 'auto-approved, no human in the loop' card styled in red/crossed-out above the others, as a visual reminder of the failure mode the gate exists to prevent.",
+          "minutes": 5
+        }
+      ],
+      "done_looks_like": "Open the HTML file in a browser, see 4 mock AI-proposed infrastructure fixes, click Approve on some and Reject on others, and watch a running activity log update live below — nothing 'applies' without your click, and the one auto-approved card sits there crossed out as the counterexample.",
+      "stretch_goal": "Swap the hardcoded fixes for a real call to the OpenAI or Anthropic API that generates the 'proposed fix' text on page load, still gated behind the same approve button — so the AI part is real but the guardrail still is too.",
+      "tools": [
+        "plain HTML/CSS/JS (no framework needed)",
+        "optionally: OpenAI API or Anthropic API via fetch() for the stretch goal"
+      ]
+    }
   }
 ]
