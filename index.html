@@ -462,8 +462,126 @@ details[open] > summary::before {
   </header>
 
   <section class="today">
-    <h2 class="day-heading">Sunday, December 13, 2026</h2>
-    <div class="day-content"><p class="day-intro">Newsletter deliveries stalled almost entirely since Dec 11 — no fresh TLDR AI, Tech Brew, or Towards Data Science issues showed up in the last 36 hours, so today&#x27;s six items come from web search instead of the usual inbox haul. The throughline: OpenAI&#x27;s new persistent-mode model, a DOJ case against alleged Nvidia-chip smugglers, and a guardrailed template for agentic AI near critical infrastructure.</p><h3 class="section-label">Reading list</h3><ol class="reading-list">
+    <h2 class="day-heading">Monday, December 14, 2026</h2>
+    <div class="day-content"><p class="day-intro">Newsletter volume is still thin — TLDR AI was the only inbox delivery in the last 36 hours (Tech Brew and Towards Data Science&#x27;s latest issues are both from Dec 11), so today&#x27;s seven items lean entirely on that one newsletter, picked for signal over breadth. I also checked two other TLDR stories that looked newsworthy — a claim tying Dario Amodei to the TRACE Act, and a “Checkpoint Forensics 2” report on smuggled Blackwell GPUs in Chinese labs — and left both out: neither held up past a single low-confidence aggregator, so they didn&#x27;t clear the bar for today&#x27;s list. The throughline that&#x27;s left: an OpenAI math proof that OpenAI itself calls unverified, pushback on the crypto-research lockdown, and a data point against over-engineering coding-agent harnesses.</p><h3 class="section-label">Reading list</h3><ol class="reading-list">
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf" target="_blank" rel="noopener">OpenAI posts a preprint claiming to prove the abc conjecture, one of three famous open number-theory problems</a>
+            <span class="badge badge-mono">15 min</span>
+          </div>
+          <div class="item-source">OpenAI (GitHub preprint); corroborated by AI Weekly, FourWeekMBA</div>
+          <p class="item-why">OpenAI itself calls this “raw research data, rather than polished academic papers” and says it didn&#x27;t run its own proof checkers before posting — so treat the claim as unverified, not confirmed math. It also lands right after Anthropic mathematician Levent Alpöge reportedly announced a Claude-assisted abc claim on Dec 7 using only Lean statements; OpenAI says it worked without knowledge of that announcement.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://circleid.com/posts/cryptographers-urge-openai-and-anthropic-to-restore-ai-access-for-cryptographic-research" target="_blank" rel="noopener">108+ cryptography researchers, including Bruce Schneier and Martin Hellman, ask Anthropic and OpenAI to restore model access for crypto research</a>
+            <span class="badge badge-mono">8 min</span>
+          </div>
+          <div class="item-source">CircleID (also covered by CryptoBriefing, CS Monitor)</div>
+          <p class="item-why">Direct follow-up to Dec 10&#x27;s item on the NSA weighing crypto-research restrictions: the two labs&#x27; Dec 5 joint statement said model testing had uncovered weaknesses in widely-used cryptography, and the resulting access lockdown is now what working cryptographers say blocks defenders more than it slows down attackers who may just use models built elsewhere.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent" target="_blank" rel="noopener">A coding-agent test found a popular “write a spec first” plugin made strong models worse, not better</a>
+            <span class="badge badge-mono">7 min</span><span class="badge badge-skip">skip ok</span>
+          </div>
+          <div class="item-source">Randal Olson (independent test, via TLDR AI)</div>
+          <p class="item-why">Ran 42 real issues through Codex with and without the “Superpowers” plugin, which forces the agent to write a spec, plan and tests before coding. Solve rates fell on the strong models (one dropped from 65.5% to 54.8%) and rose only on the weakest — a concrete data point against assuming more process always helps an agent harness.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://research.meta.ai/blog/psival" target="_blank" rel="noopener">Meta built a benchmark for AI agents handling multi-week personal goals like buying a home or a career change</a>
+            <span class="badge badge-mono">8 min</span><span class="badge badge-skip">skip ok</span>
+          </div>
+          <div class="item-source">Meta Superintelligence Labs</div>
+          <p class="item-why">PSIVal simulates relatives, doctors&#x27; offices and insurers that only know what they can see. Even the best model tested, Muse Wonder Full, only completes 27.6% of its 37 scenarios at $23 a rollout — a useful reality check on how far “agentic” personal assistants are from real multi-week life tasks.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/" target="_blank" rel="noopener">Cloudflare puts open-weight Clef 2, its most accurate multimodal decision model yet, on Workers AI</a>
+            <span class="badge badge-mono">6 min</span><span class="badge badge-skip">skip ok</span>
+          </div>
+          <div class="item-source">Cloudflare</div>
+          <p class="item-why">Apache 2.0 license, more accurate and faster than the original Clef, and now takes up to 32 images per request (up from 4) — a small but practical upgrade if you&#x27;re routing classification or decision tasks through Workers AI.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://www.fermionresearch.com/research/phonon-nano/" target="_blank" rel="noopener">Phonon Nano: an 8.4MB speech-to-text model that beats 145MB Whisper-base on noisy audio</a>
+            <span class="badge badge-mono">5 min</span><span class="badge badge-skip">skip ok</span>
+          </div>
+          <div class="item-source">Fermion Research</div>
+          <p class="item-why">Transcribes an hour of audio in 1.8 seconds on an M5 MacBook Pro and stays silent on true digital silence — relevant if you&#x27;re building anything that needs cheap, local, on-device transcription.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://thinkingmachines.ai/news/inkling-2-mini-base/" target="_blank" rel="noopener">Thinking Machines releases Inkling 2 Mini Base, the pre-post-training checkpoint behind Inkling 2 Mini</a>
+            <span class="badge badge-mono">6 min</span><span class="badge badge-skip">skip ok</span>
+          </div>
+          <div class="item-source">Thinking Machines</div>
+          <p class="item-why">Open base checkpoints are rare since most labs ship only the post-trained chat model — and separate research out today found that recovering a base model from its chat-tuned version only closes 60-70% of the gap, which is exactly why having the real base checkpoint matters for alignment and training-dynamics research.</p>
+        </li></ol><h3 class="section-label">Recall quiz</h3><ol class="quiz-list">
+        <li class="quiz-q">
+          <p class="quiz-question">Which famous open number-theory problem did OpenAI claim to prove in a December 2026 preprint?</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">How did OpenAI itself describe the preprints it posted?</p>
+          <ul class="quiz-choices"><li>Raw research data, rather than polished academic papers</li><li>A fully peer-reviewed proof</li><li>A joke / April Fools post</li><li>Co-authored with Anthropic</li></ul>
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">Who reportedly made an earlier, Claude-assisted claim about the abc conjecture on Dec 7?</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">What triggered the cryptography researchers&#x27; open letter to Anthropic and OpenAI?</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">Name one named signatory of the cryptographers&#x27; open letter.</p>
+          <ul class="quiz-choices"><li>Bruce Schneier</li><li>Sam Altman</li><li>Dario Amodei</li><li>Jensen Huang</li></ul>
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">In the Superpowers plugin test, did solve rates rise or fall on strong coding models when the agent wrote a spec/plan/tests first?</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">What does Meta&#x27;s PSIVal benchmark measure?</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">How many images per request can Clef 2 take, up from how many for the original Clef?</p>
+          <ul class="quiz-choices"><li>32, up from 4</li><li>8, up from 2</li><li>16, up from 8</li><li>64, up from 16</li></ul>
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">Roughly how small is the Phonon Nano speech-to-text model?</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">What&#x27;s notable about Inkling 2 Mini Base compared to most open-weight model releases?</p>
+          
+        </li></ol>
+    <details class="answers">
+      <summary>🔒 Answers</summary>
+      <ol class="answer-list"><li><span class="quiz-q-num">1.</span> The abc conjecture</li><li><span class="quiz-q-num">2.</span> Raw research data, rather than polished academic papers</li><li><span class="quiz-q-num">3.</span> Levent Alpöge, an Anthropic mathematician</li><li><span class="quiz-q-num">4.</span> The two labs&#x27; Dec 5 joint statement that model testing had uncovered weaknesses in widely-used cryptography, after which both labs restricted model access to cryptography research</li><li><span class="quiz-q-num">5.</span> Bruce Schneier (also Martin Hellman, Dan Boneh, and others)</li><li><span class="quiz-q-num">6.</span> They fell on strong models (e.g. 65.5% → 54.8%); only the weakest model improved</li><li><span class="quiz-q-num">7.</span> How well AI agents handle multi-week personal goals (like buying a home or changing careers) in simulated environments</li><li><span class="quiz-q-num">8.</span> 32, up from 4</li><li><span class="quiz-q-num">9.</span> About 8.4 MB</li><li><span class="quiz-q-num">10.</span> It&#x27;s a released base checkpoint (before post-training) — most labs only ever release the post-trained chat model</li></ol>
+    </details><h3 class="section-label">Build idea</h3><p class="build-pending">Build idea lands at 11:30am</p></div>
+  </section>
+
+  
+    <details class="archive-root">
+      <summary>Archive</summary>
+      <div class="archive-tree">
+        <details class="year-entry">
+          <summary>2026</summary>
+          
+            <details class="month-entry">
+              <summary>December</summary>
+              
+                <details class="week-entry">
+                  <summary>Week of Dec 7 – 13</summary>
+                  
+                    <details class="day-entry">
+                      <summary>Sun, Dec 13</summary>
+                      <div class="day-content"><p class="day-intro">Newsletter deliveries stalled almost entirely since Dec 11 — no fresh TLDR AI, Tech Brew, or Towards Data Science issues showed up in the last 36 hours, so today&#x27;s six items come from web search instead of the usual inbox haul. The throughline: OpenAI&#x27;s new persistent-mode model, a DOJ case against alleged Nvidia-chip smugglers, and a guardrailed template for agentic AI near critical infrastructure.</p><h3 class="section-label">Reading list</h3><ol class="reading-list">
         <li class="item">
           <div class="item-head">
             <a class="item-title" href="https://openai.com/index/introducing-gpt-6-3-astra/" target="_blank" rel="noopener">OpenAI ships GPT-6.3 Astra, adding native audio/video understanding and a 24-hour persistent mode</a>
@@ -589,21 +707,7 @@ details[open] > summary::before {
           <ul class="tools-list"><li>plain HTML/CSS/JS (no framework needed)</li><li>optionally: OpenAI API or Anthropic API via fetch() for the stretch goal</li></ul>
         </div>
     </div></div>
-  </section>
-
-  
-    <details class="archive-root">
-      <summary>Archive</summary>
-      <div class="archive-tree">
-        <details class="year-entry">
-          <summary>2026</summary>
-          
-            <details class="month-entry">
-              <summary>December</summary>
-              
-                <details class="week-entry">
-                  <summary>Week of Dec 7 – 13</summary>
-                  
+                    </details>
                     <details class="day-entry">
                       <summary>Sat, Dec 12</summary>
                       <div class="day-content"><p class="day-intro">No reply yet on recent lists, so no recap to fold in. Newsletter coverage was unusually thin today — TLDR AI&#x27;s and Tech Brew&#x27;s latest issues just repeat what you already read yesterday — so this list leans on direct reporting instead: Google pushing its Gemini Agent out to every business worldwide (with an admin opt-in for Claude models inside it), Amazon&#x27;s new trillion-parameter open coding model, and Anthropic&#x27;s interpretability team quietly reprioritizing as chain-of-thought legibility erodes.</p><h3 class="section-label">Reading list</h3><ol class="reading-list">
