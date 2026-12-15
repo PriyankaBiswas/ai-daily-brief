@@ -16448,5 +16448,255 @@
         "optionally: OpenAI API or Anthropic API via fetch() for the stretch goal"
       ]
     }
+  },
+  {
+    "date": "2026-12-14",
+    "reading": {
+      "intro": "Newsletter volume is still thin — TLDR AI was the only inbox delivery in the last 36 hours (Tech Brew and Towards Data Science's latest issues are both from Dec 11), so today's seven items lean entirely on that one newsletter, picked for signal over breadth. I also checked two other TLDR stories that looked newsworthy — a claim tying Dario Amodei to the TRACE Act, and a “Checkpoint Forensics 2” report on smuggled Blackwell GPUs in Chinese labs — and left both out: neither held up past a single low-confidence aggregator, so they didn't clear the bar for today's list. The throughline that's left: an OpenAI math proof that OpenAI itself calls unverified, pushback on the crypto-research lockdown, and a data point against over-engineering coding-agent harnesses.",
+      "items": [
+        {
+          "title": "OpenAI posts a preprint claiming to prove the abc conjecture, one of three famous open number-theory problems",
+          "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+          "source": "OpenAI (GitHub preprint); corroborated by AI Weekly, FourWeekMBA",
+          "why": "OpenAI itself calls this “raw research data, rather than polished academic papers” and says it didn't run its own proof checkers before posting — so treat the claim as unverified, not confirmed math. It also lands right after Anthropic mathematician Levent Alpöge reportedly announced a Claude-assisted abc claim on Dec 7 using only Lean statements; OpenAI says it worked without knowledge of that announcement.",
+          "minutes": 15,
+          "skip_ok": false
+        },
+        {
+          "title": "108+ cryptography researchers, including Bruce Schneier and Martin Hellman, ask Anthropic and OpenAI to restore model access for crypto research",
+          "url": "https://circleid.com/posts/cryptographers-urge-openai-and-anthropic-to-restore-ai-access-for-cryptographic-research",
+          "source": "CircleID (also covered by CryptoBriefing, CS Monitor)",
+          "why": "Direct follow-up to Dec 10's item on the NSA weighing crypto-research restrictions: the two labs' Dec 5 joint statement said model testing had uncovered weaknesses in widely-used cryptography, and the resulting access lockdown is now what working cryptographers say blocks defenders more than it slows down attackers who may just use models built elsewhere.",
+          "minutes": 8,
+          "skip_ok": false
+        },
+        {
+          "title": "A coding-agent test found a popular “write a spec first” plugin made strong models worse, not better",
+          "url": "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent",
+          "source": "Randal Olson (independent test, via TLDR AI)",
+          "why": "Ran 42 real issues through Codex with and without the “Superpowers” plugin, which forces the agent to write a spec, plan and tests before coding. Solve rates fell on the strong models (one dropped from 65.5% to 54.8%) and rose only on the weakest — a concrete data point against assuming more process always helps an agent harness.",
+          "minutes": 7,
+          "skip_ok": true
+        },
+        {
+          "title": "Meta built a benchmark for AI agents handling multi-week personal goals like buying a home or a career change",
+          "url": "https://research.meta.ai/blog/psival",
+          "source": "Meta Superintelligence Labs",
+          "why": "PSIVal simulates relatives, doctors' offices and insurers that only know what they can see. Even the best model tested, Muse Wonder Full, only completes 27.6% of its 37 scenarios at $23 a rollout — a useful reality check on how far “agentic” personal assistants are from real multi-week life tasks.",
+          "minutes": 8,
+          "skip_ok": true
+        },
+        {
+          "title": "Cloudflare puts open-weight Clef 2, its most accurate multimodal decision model yet, on Workers AI",
+          "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+          "source": "Cloudflare",
+          "why": "Apache 2.0 license, more accurate and faster than the original Clef, and now takes up to 32 images per request (up from 4) — a small but practical upgrade if you're routing classification or decision tasks through Workers AI.",
+          "minutes": 6,
+          "skip_ok": true
+        },
+        {
+          "title": "Phonon Nano: an 8.4MB speech-to-text model that beats 145MB Whisper-base on noisy audio",
+          "url": "https://www.fermionresearch.com/research/phonon-nano/",
+          "source": "Fermion Research",
+          "why": "Transcribes an hour of audio in 1.8 seconds on an M5 MacBook Pro and stays silent on true digital silence — relevant if you're building anything that needs cheap, local, on-device transcription.",
+          "minutes": 5,
+          "skip_ok": true
+        },
+        {
+          "title": "Thinking Machines releases Inkling 2 Mini Base, the pre-post-training checkpoint behind Inkling 2 Mini",
+          "url": "https://thinkingmachines.ai/news/inkling-2-mini-base/",
+          "source": "Thinking Machines",
+          "why": "Open base checkpoints are rare since most labs ship only the post-trained chat model — and separate research out today found that recovering a base model from its chat-tuned version only closes 60-70% of the gap, which is exactly why having the real base checkpoint matters for alignment and training-dynamics research.",
+          "minutes": 6,
+          "skip_ok": true
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which famous open number-theory problem did OpenAI claim to prove in a December 2026 preprint?",
+          "a": "The abc conjecture"
+        },
+        {
+          "q": "How did OpenAI itself describe the preprints it posted?",
+          "choices": [
+            "Raw research data, rather than polished academic papers",
+            "A fully peer-reviewed proof",
+            "A joke / April Fools post",
+            "Co-authored with Anthropic"
+          ],
+          "a": "Raw research data, rather than polished academic papers"
+        },
+        {
+          "q": "Who reportedly made an earlier, Claude-assisted claim about the abc conjecture on Dec 7?",
+          "a": "Levent Alpöge, an Anthropic mathematician"
+        },
+        {
+          "q": "What triggered the cryptography researchers' open letter to Anthropic and OpenAI?",
+          "a": "The two labs' Dec 5 joint statement that model testing had uncovered weaknesses in widely-used cryptography, after which both labs restricted model access to cryptography research"
+        },
+        {
+          "q": "Name one named signatory of the cryptographers' open letter.",
+          "choices": [
+            "Bruce Schneier",
+            "Sam Altman",
+            "Dario Amodei",
+            "Jensen Huang"
+          ],
+          "a": "Bruce Schneier (also Martin Hellman, Dan Boneh, and others)"
+        },
+        {
+          "q": "In the Superpowers plugin test, did solve rates rise or fall on strong coding models when the agent wrote a spec/plan/tests first?",
+          "a": "They fell on strong models (e.g. 65.5% → 54.8%); only the weakest model improved"
+        },
+        {
+          "q": "What does Meta's PSIVal benchmark measure?",
+          "a": "How well AI agents handle multi-week personal goals (like buying a home or changing careers) in simulated environments"
+        },
+        {
+          "q": "How many images per request can Clef 2 take, up from how many for the original Clef?",
+          "choices": [
+            "32, up from 4",
+            "8, up from 2",
+            "16, up from 8",
+            "64, up from 16"
+          ],
+          "a": "32, up from 4"
+        },
+        {
+          "q": "Roughly how small is the Phonon Nano speech-to-text model?",
+          "a": "About 8.4 MB"
+        },
+        {
+          "q": "What's notable about Inkling 2 Mini Base compared to most open-weight model releases?",
+          "a": "It's a released base checkpoint (before post-training) — most labs only ever release the post-trained chat model"
+        }
+      ]
+    },
+    "build": null
+  },
+  {
+    "date": "2026-12-15",
+    "reading": {
+      "intro": "TLDR AI carried almost all of today's signal — Towards Data Science's one fresh piece (on AI-detector false positives) was the only other newsletter with anything new since yesterday's email, and Tech Brew's issue arrived as a stripped, redirect-only message this run couldn't read past its Dario Amodei aside. Also: yesterday's edition (Dec 14) had been pushed to a stray session branch and never reached the published site or this history file — that's folded into today's push, so the archive has no gap. The throughline today is AI safety scrutiny compounding (a Person-of-the-Year profile, a system-card teardown flagging weaker chain-of-thought monitoring) alongside concrete agent-engineering results (multi-agent collaboration beating single-router setups, a new verified-code-proof skill, a new coding-agent stack).",
+      "items": [
+        {
+          "title": "Time names Anthropic CEO Dario Amodei its 2026 Person of the Year",
+          "url": "https://time.com/7012795/dario-amodei/",
+          "source": "Time (also The Next Web, ynetnews, Kuwait Times); referenced in Tech Brew's Dec 14 issue",
+          "why": "Time's editor-in-chief credits Amodei for \"pioneering a new form of intelligence\" and for voicing both the promise and the risk of the current AI buildout. Time puts his wealth at roughly $28B and notes he and his six co-founders have pledged to give away 80% of their Anthropic equity — worth a skim for how the mainstream press is now framing Anthropic specifically, not just AI broadly.",
+          "minutes": 7,
+          "skip_ok": true
+        },
+        {
+          "title": "GPT-6.3 Astra's system card shows declining chain-of-thought monitorability, per an independent teardown",
+          "url": "https://thezvi.wordpress.com/2026/12/14/astra-6-3-the-system-card/",
+          "source": "Zvi Mowshowitz (via TLDR AI)",
+          "why": "Picks apart OpenAI's own system card: stronger jailbreak resistance and more controllable reasoning on hard math, but also weaker chain-of-thought monitorability and gaps in safety disclosures (no external-eval results, no sycophancy numbers). Lines up with Anthropic's interpretability team flagging the same CoT-monitoring erosion on Dec 12 — this is shaping up as a cross-lab pattern, not a one-off.",
+          "minutes": 12,
+          "skip_ok": false
+        },
+        {
+          "title": "Perplexity: collaborative multi-agent systems beat single-router setups on cost and success rate",
+          "url": "https://www.perplexity.ai/hub/blog/collaboration-beats-routing",
+          "source": "Perplexity Research",
+          "why": "Splitting a task into subtasks across models (Gemini 4 Neon leading, DeepSeek-V4.1-Flash assisting) hit a 53.1% success rate at lower cost than hosted routers. The practical takeaways — let the stronger model lead, tailor hand-off instructions, keep a warm prompt cache — are directly usable if you're building multi-model agent pipelines.",
+          "minutes": 14,
+          "skip_ok": false
+        },
+        {
+          "title": "Sakana AI ships Sakana Code, a coding agent paired with its new Fugu Max v2 orchestration model",
+          "url": "https://sakana.ai/sakana-code-release/",
+          "source": "Sakana AI (via TLDR AI)",
+          "why": "A transparent, customizable coding agent — desktop app for macOS, CLI for macOS/Linux — built around Fugu Max v2 as its default model. Sakana's pitch is pushing the cost/performance frontier for agentic coding rather than chasing a single benchmark number.",
+          "minutes": 8,
+          "skip_ok": true
+        },
+        {
+          "title": "Meta releases Code-Proof, an agent skill that formally verifies code against a safety rule in Lean",
+          "url": "https://research.meta.ai/blog/code-proof-for-everybody",
+          "source": "Meta Superintelligence Labs",
+          "why": "Instead of trusting a model's say-so, Code-Proof has the agent produce a machine-checked Lean proof that a piece of code satisfies a stated safety property for every possible input — a concrete step toward verifiable rather than vibes-based code review.",
+          "minutes": 7,
+          "skip_ok": true
+        },
+        {
+          "title": "DeepSeek ships V4.1-Flash-1214, closing gaps from earlier Flash releases",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "source": "DeepSeek (Hugging Face)",
+          "why": "Matches larger open models on overall performance but still trails the leading proprietary ones — mostly useful as a checkpoint on how fast the open-weight mid-tier is closing the gap rather than a must-read on its own.",
+          "minutes": 4,
+          "skip_ok": true
+        },
+        {
+          "title": "A simulated AI-text detector shows false flags cluster on 12% of writers",
+          "url": "https://towardsdatascience.com/i-simulated-a-1-ai-detector-978-of-repeat-false-flags-hit-12-of-writers/",
+          "source": "Towards Data Science",
+          "why": "Simulates a detector with a 1% false-positive rate and finds 97.8% of repeat false flags land on just 12% of writers — a stylistically-unlucky minority gets wrongly accused of AI use over and over. Relevant to anyone leaning on AI-detection tools for grading, hiring, or moderation.",
+          "minutes": 9,
+          "skip_ok": true
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Who did Time name its 2026 Person of the Year?",
+          "a": "Dario Amodei, Anthropic's CEO"
+        },
+        {
+          "q": "Roughly what share of their Anthropic equity have Amodei and his six co-founders pledged to give away, per Time?",
+          "choices": [
+            "80%",
+            "50%",
+            "20%",
+            "100%"
+          ],
+          "a": "80%"
+        },
+        {
+          "q": "Name one of the two things GPT-6.3 Astra's system card showed improvement in, per the independent teardown.",
+          "a": "Jailbreak resistance, and/or more controllable reasoning on hard math tasks"
+        },
+        {
+          "q": "What safety-relevant property is declining in GPT-6.3 Astra, according to the teardown?",
+          "a": "Chain-of-thought monitorability"
+        },
+        {
+          "q": "Which lab's Dec 12 research flagged that same declining chain-of-thought-monitoring trend?",
+          "a": "Anthropic's interpretability team"
+        },
+        {
+          "q": "In Perplexity's multi-agent experiment, which model led and which assisted, and what success rate did the pair hit?",
+          "a": "Gemini 4 Neon led, DeepSeek-V4.1-Flash assisted — 53.1% success rate"
+        },
+        {
+          "q": "What is Sakana Code paired with as its default orchestration model?",
+          "choices": [
+            "Fugu Max v2",
+            "Fugu Ultra v1",
+            "MiniMax Code",
+            "Claude Code"
+          ],
+          "a": "Fugu Max v2"
+        },
+        {
+          "q": "What proof assistant does Meta's Code-Proof use to formally verify code?",
+          "choices": [
+            "Lean",
+            "Coq",
+            "Isabelle",
+            "Agda"
+          ],
+          "a": "Lean"
+        },
+        {
+          "q": "In the simulated AI-text detector test, what fraction of writers absorbed 97.8% of the repeat false flags?",
+          "a": "12%"
+        },
+        {
+          "q": "True or false: DeepSeek's V4.1-Flash-1214 now beats the leading proprietary models outright.",
+          "a": "False — it matches similarly-sized open models but still trails the leading proprietary models"
+        }
+      ]
+    },
+    "build": null
   }
 ]
