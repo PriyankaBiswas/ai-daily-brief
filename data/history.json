@@ -16697,6 +16697,34 @@
         }
       ]
     },
-    "build": null
+    "build": {
+      "pitch": "Been quiet on these — here's a quick one to jump back in with: build the 15-line burstiness check that explains why AI detectors keep flagging the same unlucky writers.",
+      "category": "data/eval exercise",
+      "why": "Today's TDS piece found that a simulated AI detector with just a 1% false-positive rate still pins 97.8% of its repeat false flags on only 12% of writers — a stylistically unlucky minority. Burstiness (how much sentence length and rhythm varies) is the real signal most AI-text detectors lean on, so building a tiny version yourself shows exactly which human writing styles look \"AI\" to a detector: terse, uniform, list-heavy, or non-native-sounding text, regardless of who actually wrote it.",
+      "plan": [
+        {
+          "step": "Write 5 short text samples (3-5 sentences each) in different voices: a casual human paragraph, a terse technical bug report, a non-native-English-sounding paragraph, a list-heavy style, and one paragraph of actual AI-generated text (paste from any chatbot).",
+          "minutes": 8
+        },
+        {
+          "step": "Write a ~15-line burstiness() function: split each sample into sentences, compute the standard deviation of sentence lengths (word count) — low variance reads as \"low burstiness,\" which is how real detectors score text as more AI-like.",
+          "minutes": 10
+        },
+        {
+          "step": "Run burstiness() on all 5 samples and print the scores sorted lowest (most \"AI-like\") to highest.",
+          "minutes": 5
+        },
+        {
+          "step": "Check which human-written sample scores as AI-like as the real AI text — that's your false positive, reproducing today's finding.",
+          "minutes": 5
+        }
+      ],
+      "done_looks_like": "A printed, sorted list of burstiness scores for your 5 texts, with at least one human-written sample (likely the terse bug report or list-heavy one) scoring lower — more \"AI-like\" — than the actual AI-generated sample.",
+      "stretch_goal": "Add a second signal (e.g. repeated word/n-gram uniformity) and blend it with burstiness into one score; or run your 5 samples through a free real AI-text detector site and compare its verdict to your heuristic's.",
+      "tools": [
+        "Python (stdlib only: re, statistics)",
+        "optional for the stretch: a real AI-text detector like GPTZero or Originality.ai"
+      ]
+    }
   }
 ]

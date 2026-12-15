@@ -563,7 +563,40 @@ details[open] > summary::before {
     <details class="answers">
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> Dario Amodei, Anthropic&#x27;s CEO</li><li><span class="quiz-q-num">2.</span> 80%</li><li><span class="quiz-q-num">3.</span> Jailbreak resistance, and/or more controllable reasoning on hard math tasks</li><li><span class="quiz-q-num">4.</span> Chain-of-thought monitorability</li><li><span class="quiz-q-num">5.</span> Anthropic&#x27;s interpretability team</li><li><span class="quiz-q-num">6.</span> Gemini 4 Neon led, DeepSeek-V4.1-Flash assisted — 53.1% success rate</li><li><span class="quiz-q-num">7.</span> Fugu Max v2</li><li><span class="quiz-q-num">8.</span> Lean</li><li><span class="quiz-q-num">9.</span> 12%</li><li><span class="quiz-q-num">10.</span> False — it matches similarly-sized open models but still trails the leading proprietary models</li></ol>
-    </details><h3 class="section-label">Build idea</h3><p class="build-pending">Build idea lands at 11:30am</p></div>
+    </details><h3 class="section-label">Build idea</h3>
+    
+    <div class="build-card">
+      <div class="build-head">
+        <span class="badge badge-category">data/eval exercise</span>
+      </div>
+      <p class="build-pitch">Been quiet on these — here&#x27;s a quick one to jump back in with: build the 15-line burstiness check that explains why AI detectors keep flagging the same unlucky writers.</p>
+      <div class="build-field">
+        <h4>Why</h4>
+        <p>Today&#x27;s TDS piece found that a simulated AI detector with just a 1% false-positive rate still pins 97.8% of its repeat false flags on only 12% of writers — a stylistically unlucky minority. Burstiness (how much sentence length and rhythm varies) is the real signal most AI-text detectors lean on, so building a tiny version yourself shows exactly which human writing styles look &quot;AI&quot; to a detector: terse, uniform, list-heavy, or non-native-sounding text, regardless of who actually wrote it.</p>
+      </div>
+      <div class="build-field">
+        <h4>Plan</h4>
+        <ol class="plan-list"><li><span class="plan-step">Write 5 short text samples (3-5 sentences each) in different voices: a casual human paragraph, a terse technical bug report, a non-native-English-sounding paragraph, a list-heavy style, and one paragraph of actual AI-generated text (paste from any chatbot).</span>
+            <span class="badge badge-mono">8 min</span></li><li><span class="plan-step">Write a ~15-line burstiness() function: split each sample into sentences, compute the standard deviation of sentence lengths (word count) — low variance reads as &quot;low burstiness,&quot; which is how real detectors score text as more AI-like.</span>
+            <span class="badge badge-mono">10 min</span></li><li><span class="plan-step">Run burstiness() on all 5 samples and print the scores sorted lowest (most &quot;AI-like&quot;) to highest.</span>
+            <span class="badge badge-mono">5 min</span></li><li><span class="plan-step">Check which human-written sample scores as AI-like as the real AI text — that&#x27;s your false positive, reproducing today&#x27;s finding.</span>
+            <span class="badge badge-mono">5 min</span></li></ol>
+      </div>
+      <div class="build-field">
+        <h4>Done looks like</h4>
+        <p>A printed, sorted list of burstiness scores for your 5 texts, with at least one human-written sample (likely the terse bug report or list-heavy one) scoring lower — more &quot;AI-like&quot; — than the actual AI-generated sample.</p>
+      </div>
+      
+        <div class="build-field">
+          <h4>Stretch goal</h4>
+          <p>Add a second signal (e.g. repeated word/n-gram uniformity) and blend it with burstiness into one score; or run your 5 samples through a free real AI-text detector site and compare its verdict to your heuristic&#x27;s.</p>
+        </div>
+      
+        <div class="build-field">
+          <h4>Tools</h4>
+          <ul class="tools-list"><li>Python (stdlib only: re, statistics)</li><li>optional for the stretch: a real AI-text detector like GPTZero or Originality.ai</li></ul>
+        </div>
+    </div></div>
   </section>
 
   
