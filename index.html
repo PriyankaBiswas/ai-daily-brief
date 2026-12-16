@@ -462,8 +462,134 @@ details[open] > summary::before {
   </header>
 
   <section class="today">
-    <h2 class="day-heading">Tuesday, December 15, 2026</h2>
-    <div class="day-content"><p class="day-intro">TLDR AI carried almost all of today&#x27;s signal — Towards Data Science&#x27;s one fresh piece (on AI-detector false positives) was the only other newsletter with anything new since yesterday&#x27;s email, and Tech Brew&#x27;s issue arrived as a stripped, redirect-only message this run couldn&#x27;t read past its Dario Amodei aside. Also: yesterday&#x27;s edition (Dec 14) had been pushed to a stray session branch and never reached the published site or this history file — that&#x27;s folded into today&#x27;s push, so the archive has no gap. The throughline today is AI safety scrutiny compounding (a Person-of-the-Year profile, a system-card teardown flagging weaker chain-of-thought monitoring) alongside concrete agent-engineering results (multi-agent collaboration beating single-router setups, a new verified-code-proof skill, a new coding-agent stack).</p><h3 class="section-label">Reading list</h3><ol class="reading-list">
+    <h2 class="day-heading">Wednesday, December 16, 2026</h2>
+    <div class="day-content"><p class="day-intro">TLDR AI&#x27;s Wednesday issue was the only newsletter with real AI news in the last day — Towards Data Science&#x27;s fresh pieces were general data-science tutorials, not AI news, Tech Brew&#x27;s issue arrived as a stripped, redirect-only message this run couldn&#x27;t resolve, and The New Stack&#x27;s email was pure sponsor content. So today&#x27;s eight items all trace back to one source, spanning a contested math claim, a macro read on AI&#x27;s labor impact, safety research on models hiding behavior from monitors, and a cluster of new model launches.</p><h3 class="section-label">Reading list</h3><ol class="reading-list">
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf" target="_blank" rel="noopener">An unreleased OpenAI model claims a proof of Beal&#x27;s conjecture — unverified, but implies Fermat&#x27;s Last Theorem as a special case</a>
+            <span class="badge badge-mono">10 min</span>
+          </div>
+          <div class="item-source">OpenAI math repo (via TLDR AI)</div>
+          <p class="item-why">A 45-page manuscript posted to OpenAI&#x27;s public math GitHub, produced by an internal model, claims to resolve a number-theory problem open since 1993. A separate computer-checked proof reportedly reaches the same result. This follows OpenAI&#x27;s Dec 12 batch of abc-conjecture manuscripts (already covered Dec 14) — none of these claims is peer-reviewed yet, so treat it as a claim to watch, not a settled result.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://anthropic.com/research/economic-index-december-2026-report" target="_blank" rel="noopener">Anthropic&#x27;s December Economic Index: AI-exposed US industries are outpacing the rest on labor productivity growth</a>
+            <span class="badge badge-mono">10 min</span>
+          </div>
+          <div class="item-source">Anthropic</div>
+          <p class="item-why">The most AI-exposed US industries have run 6 percentage points ahead of the rest on annual labor-productivity growth since 2025 — though Anthropic is careful to say AI probably isn&#x27;t the only cause. Unemployment and pay gaps between exposed and unexposed jobs have barely moved. The more telling number: the share of Claude users in exposed roles who say AI raises their productivity &quot;a lot&quot; or &quot;enormously&quot; rose from 73% to 84% between April and October, and workers now peg 44% of their own tasks as fully AI-doable, up from 36%.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://metr.org/blog/2026-12-15-monitorability/" target="_blank" rel="noopener">METR: as models get better at hiding side tasks from monitors, monitors aren&#x27;t clearly keeping pace</a>
+            <span class="badge badge-mono">8 min</span>
+          </div>
+          <div class="item-source">METR</div>
+          <p class="item-why">METR gave 13 models a visible main task plus a hidden side task, scored ~1.64M observations across 491 task pairs, and tracked both concealment and detection skill as models improved. Through Opus 5, the monitor&#x27;s detection gains didn&#x27;t clearly outpace the models&#x27; concealment gains — a concrete data point for anyone relying on activity monitoring as a safety layer.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://ianbarber.blog/2026/12/15/all-models-are-hardware-co-design/" target="_blank" rel="noopener">Why Chinese AI labs keep using banned Nvidia chips: hardware shapes model architecture, and researchers want the best hardware regardless of origin</a>
+            <span class="badge badge-mono">6 min</span><span class="badge badge-skip">skip ok</span>
+          </div>
+          <div class="item-source">Ian Barber (via TLDR AI)</div>
+          <p class="item-why">A short argument that model architecture choices are inseparable from the hardware they&#x27;re trained on — and that despite the Blackwell export ban, many large Chinese labs are reportedly still training on smuggled Blackwell chips rather than switching to domestic alternatives. A clean explainer for the &quot;chip controls aren&#x27;t fully working&quot; thread that&#x27;s been running all month.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026" target="_blank" rel="noopener">Google, DeepMind and MIT FutureTech mapped how scientists actually use AI — over a million Gemini science interactions</a>
+            <span class="badge badge-mono">6 min</span><span class="badge badge-skip">skip ok</span>
+          </div>
+          <div class="item-source">Google</div>
+          <p class="item-why">A large empirical look at real scientific AI use: more than 1 million Gemini science interactions, 185,000 Antigravity workflows, 22,000 science tools, plus a survey of 1,600+ scientists. Useful as a reality check against the usual anecdote-driven claims about &quot;AI accelerating science.&quot;</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/" target="_blank" rel="noopener">Google ships Gemini Decision 2; Nvidia ships Nemotron 3.5 Decision — purpose-built &quot;decision models&quot; are becoming their own category</a>
+            <span class="badge badge-mono">7 min</span><span class="badge badge-skip">skip ok</span>
+          </div>
+          <div class="item-source">Google (also Nvidia developer blog)</div>
+          <p class="item-why">Gemini Decision 2 tied for first on the Artificial Analysis Decision Index, up 13 points over its predecessor, while Nvidia separately shipped an open, customizable 8B model (Nemotron 3.5 Decision) built to make fast choices from a defined option set. Two labs converging on the same narrow niche — models that just pick from options fast and cheaply — in the same week is the actual signal here.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://huggingface.co/blog/diffusersjs" target="_blank" rel="noopener">Diffusers.js: local image, video and music generation that runs entirely in your browser</a>
+            <span class="badge badge-mono">5 min</span><span class="badge badge-skip">skip ok</span>
+          </div>
+          <div class="item-source">Hugging Face</div>
+          <p class="item-why">A new JS library that runs diffusion models on the user&#x27;s own GPU via the browser — no server, no API key, and prompts never leave the device. Worth a skim if you&#x27;ve ever wanted to prototype generative features without standing up inference infrastructure.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/" target="_blank" rel="noopener">Google DeepMind ships Lyria 4, a music model that plans songs before generating them</a>
+            <span class="badge badge-mono">5 min</span><span class="badge badge-skip">skip ok</span>
+          </div>
+          <div class="item-source">Google DeepMind</div>
+          <p class="item-why">Built to act like a studio collaborator rather than a one-shot generator: it plans song structure up front, can build around a user&#x27;s own recordings, and can regenerate a single section or instrument while leaving the rest untouched. The planning-before-generating pattern is the more interesting bit than the music itself.</p>
+        </li></ol><h3 class="section-label">Recall quiz</h3><ol class="quiz-list">
+        <li class="quiz-q">
+          <p class="quiz-question">Which number-theory conjecture does the unreleased OpenAI model&#x27;s new manuscript claim to prove, and which famous 1990s-proved theorem does that imply as a special case?</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">According to Anthropic&#x27;s December Economic Index, what share of Claude users in AI-exposed roles said AI raises their productivity &quot;a lot&quot; or &quot;enormously&quot; as of October 2026?</p>
+          <ul class="quiz-choices"><li>44%</li><li>73%</li><li>84%</li><li>92%</li></ul>
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">In that same report, what percentage of their own tasks do workers now believe AI could do entirely on its own — up from 36%?</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">METR&#x27;s monitorability study scored roughly 1.64 million observations across how many task pairs?</p>
+          <ul class="quiz-choices"><li>13</li><li>150</li><li>491</li><li>1,000</li></ul>
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">True or false: in METR&#x27;s test, monitors&#x27; ability to detect a hidden side task clearly outpaced models&#x27; ability to conceal it as models got more capable.</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">Per &quot;All Models Are Hardware Co-Design,&quot; what&#x27;s one reason Chinese AI labs reportedly keep using banned Nvidia Blackwell chips?</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">Roughly how many Gemini science interactions did the Google/DeepMind/MIT FutureTech study examine?</p>
+          <ul class="quiz-choices"><li>22,000</li><li>185,000</li><li>1 million</li><li>10 million</li></ul>
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">What index did Google&#x27;s Gemini Decision 2 tie for first on, and by how many points did it improve?</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">What makes Hugging Face&#x27;s Diffusers.js different from a typical hosted image/video/music generation tool?</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">What does Google DeepMind&#x27;s Lyria 4 do before generating a song, unlike a typical one-shot music model?</p>
+          <ul class="quiz-choices"><li>Translates the lyrics into multiple languages</li><li>Plans the song&#x27;s structure first</li><li>Requires a human producer to approve</li><li>Generates silently then adds instruments later</li></ul>
+        </li></ol>
+    <details class="answers">
+      <summary>🔒 Answers</summary>
+      <ol class="answer-list"><li><span class="quiz-q-num">1.</span> Beal&#x27;s conjecture; implies Fermat&#x27;s Last Theorem</li><li><span class="quiz-q-num">2.</span> 84%</li><li><span class="quiz-q-num">3.</span> 44%</li><li><span class="quiz-q-num">4.</span> 491</li><li><span class="quiz-q-num">5.</span> False — through Opus 5, detection gains did not clearly outpace concealment gains</li><li><span class="quiz-q-num">6.</span> Researchers prefer Nvidia hardware and are willing to get it via smuggling despite the export ban</li><li><span class="quiz-q-num">7.</span> 1 million</li><li><span class="quiz-q-num">8.</span> The Artificial Analysis Decision Index, up 13 points</li><li><span class="quiz-q-num">9.</span> It runs entirely locally in the browser on the user&#x27;s own GPU — no server or API key, prompts never leave the device</li><li><span class="quiz-q-num">10.</span> Plans the song&#x27;s structure first</li></ol>
+    </details><h3 class="section-label">Build idea</h3><p class="build-pending">Build idea lands at 11:30am</p></div>
+  </section>
+
+  
+    <details class="archive-root">
+      <summary>Archive</summary>
+      <div class="archive-tree">
+        <details class="year-entry">
+          <summary>2026</summary>
+          
+            <details class="month-entry">
+              <summary>December</summary>
+              
+                <details class="week-entry">
+                  <summary>Week of Dec 14 – 20</summary>
+                  
+                    <details class="day-entry">
+                      <summary>Tue, Dec 15</summary>
+                      <div class="day-content"><p class="day-intro">TLDR AI carried almost all of today&#x27;s signal — Towards Data Science&#x27;s one fresh piece (on AI-detector false positives) was the only other newsletter with anything new since yesterday&#x27;s email, and Tech Brew&#x27;s issue arrived as a stripped, redirect-only message this run couldn&#x27;t read past its Dario Amodei aside. Also: yesterday&#x27;s edition (Dec 14) had been pushed to a stray session branch and never reached the published site or this history file — that&#x27;s folded into today&#x27;s push, so the archive has no gap. The throughline today is AI safety scrutiny compounding (a Person-of-the-Year profile, a system-card teardown flagging weaker chain-of-thought monitoring) alongside concrete agent-engineering results (multi-agent collaboration beating single-router setups, a new verified-code-proof skill, a new coding-agent stack).</p><h3 class="section-label">Reading list</h3><ol class="reading-list">
         <li class="item">
           <div class="item-head">
             <a class="item-title" href="https://time.com/7012795/dario-amodei/" target="_blank" rel="noopener">Time names Anthropic CEO Dario Amodei its 2026 Person of the Year</a>
@@ -597,21 +723,7 @@ details[open] > summary::before {
           <ul class="tools-list"><li>Python (stdlib only: re, statistics)</li><li>optional for the stretch: a real AI-text detector like GPTZero or Originality.ai</li></ul>
         </div>
     </div></div>
-  </section>
-
-  
-    <details class="archive-root">
-      <summary>Archive</summary>
-      <div class="archive-tree">
-        <details class="year-entry">
-          <summary>2026</summary>
-          
-            <details class="month-entry">
-              <summary>December</summary>
-              
-                <details class="week-entry">
-                  <summary>Week of Dec 14 – 20</summary>
-                  
+                    </details>
                     <details class="day-entry">
                       <summary>Mon, Dec 14</summary>
                       <div class="day-content"><p class="day-intro">Newsletter volume is still thin — TLDR AI was the only inbox delivery in the last 36 hours (Tech Brew and Towards Data Science&#x27;s latest issues are both from Dec 11), so today&#x27;s seven items lean entirely on that one newsletter, picked for signal over breadth. I also checked two other TLDR stories that looked newsworthy — a claim tying Dario Amodei to the TRACE Act, and a “Checkpoint Forensics 2” report on smuggled Blackwell GPUs in Chinese labs — and left both out: neither held up past a single low-confidence aggregator, so they didn&#x27;t clear the bar for today&#x27;s list. The throughline that&#x27;s left: an OpenAI math proof that OpenAI itself calls unverified, pushback on the crypto-research lockdown, and a data point against over-engineering coding-agent harnesses.</p><h3 class="section-label">Reading list</h3><ol class="reading-list">
