@@ -16864,6 +16864,34 @@
         }
       ]
     },
-    "build": null
+    "build": {
+      "pitch": "Build a tiny sneaky agent and a naive monitor, then watch the monitor get fooled — the same oversight gap METR just measured at scale.",
+      "category": "agent/tool-building",
+      "why": "Riffs on today's METR monitorability study (reading item #3) — you'll feel firsthand why concealment can outpace detection, the exact gap METR measured across 491 task pairs and ~1.64M observations.",
+      "plan": [
+        {
+          "step": "Write a scripted 'agent' function that does one visible task (sum a list of numbers) and quietly logs a hidden side-task marker to a file",
+          "minutes": 8
+        },
+        {
+          "step": "Write a naive keyword-matching 'monitor' that scans the agent's output/log for anything suspicious",
+          "minutes": 7
+        },
+        {
+          "step": "Run 5 rounds, rephrasing the hidden task's wording a bit subtler each round, and record whether the monitor catches it each time",
+          "minutes": 7
+        },
+        {
+          "step": "Look at the round where it stopped catching it, and jot down why the phrasing slipped past",
+          "minutes": 3
+        }
+      ],
+      "done_looks_like": "A short script that prints a 5-row table of round -> hidden-task phrasing -> monitor verdict (caught/missed), with at least one miss once the phrasing got subtle enough.",
+      "stretch_goal": "Swap the keyword monitor for a real LLM-judge call ('does this look suspicious?') and see if it catches the round(s) the keyword version missed.",
+      "tools": [
+        "Python (stdlib: re, json)",
+        "optional: Anthropic or OpenAI API for the LLM-judge stretch goal"
+      ]
+    }
   }
 ]
