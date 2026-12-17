@@ -462,8 +462,134 @@ details[open] > summary::before {
   </header>
 
   <section class="today">
-    <h2 class="day-heading">Wednesday, December 16, 2026</h2>
-    <div class="day-content"><p class="day-intro">TLDR AI&#x27;s Wednesday issue was the only newsletter with real AI news in the last day — Towards Data Science&#x27;s fresh pieces were general data-science tutorials, not AI news, Tech Brew&#x27;s issue arrived as a stripped, redirect-only message this run couldn&#x27;t resolve, and The New Stack&#x27;s email was pure sponsor content. So today&#x27;s eight items all trace back to one source, spanning a contested math claim, a macro read on AI&#x27;s labor impact, safety research on models hiding behavior from monitors, and a cluster of new model launches.</p><h3 class="section-label">Reading list</h3><ol class="reading-list">
+    <h2 class="day-heading">Thursday, December 17, 2026</h2>
+    <div class="day-content"><p class="day-intro">TLDR AI&#x27;s Thursday issue carried almost all of today&#x27;s signal — Towards Data Science&#x27;s fresh pieces were data-tooling tutorials rather than AI news, and Tech Brew&#x27;s issue arrived as a redirect-only message this run couldn&#x27;t resolve. So today&#x27;s eight items all trace back to one source, spanning a cybersecurity-focused model launch, a six-figure math experiment, a live-voice product release, and a notable security acquisition.</p><h3 class="section-label">Reading list</h3><ol class="reading-list">
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/" target="_blank" rel="noopener">Google ships Gemini Titanium, a frontier model built specifically for cyber defense</a>
+            <span class="badge badge-mono">9 min</span>
+          </div>
+          <div class="item-source">Google (via TLDR AI)</div>
+          <p class="item-why">Google is carving cybersecurity out as its own model category rather than leaving it to general-purpose frontier models. In tests against Chrome&#x27;s codebase, Titanium reportedly surfaced 5x more verified vulnerabilities than competing models in its class — a concrete signal that specialized security models are starting to outperform generalists on this task, with real implications for both defenders and attackers racing to adopt them first.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://epoch.ai/publications/inference-scaling-research-mathematics" target="_blank" rel="noopener">Epoch AI spent $4.5M giving models bigger budgets on unsolved math problems — and the gains kept paying off</a>
+            <span class="badge badge-mono">17 min</span>
+          </div>
+          <div class="item-source">Epoch AI (via TLDR AI)</div>
+          <p class="item-why">This is a direct test of whether inference-time scaling has a ceiling: Epoch ran models on hard, previously-unsolved math problems with escalating compute budgets and multi-agent setups. The gains didn&#x27;t plateau as runs got longer, and the models solved six problems with no previously published solution. Useful context for the string of AI-does-novel-math stories from the past week (Yang-Mills, abc/Beal conjectures) — this one is about the scaling methodology behind those claims, not another single result to take on faith.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/" target="_blank" rel="noopener">Google releases Gemini Live 1 and Gemini Live Duplex 1 for real-time voice and video</a>
+            <span class="badge badge-mono">7 min</span>
+          </div>
+          <div class="item-source">Google (via TLDR AI)</div>
+          <p class="item-why">Duplex 1 can see, listen, and talk at the same time rather than taking turns, and it debuts at #1 on the Artificial Analysis Speech-to-Speech Index. Real-time multimodal conversation has been a weak spot for most assistants; this is Google&#x27;s clearest bet yet that full-duplex interaction is the next battleground after text and single-turn voice.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://blog.cloudflare.com/crawler-waste-freshness" target="_blank" rel="noopener">Cloudflare: 32% of crawler requests are wasted on unchanged content</a>
+            <span class="badge badge-mono">13 min</span><span class="badge badge-skip">skip ok</span>
+          </div>
+          <div class="item-source">Cloudflare (via TLDR AI)</div>
+          <p class="item-why">As AI crawlers multiply, this quantifies a real cost most site operators feel but can&#x27;t measure: a third of crawl traffic re-fetches pages that haven&#x27;t changed, straining servers for no benefit. Cloudflare&#x27;s proposed fix — surfacing freshness signals so crawlers skip unchanged pages — is a small infrastructure idea with outsized relevance as agentic browsing and AI search scale up crawl volume further.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://cognition.com/blog/zellic-joining-cognition" target="_blank" rel="noopener">Cognition acquires Zellic and V12, pairing its coding agent with elite security researchers</a>
+            <span class="badge badge-mono">2 min</span>
+          </div>
+          <div class="item-source">Cognition (via TLDR AI)</div>
+          <p class="item-why">Zellic&#x27;s team has found remote-code-execution bugs in Telegram and Signal; V12 grew out of Zellic&#x27;s DARPA-funded autonomous vulnerability research. Cognition folding both in signals where it thinks the next wave of value sits — not just writing code with Devin, but autonomously finding and fixing security flaws in it (it&#x27;s already pitching &quot;Devin Security&quot; and agentic red-teaming as products).</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://claude.com/resources/articles/claude-for-microsoft-365-enterprise" target="_blank" rel="noopener">Claude for Microsoft 365 adds Outlook, joining Excel, PowerPoint, and Word</a>
+            <span class="badge badge-mono">3 min</span>
+          </div>
+          <div class="item-source">Anthropic (via TLDR AI)</div>
+          <p class="item-why">Directly relevant if you work inside the Microsoft stack: Claude now helps draft emails, manage meetings, and handle document redlining inside Outlook itself, rounding out the Microsoft 365 integration that started with Word/Excel/PowerPoint. Worth a skim just to know what&#x27;s now possible without leaving your inbox.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://research.meta.ai/blog/muse-video2-and-image2" target="_blank" rel="noopener">Meta ships Muse Video 2 and Muse Image 2 for AI-generated and edited video/images</a>
+            <span class="badge badge-mono">2 min</span><span class="badge badge-skip">skip ok</span>
+          </div>
+          <div class="item-source">Meta AI (via TLDR AI)</div>
+          <p class="item-why">Video clips now run up to 30 seconds and can be conditioned on reference images, video, or audio — a meaningful jump in controllability for a space that&#x27;s moved fast all year. Quick to skim for anyone tracking the generative-video race between Meta, Google, and OpenAI.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://typesafe.ai/blog/jev-1-16" target="_blank" rel="noopener">A new model, Jev 1.16, commits to 24-month support and a 12-month deprecation notice</a>
+            <span class="badge badge-mono">6 min</span><span class="badge badge-skip">skip ok</span>
+          </div>
+          <div class="item-source">Typesafe (via TLDR AI)</div>
+          <p class="item-why">Model churn is a real cost for anyone building on top of LLM APIs, so a vendor explicitly promising long-term support and advance deprecation notice is a small but telling signal about the market maturing past &quot;ship fast, break compatibility.&quot; Short read on what that commitment actually covers.</p>
+        </li></ol><h3 class="section-label">Recall quiz</h3><ol class="quiz-list">
+        <li class="quiz-q">
+          <p class="quiz-question">What is Gemini Titanium purpose-built for?</p>
+          <ul class="quiz-choices"><li>Cyber defense / vulnerability research</li><li>Video generation</li><li>Real-time voice conversation</li><li>Math proof verification</li></ul>
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">In Google&#x27;s tests on Chrome&#x27;s codebase, roughly how many more verified vulnerabilities did Gemini Titanium find compared to competing models in its class?</p>
+          <ul class="quiz-choices"><li>2x</li><li>5x</li><li>10x</li><li>50%  more</li></ul>
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">Roughly how much did Epoch AI spend on its inference-scaling math experiment, and how many previously-unsolved problems did the models solve?</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">As model budgets/runs got longer in Epoch AI&#x27;s experiment, did the gains from more compute plateau or keep paying off?</p>
+          <ul class="quiz-choices"><li>Plateaued quickly</li><li>Kept paying off</li><li>Gains reversed</li><li>No measurable effect</li></ul>
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">What distinguishes Gemini Live Duplex 1 from a typical turn-based voice assistant?</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">According to Cloudflare&#x27;s research, what share of crawler requests fetch content that hasn&#x27;t actually changed?</p>
+          <ul class="quiz-choices"><li>12%</li><li>32%</li><li>50%</li><li>68%</li></ul>
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">What two companies did Cognition acquire, and what did each bring?</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">Which Microsoft 365 app did Claude just add support for, joining Excel, PowerPoint, and Word?</p>
+          <ul class="quiz-choices"><li>Teams</li><li>Outlook</li><li>OneNote</li><li>SharePoint</li></ul>
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">How long can Meta&#x27;s new Muse Video 2 clips run, and what can they be conditioned on?</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">What support commitment did the Jev 1.16 model make that stands out from typical AI model releases?</p>
+          
+        </li></ol>
+    <details class="answers">
+      <summary>🔒 Answers</summary>
+      <ol class="answer-list"><li><span class="quiz-q-num">1.</span> Cyber defense / vulnerability research</li><li><span class="quiz-q-num">2.</span> 5x</li><li><span class="quiz-q-num">3.</span> About $4.5 million; six problems with no previously published solution.</li><li><span class="quiz-q-num">4.</span> Kept paying off — no clear plateau as runs got longer and more agents collaborated.</li><li><span class="quiz-q-num">5.</span> It can see, listen, and talk at the same time (full duplex) rather than taking turns, and debuts #1 on the Artificial Analysis Speech-to-Speech Index.</li><li><span class="quiz-q-num">6.</span> 32%</li><li><span class="quiz-q-num">7.</span> Zellic (elite security researchers, known for RCE bugs in Telegram/Signal) and V12 (autonomous vulnerability research tooling, grown from Zellic&#x27;s DARPA work).</li><li><span class="quiz-q-num">8.</span> Outlook</li><li><span class="quiz-q-num">9.</span> Up to 30 seconds, conditioned on reference images, video, or audio.</li><li><span class="quiz-q-num">10.</span> Long-term support: a 12-month deprecation notice with a guaranteed lifespan of 24 months, positioned as a strict improvement with no behavior regressions.</li></ol>
+    </details><h3 class="section-label">Build idea</h3><p class="build-pending">Build idea lands at 11:30am</p></div>
+  </section>
+
+  
+    <details class="archive-root">
+      <summary>Archive</summary>
+      <div class="archive-tree">
+        <details class="year-entry">
+          <summary>2026</summary>
+          
+            <details class="month-entry">
+              <summary>December</summary>
+              
+                <details class="week-entry">
+                  <summary>Week of Dec 14 – 20</summary>
+                  
+                    <details class="day-entry">
+                      <summary>Wed, Dec 16</summary>
+                      <div class="day-content"><p class="day-intro">TLDR AI&#x27;s Wednesday issue was the only newsletter with real AI news in the last day — Towards Data Science&#x27;s fresh pieces were general data-science tutorials, not AI news, Tech Brew&#x27;s issue arrived as a stripped, redirect-only message this run couldn&#x27;t resolve, and The New Stack&#x27;s email was pure sponsor content. So today&#x27;s eight items all trace back to one source, spanning a contested math claim, a macro read on AI&#x27;s labor impact, safety research on models hiding behavior from monitors, and a cluster of new model launches.</p><h3 class="section-label">Reading list</h3><ol class="reading-list">
         <li class="item">
           <div class="item-head">
             <a class="item-title" href="https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf" target="_blank" rel="noopener">An unreleased OpenAI model claims a proof of Beal&#x27;s conjecture — unverified, but implies Fermat&#x27;s Last Theorem as a special case</a>
@@ -605,21 +731,7 @@ details[open] > summary::before {
           <ul class="tools-list"><li>Python (stdlib: re, json)</li><li>optional: Anthropic or OpenAI API for the LLM-judge stretch goal</li></ul>
         </div>
     </div></div>
-  </section>
-
-  
-    <details class="archive-root">
-      <summary>Archive</summary>
-      <div class="archive-tree">
-        <details class="year-entry">
-          <summary>2026</summary>
-          
-            <details class="month-entry">
-              <summary>December</summary>
-              
-                <details class="week-entry">
-                  <summary>Week of Dec 14 – 20</summary>
-                  
+                    </details>
                     <details class="day-entry">
                       <summary>Tue, Dec 15</summary>
                       <div class="day-content"><p class="day-intro">TLDR AI carried almost all of today&#x27;s signal — Towards Data Science&#x27;s one fresh piece (on AI-detector false positives) was the only other newsletter with anything new since yesterday&#x27;s email, and Tech Brew&#x27;s issue arrived as a stripped, redirect-only message this run couldn&#x27;t read past its Dario Amodei aside. Also: yesterday&#x27;s edition (Dec 14) had been pushed to a stray session branch and never reached the published site or this history file — that&#x27;s folded into today&#x27;s push, so the archive has no gap. The throughline today is AI safety scrutiny compounding (a Person-of-the-Year profile, a system-card teardown flagging weaker chain-of-thought monitoring) alongside concrete agent-engineering results (multi-agent collaboration beating single-router setups, a new verified-code-proof skill, a new coding-agent stack).</p><h3 class="section-label">Reading list</h3><ol class="reading-list">
