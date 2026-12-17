@@ -571,7 +571,40 @@ details[open] > summary::before {
     <details class="answers">
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> Cyber defense / vulnerability research</li><li><span class="quiz-q-num">2.</span> 5x</li><li><span class="quiz-q-num">3.</span> About $4.5 million; six problems with no previously published solution.</li><li><span class="quiz-q-num">4.</span> Kept paying off — no clear plateau as runs got longer and more agents collaborated.</li><li><span class="quiz-q-num">5.</span> It can see, listen, and talk at the same time (full duplex) rather than taking turns, and debuts #1 on the Artificial Analysis Speech-to-Speech Index.</li><li><span class="quiz-q-num">6.</span> 32%</li><li><span class="quiz-q-num">7.</span> Zellic (elite security researchers, known for RCE bugs in Telegram/Signal) and V12 (autonomous vulnerability research tooling, grown from Zellic&#x27;s DARPA work).</li><li><span class="quiz-q-num">8.</span> Outlook</li><li><span class="quiz-q-num">9.</span> Up to 30 seconds, conditioned on reference images, video, or audio.</li><li><span class="quiz-q-num">10.</span> Long-term support: a 12-month deprecation notice with a guaranteed lifespan of 24 months, positioned as a strict improvement with no behavior regressions.</li></ol>
-    </details><h3 class="section-label">Build idea</h3><p class="build-pending">Build idea lands at 11:30am</p></div>
+    </details><h3 class="section-label">Build idea</h3>
+    
+    <div class="build-card">
+      <div class="build-head">
+        <span class="badge badge-category">infra/deployment</span>
+      </div>
+      <p class="build-pitch">Been quiet on these — here&#x27;s a quick one to jump back in with: build the 10-line check that explains Cloudflare&#x27;s 32%-wasted-crawl stat.</p>
+      <div class="build-field">
+        <h4>Why</h4>
+        <p>Today&#x27;s reading had Cloudflare&#x27;s finding that a third of crawler requests re-fetch pages that haven&#x27;t changed. This has you build the content-hash check that would catch that waste — the same logic any crawler, agent, or scheduled scraper should run before hitting a server again.</p>
+      </div>
+      <div class="build-field">
+        <h4>Plan</h4>
+        <ol class="plan-list"><li><span class="plan-step">Write a tiny in-memory registry mapping URL -&gt; last-seen content hash (just a dict).</span>
+            <span class="badge badge-mono">5 min</span></li><li><span class="plan-step">Fetch a URL, hash the response body with hashlib, compare to the stored hash, and print FETCH (new/changed) or SKIP (unchanged).</span>
+            <span class="badge badge-mono">10 min</span></li><li><span class="plan-step">Call it on the same URL twice in a row and confirm the second call correctly prints SKIP.</span>
+            <span class="badge badge-mono">5 min</span></li><li><span class="plan-step">Run it against 3 real URLs (pick one that updates often and one static page) and tally what fraction of calls would&#x27;ve been skipped.</span>
+            <span class="badge badge-mono">5 min</span></li></ol>
+      </div>
+      <div class="build-field">
+        <h4>Done looks like</h4>
+        <p>A script that checks the same 3 URLs twice, correctly skips the unchanged ones on the second pass, and prints a &#x27;X% of requests would&#x27;ve been wasted&#x27; line.</p>
+      </div>
+      
+        <div class="build-field">
+          <h4>Stretch goal</h4>
+          <p>Swap the hash check for a real conditional HTTP request (If-None-Match / ETag) and confirm you get an actual 304 Not Modified back from a live server instead of just comparing hashes client-side.</p>
+        </div>
+      
+        <div class="build-field">
+          <h4>Tools</h4>
+          <ul class="tools-list"><li>Python</li><li>requests or httpx</li><li>hashlib</li><li>HTTP ETag / If-Modified-Since headers</li></ul>
+        </div>
+    </div></div>
   </section>
 
   
