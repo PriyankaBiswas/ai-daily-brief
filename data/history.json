@@ -17068,5 +17068,136 @@
         "HTTP ETag / If-Modified-Since headers"
       ]
     }
+  },
+  {
+    "date": "2026-12-18",
+    "reading": {
+      "intro": "Only two sources had real signal this cycle: TLDR AI's Friday issue (fresh, in this morning) and Tech Brew's Thursday issue, whose only AI story — a policy piece on Google's FTC settlement — hadn't been pulled into the list before (it arrived as a redirect-only email last time). Towards Data Science, The New Stack, The Rundown, deeplearning.ai, Latent Space, and Import AI have all gone quiet in recent sends, so today's seven items lean on those two. One viral TLDR item (an AI model allegedly reconstructing shredded FBI/Epstein documents) didn't hold up under a web search — the underlying test is real but the FBI/Epstein framing isn't supported by any source, so it's left out.",
+      "items": [
+        {
+          "title": "Anthropic publishes Claude Conjectures, hundreds of unverified biology hypotheses found by Claude agents",
+          "url": "https://www.anthropic.com/conjectures",
+          "source": "Anthropic (via TLDR AI)",
+          "why": "This is a concrete look at AI-assisted science rather than a benchmark claim: teams of Claude agents combed public genomics data and surfaced several hundred biology ideas, each with supporting evidence but none yet confirmed by experiment. It's a template for how an AI lab turns model capability into a public research resource other scientists can go test — worth seeing what the catalog actually looks like.",
+          "minutes": 8,
+          "skip_ok": false
+        },
+        {
+          "title": "A study of agent-authored pull requests finds they get \"fixed\" almost twice as often as human PRs — and size is the reason why",
+          "url": "https://siddhantkhare.com/writing/what-happens-after-an-agent-pull-request-merges",
+          "source": "Siddhant Khare (via TLDR AI)",
+          "why": "Hard numbers on what actually happens after an agent's PR merges: 13.7% of agent PRs turned into \"bad merges\" needing follow-up fixes vs. 7% for humans, and the gap tracks size — 29% of agent PRs were over 500 lines vs. 15% for humans. Human review of agent PRs didn't meaningfully cut defects (only a third got reviewed anyway), but passing CI checks did help a little. If you're shipping agent-written code, this is the closest thing to real failure-mode data available right now.",
+          "minutes": 12,
+          "skip_ok": false
+        },
+        {
+          "title": "Mistral ships Mistral 5 Nano and Flash, open-weight models built with Nvidia",
+          "url": "https://mistral.ai/news/mistral-5/",
+          "source": "Mistral AI (via TLDR AI)",
+          "why": "Flash scores 40.4 on the Artificial Analysis Intelligence Index at $0.21/$0.60 per million input/output tokens — another entrant in the cheap-but-capable open-weight tier, and notable for the direct Nvidia co-development angle rather than Mistral going it alone.",
+          "minutes": 6,
+          "skip_ok": false
+        },
+        {
+          "title": "Devin's team pits Gemini 4 Neon against Claude Opus 5.5 and finds the benchmark scores miss the real difference",
+          "url": "https://devin.ai/blog/neon-vs-opus",
+          "source": "Cognition / Devin (via TLDR AI)",
+          "why": "Both models score similarly on coding benchmarks, but Devin found Neon produced fewer user-frustration complaints and less scope overreach by staying in-lane and communicating progress — while Opus still wins on verification and UI work. The takeaway isn't \"which model is better,\" it's that benchmark parity is hiding a real UX gap, and that gap is specifically about fit for asynchronous agent workflows.",
+          "minutes": 8,
+          "skip_ok": false
+        },
+        {
+          "title": "Google agrees to a record $1B FTC settlement and will let schools and parents turn off AI in Search — as Adobe and Canva add their own AI opt-outs",
+          "url": "https://www.thewrap.com/industry-news/public-policy-legal/google-to-pay-1-billion-ftc-settlement-schools-students-opt-out-ai-search/",
+          "source": "The Wrap (via Tech Brew)",
+          "why": "The FTC says Google rolled AI chatbot features into Search for kids with no off-switch, and even enabled Gemini for under-13 users without parental consent — the largest COPPA penalty ever. The fix (a web-search-only mode, rolling out to K-12 schools worldwide) lands alongside Adobe letting Photoshop users disable gen AI and Canva doing the same for slide decks. Read together, it's a pattern: a Pew survey cited in the same issue found 60% of US adults want more control over AI in the products they already use, not just kids.",
+          "minutes": 6,
+          "skip_ok": true
+        },
+        {
+          "title": "Hugging Face maps the AI evaluation ecosystem — 72 organizations, and access to frontier models is still concentrated in a handful of them",
+          "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+          "source": "Hugging Face (via TLDR AI)",
+          "why": "An interactive rolodex of every org doing third-party AI evaluation, scored on expertise, track record, and model access. The finding worth sitting with: embedded pre-release access remains concentrated among a small set of US/UK evaluators tied to labs like Anthropic and OpenAI, while open-weight models and public benchmarks are what's actually broadening who gets to check AI systems' work.",
+          "minutes": 10,
+          "skip_ok": true
+        },
+        {
+          "title": "Thinking Machines ships Inkling Interaction, a real-time model that watches, listens, and decides when to speak up",
+          "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+          "source": "Thinking Machines (via TLDR AI)",
+          "why": "Rather than a strict turn-taking voice assistant, Inkling Interaction follows what you're seeing, saying, and doing continuously, choosing to interject or stay quiet, and can keep running background tasks while it listens. It's a different bet than Google's full-duplex Gemini Live Duplex from earlier this week — less about talking over each other smoothly, more about an assistant that decides for itself when it has something worth saying.",
+          "minutes": 8,
+          "skip_ok": true
+        }
+      ],
+      "quiz": [
+        {
+          "q": "What does Anthropic's Claude Conjectures catalog actually contain?",
+          "choices": [
+            "Verified cures for genetic diseases",
+            "Several hundred unverified biology hypotheses found by Claude agents in public genomics data",
+            "A list of Claude's own self-reported limitations",
+            "Patents filed by Anthropic's research team"
+          ],
+          "a": "Several hundred unverified biology hypotheses found by Claude agents in public genomics data"
+        },
+        {
+          "q": "In the agent pull-request study, roughly what share of agent-authored PRs became \"bad merges\" needing follow-up fixes, compared to human PRs?",
+          "choices": [
+            "13.7% vs. 7% for humans",
+            "50% vs. 50%",
+            "2% vs. 20% for humans",
+            "7% vs. 13.7% for humans"
+          ],
+          "a": "13.7% vs. 7% for humans"
+        },
+        {
+          "q": "What's the main factor the study points to for why agent PRs needed more fixes?",
+          "a": "Size — 29% of agent PRs were over 500 lines, vs. 15% for human PRs."
+        },
+        {
+          "q": "Did human review of agent PRs meaningfully reduce defects, per the study?",
+          "a": "No — only about a third of agent PRs got human review, and it had no significant impact on reducing defects; passing CI checks helped slightly instead."
+        },
+        {
+          "q": "What price and benchmark score does Mistral 5 Flash hit?",
+          "a": "40.4 on the Artificial Analysis Intelligence Index, at $0.21 per million input tokens and $0.60 per million output tokens."
+        },
+        {
+          "q": "In Devin's comparison, what made Gemini 4 Neon feel better to use than Claude Opus 5.5, despite similar benchmark scores?",
+          "choices": [
+            "It was simply faster at generating code",
+            "It stayed in scope, communicated progress, and caused fewer frustration complaints",
+            "It had a larger context window",
+            "It was cheaper per token"
+          ],
+          "a": "It stayed in scope, communicated progress, and caused fewer frustration complaints"
+        },
+        {
+          "q": "Per the same Devin comparison, what does Opus 5.5 still do better?",
+          "a": "Verification and UI work."
+        },
+        {
+          "q": "What change is Google making to Search as part of its $1B FTC settlement?",
+          "choices": [
+            "Shutting down Gemini entirely",
+            "Letting schools and parents switch to an AI-free web-search mode and disable Gemini for kids",
+            "Charging schools for AI features",
+            "Requiring age verification for all Search users"
+          ],
+          "a": "Letting schools and parents switch to an AI-free web-search mode and disable Gemini for kids"
+        },
+        {
+          "q": "Besides Google, which two companies added their own AI opt-out toggles around the same time (per Tech Brew)?",
+          "a": "Adobe (Photoshop gen-AI toggle) and Canva (disabling gen AI tools for slide decks)."
+        },
+        {
+          "q": "What does Hugging Face's AI evaluation ecosystem map say about who gets early access to frontier models for testing?",
+          "a": "Embedded pre-release access remains concentrated among a small set of evaluators tied to labs like Anthropic and OpenAI, mostly in the US/UK — open-weight models and public benchmarks are what's broadening third-party scrutiny instead."
+        }
+      ]
+    },
+    "build": null
   }
 ]

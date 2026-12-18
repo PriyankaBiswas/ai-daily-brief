@@ -462,8 +462,126 @@ details[open] > summary::before {
   </header>
 
   <section class="today">
-    <h2 class="day-heading">Thursday, December 17, 2026</h2>
-    <div class="day-content"><p class="day-intro">TLDR AI&#x27;s Thursday issue carried almost all of today&#x27;s signal — Towards Data Science&#x27;s fresh pieces were data-tooling tutorials rather than AI news, and Tech Brew&#x27;s issue arrived as a redirect-only message this run couldn&#x27;t resolve. So today&#x27;s eight items all trace back to one source, spanning a cybersecurity-focused model launch, a six-figure math experiment, a live-voice product release, and a notable security acquisition.</p><h3 class="section-label">Reading list</h3><ol class="reading-list">
+    <h2 class="day-heading">Friday, December 18, 2026</h2>
+    <div class="day-content"><p class="day-intro">Only two sources had real signal this cycle: TLDR AI&#x27;s Friday issue (fresh, in this morning) and Tech Brew&#x27;s Thursday issue, whose only AI story — a policy piece on Google&#x27;s FTC settlement — hadn&#x27;t been pulled into the list before (it arrived as a redirect-only email last time). Towards Data Science, The New Stack, The Rundown, deeplearning.ai, Latent Space, and Import AI have all gone quiet in recent sends, so today&#x27;s seven items lean on those two. One viral TLDR item (an AI model allegedly reconstructing shredded FBI/Epstein documents) didn&#x27;t hold up under a web search — the underlying test is real but the FBI/Epstein framing isn&#x27;t supported by any source, so it&#x27;s left out.</p><h3 class="section-label">Reading list</h3><ol class="reading-list">
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://www.anthropic.com/conjectures" target="_blank" rel="noopener">Anthropic publishes Claude Conjectures, hundreds of unverified biology hypotheses found by Claude agents</a>
+            <span class="badge badge-mono">8 min</span>
+          </div>
+          <div class="item-source">Anthropic (via TLDR AI)</div>
+          <p class="item-why">This is a concrete look at AI-assisted science rather than a benchmark claim: teams of Claude agents combed public genomics data and surfaced several hundred biology ideas, each with supporting evidence but none yet confirmed by experiment. It&#x27;s a template for how an AI lab turns model capability into a public research resource other scientists can go test — worth seeing what the catalog actually looks like.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://siddhantkhare.com/writing/what-happens-after-an-agent-pull-request-merges" target="_blank" rel="noopener">A study of agent-authored pull requests finds they get &quot;fixed&quot; almost twice as often as human PRs — and size is the reason why</a>
+            <span class="badge badge-mono">12 min</span>
+          </div>
+          <div class="item-source">Siddhant Khare (via TLDR AI)</div>
+          <p class="item-why">Hard numbers on what actually happens after an agent&#x27;s PR merges: 13.7% of agent PRs turned into &quot;bad merges&quot; needing follow-up fixes vs. 7% for humans, and the gap tracks size — 29% of agent PRs were over 500 lines vs. 15% for humans. Human review of agent PRs didn&#x27;t meaningfully cut defects (only a third got reviewed anyway), but passing CI checks did help a little. If you&#x27;re shipping agent-written code, this is the closest thing to real failure-mode data available right now.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://mistral.ai/news/mistral-5/" target="_blank" rel="noopener">Mistral ships Mistral 5 Nano and Flash, open-weight models built with Nvidia</a>
+            <span class="badge badge-mono">6 min</span>
+          </div>
+          <div class="item-source">Mistral AI (via TLDR AI)</div>
+          <p class="item-why">Flash scores 40.4 on the Artificial Analysis Intelligence Index at $0.21/$0.60 per million input/output tokens — another entrant in the cheap-but-capable open-weight tier, and notable for the direct Nvidia co-development angle rather than Mistral going it alone.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://devin.ai/blog/neon-vs-opus" target="_blank" rel="noopener">Devin&#x27;s team pits Gemini 4 Neon against Claude Opus 5.5 and finds the benchmark scores miss the real difference</a>
+            <span class="badge badge-mono">8 min</span>
+          </div>
+          <div class="item-source">Cognition / Devin (via TLDR AI)</div>
+          <p class="item-why">Both models score similarly on coding benchmarks, but Devin found Neon produced fewer user-frustration complaints and less scope overreach by staying in-lane and communicating progress — while Opus still wins on verification and UI work. The takeaway isn&#x27;t &quot;which model is better,&quot; it&#x27;s that benchmark parity is hiding a real UX gap, and that gap is specifically about fit for asynchronous agent workflows.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://www.thewrap.com/industry-news/public-policy-legal/google-to-pay-1-billion-ftc-settlement-schools-students-opt-out-ai-search/" target="_blank" rel="noopener">Google agrees to a record $1B FTC settlement and will let schools and parents turn off AI in Search — as Adobe and Canva add their own AI opt-outs</a>
+            <span class="badge badge-mono">6 min</span><span class="badge badge-skip">skip ok</span>
+          </div>
+          <div class="item-source">The Wrap (via Tech Brew)</div>
+          <p class="item-why">The FTC says Google rolled AI chatbot features into Search for kids with no off-switch, and even enabled Gemini for under-13 users without parental consent — the largest COPPA penalty ever. The fix (a web-search-only mode, rolling out to K-12 schools worldwide) lands alongside Adobe letting Photoshop users disable gen AI and Canva doing the same for slide decks. Read together, it&#x27;s a pattern: a Pew survey cited in the same issue found 60% of US adults want more control over AI in the products they already use, not just kids.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://huggingface.co/blog/mapping-evaluation-ecosystem" target="_blank" rel="noopener">Hugging Face maps the AI evaluation ecosystem — 72 organizations, and access to frontier models is still concentrated in a handful of them</a>
+            <span class="badge badge-mono">10 min</span><span class="badge badge-skip">skip ok</span>
+          </div>
+          <div class="item-source">Hugging Face (via TLDR AI)</div>
+          <p class="item-why">An interactive rolodex of every org doing third-party AI evaluation, scored on expertise, track record, and model access. The finding worth sitting with: embedded pre-release access remains concentrated among a small set of US/UK evaluators tied to labs like Anthropic and OpenAI, while open-weight models and public benchmarks are what&#x27;s actually broadening who gets to check AI systems&#x27; work.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://thinkingmachines.ai/news/inkling-interaction/" target="_blank" rel="noopener">Thinking Machines ships Inkling Interaction, a real-time model that watches, listens, and decides when to speak up</a>
+            <span class="badge badge-mono">8 min</span><span class="badge badge-skip">skip ok</span>
+          </div>
+          <div class="item-source">Thinking Machines (via TLDR AI)</div>
+          <p class="item-why">Rather than a strict turn-taking voice assistant, Inkling Interaction follows what you&#x27;re seeing, saying, and doing continuously, choosing to interject or stay quiet, and can keep running background tasks while it listens. It&#x27;s a different bet than Google&#x27;s full-duplex Gemini Live Duplex from earlier this week — less about talking over each other smoothly, more about an assistant that decides for itself when it has something worth saying.</p>
+        </li></ol><h3 class="section-label">Recall quiz</h3><ol class="quiz-list">
+        <li class="quiz-q">
+          <p class="quiz-question">What does Anthropic&#x27;s Claude Conjectures catalog actually contain?</p>
+          <ul class="quiz-choices"><li>Verified cures for genetic diseases</li><li>Several hundred unverified biology hypotheses found by Claude agents in public genomics data</li><li>A list of Claude&#x27;s own self-reported limitations</li><li>Patents filed by Anthropic&#x27;s research team</li></ul>
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">In the agent pull-request study, roughly what share of agent-authored PRs became &quot;bad merges&quot; needing follow-up fixes, compared to human PRs?</p>
+          <ul class="quiz-choices"><li>13.7% vs. 7% for humans</li><li>50% vs. 50%</li><li>2% vs. 20% for humans</li><li>7% vs. 13.7% for humans</li></ul>
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">What&#x27;s the main factor the study points to for why agent PRs needed more fixes?</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">Did human review of agent PRs meaningfully reduce defects, per the study?</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">What price and benchmark score does Mistral 5 Flash hit?</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">In Devin&#x27;s comparison, what made Gemini 4 Neon feel better to use than Claude Opus 5.5, despite similar benchmark scores?</p>
+          <ul class="quiz-choices"><li>It was simply faster at generating code</li><li>It stayed in scope, communicated progress, and caused fewer frustration complaints</li><li>It had a larger context window</li><li>It was cheaper per token</li></ul>
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">Per the same Devin comparison, what does Opus 5.5 still do better?</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">What change is Google making to Search as part of its $1B FTC settlement?</p>
+          <ul class="quiz-choices"><li>Shutting down Gemini entirely</li><li>Letting schools and parents switch to an AI-free web-search mode and disable Gemini for kids</li><li>Charging schools for AI features</li><li>Requiring age verification for all Search users</li></ul>
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">Besides Google, which two companies added their own AI opt-out toggles around the same time (per Tech Brew)?</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">What does Hugging Face&#x27;s AI evaluation ecosystem map say about who gets early access to frontier models for testing?</p>
+          
+        </li></ol>
+    <details class="answers">
+      <summary>🔒 Answers</summary>
+      <ol class="answer-list"><li><span class="quiz-q-num">1.</span> Several hundred unverified biology hypotheses found by Claude agents in public genomics data</li><li><span class="quiz-q-num">2.</span> 13.7% vs. 7% for humans</li><li><span class="quiz-q-num">3.</span> Size — 29% of agent PRs were over 500 lines, vs. 15% for human PRs.</li><li><span class="quiz-q-num">4.</span> No — only about a third of agent PRs got human review, and it had no significant impact on reducing defects; passing CI checks helped slightly instead.</li><li><span class="quiz-q-num">5.</span> 40.4 on the Artificial Analysis Intelligence Index, at $0.21 per million input tokens and $0.60 per million output tokens.</li><li><span class="quiz-q-num">6.</span> It stayed in scope, communicated progress, and caused fewer frustration complaints</li><li><span class="quiz-q-num">7.</span> Verification and UI work.</li><li><span class="quiz-q-num">8.</span> Letting schools and parents switch to an AI-free web-search mode and disable Gemini for kids</li><li><span class="quiz-q-num">9.</span> Adobe (Photoshop gen-AI toggle) and Canva (disabling gen AI tools for slide decks).</li><li><span class="quiz-q-num">10.</span> Embedded pre-release access remains concentrated among a small set of evaluators tied to labs like Anthropic and OpenAI, mostly in the US/UK — open-weight models and public benchmarks are what&#x27;s broadening third-party scrutiny instead.</li></ol>
+    </details><h3 class="section-label">Build idea</h3><p class="build-pending">Build idea lands at 11:30am</p></div>
+  </section>
+
+  
+    <details class="archive-root">
+      <summary>Archive</summary>
+      <div class="archive-tree">
+        <details class="year-entry">
+          <summary>2026</summary>
+          
+            <details class="month-entry">
+              <summary>December</summary>
+              
+                <details class="week-entry">
+                  <summary>Week of Dec 14 – 20</summary>
+                  
+                    <details class="day-entry">
+                      <summary>Thu, Dec 17</summary>
+                      <div class="day-content"><p class="day-intro">TLDR AI&#x27;s Thursday issue carried almost all of today&#x27;s signal — Towards Data Science&#x27;s fresh pieces were data-tooling tutorials rather than AI news, and Tech Brew&#x27;s issue arrived as a redirect-only message this run couldn&#x27;t resolve. So today&#x27;s eight items all trace back to one source, spanning a cybersecurity-focused model launch, a six-figure math experiment, a live-voice product release, and a notable security acquisition.</p><h3 class="section-label">Reading list</h3><ol class="reading-list">
         <li class="item">
           <div class="item-head">
             <a class="item-title" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/" target="_blank" rel="noopener">Google ships Gemini Titanium, a frontier model built specifically for cyber defense</a>
@@ -605,21 +723,7 @@ details[open] > summary::before {
           <ul class="tools-list"><li>Python</li><li>requests or httpx</li><li>hashlib</li><li>HTTP ETag / If-Modified-Since headers</li></ul>
         </div>
     </div></div>
-  </section>
-
-  
-    <details class="archive-root">
-      <summary>Archive</summary>
-      <div class="archive-tree">
-        <details class="year-entry">
-          <summary>2026</summary>
-          
-            <details class="month-entry">
-              <summary>December</summary>
-              
-                <details class="week-entry">
-                  <summary>Week of Dec 14 – 20</summary>
-                  
+                    </details>
                     <details class="day-entry">
                       <summary>Wed, Dec 16</summary>
                       <div class="day-content"><p class="day-intro">TLDR AI&#x27;s Wednesday issue was the only newsletter with real AI news in the last day — Towards Data Science&#x27;s fresh pieces were general data-science tutorials, not AI news, Tech Brew&#x27;s issue arrived as a stripped, redirect-only message this run couldn&#x27;t resolve, and The New Stack&#x27;s email was pure sponsor content. So today&#x27;s eight items all trace back to one source, spanning a contested math claim, a macro read on AI&#x27;s labor impact, safety research on models hiding behavior from monitors, and a cluster of new model launches.</p><h3 class="section-label">Reading list</h3><ol class="reading-list">
