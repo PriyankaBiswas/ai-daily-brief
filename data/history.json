@@ -17198,6 +17198,35 @@
         }
       ]
     },
-    "build": null
+    "build": {
+      "pitch": "Been quiet on these — here's a quick one to jump back in with: take Mistral 5 Flash for a 25-minute test drive before the headline fades.",
+      "category": "API-exploration",
+      "why": "Today's reading flagged Mistral 5 Flash — a new open-weight model built with Nvidia, scoring 40.4 on the Artificial Analysis Intelligence Index at $0.21/$0.60 per million tokens — but a benchmark score alone doesn't tell you whether it's actually good enough for something you'd use. This has you make one real API call and judge it against a model you already trust, the fastest way to turn a ‘cheap new model shipped’ headline into an actual opinion.",
+      "plan": [
+        {
+          "step": "Grab a Mistral API key from La Plateforme (console.mistral.ai) and send one test call to mistral-5-flash via the mistralai SDK or a raw curl request.",
+          "minutes": 5
+        },
+        {
+          "step": "Pick one real task you already know the ‘right’ answer to — summarizing a paragraph, extracting JSON from messy text, or a small coding prompt — and run it through Flash.",
+          "minutes": 8
+        },
+        {
+          "step": "Run the exact same prompt through whatever model you already use day to day (Claude Haiku, GPT-4o-mini) and put the two outputs side by side.",
+          "minutes": 8
+        },
+        {
+          "step": "Write one sentence: is $0.21/M input tokens actually worth switching for this task, or does the model you already use just win?",
+          "minutes": 4
+        }
+      ],
+      "done_looks_like": "One successful Mistral 5 Flash API call, a side-by-side comparison against a model you already use on the same prompt, and a one-line verdict on whether the price is worth the tradeoff.",
+      "stretch_goal": "Wrap the comparison in a 10-line Python loop that calls both models and prints latency + estimated cost per call, so you have a reusable mini-benchmark ready for the next ‘cheap new model’ headline.",
+      "tools": [
+        "Mistral API (La Plateforme)",
+        "mistralai Python SDK (or curl)",
+        "Claude Haiku or GPT-4o-mini for comparison"
+      ]
+    }
   }
 ]

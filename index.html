@@ -563,7 +563,40 @@ details[open] > summary::before {
     <details class="answers">
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> Several hundred unverified biology hypotheses found by Claude agents in public genomics data</li><li><span class="quiz-q-num">2.</span> 13.7% vs. 7% for humans</li><li><span class="quiz-q-num">3.</span> Size — 29% of agent PRs were over 500 lines, vs. 15% for human PRs.</li><li><span class="quiz-q-num">4.</span> No — only about a third of agent PRs got human review, and it had no significant impact on reducing defects; passing CI checks helped slightly instead.</li><li><span class="quiz-q-num">5.</span> 40.4 on the Artificial Analysis Intelligence Index, at $0.21 per million input tokens and $0.60 per million output tokens.</li><li><span class="quiz-q-num">6.</span> It stayed in scope, communicated progress, and caused fewer frustration complaints</li><li><span class="quiz-q-num">7.</span> Verification and UI work.</li><li><span class="quiz-q-num">8.</span> Letting schools and parents switch to an AI-free web-search mode and disable Gemini for kids</li><li><span class="quiz-q-num">9.</span> Adobe (Photoshop gen-AI toggle) and Canva (disabling gen AI tools for slide decks).</li><li><span class="quiz-q-num">10.</span> Embedded pre-release access remains concentrated among a small set of evaluators tied to labs like Anthropic and OpenAI, mostly in the US/UK — open-weight models and public benchmarks are what&#x27;s broadening third-party scrutiny instead.</li></ol>
-    </details><h3 class="section-label">Build idea</h3><p class="build-pending">Build idea lands at 11:30am</p></div>
+    </details><h3 class="section-label">Build idea</h3>
+    
+    <div class="build-card">
+      <div class="build-head">
+        <span class="badge badge-category">API-exploration</span>
+      </div>
+      <p class="build-pitch">Been quiet on these — here&#x27;s a quick one to jump back in with: take Mistral 5 Flash for a 25-minute test drive before the headline fades.</p>
+      <div class="build-field">
+        <h4>Why</h4>
+        <p>Today&#x27;s reading flagged Mistral 5 Flash — a new open-weight model built with Nvidia, scoring 40.4 on the Artificial Analysis Intelligence Index at $0.21/$0.60 per million tokens — but a benchmark score alone doesn&#x27;t tell you whether it&#x27;s actually good enough for something you&#x27;d use. This has you make one real API call and judge it against a model you already trust, the fastest way to turn a ‘cheap new model shipped’ headline into an actual opinion.</p>
+      </div>
+      <div class="build-field">
+        <h4>Plan</h4>
+        <ol class="plan-list"><li><span class="plan-step">Grab a Mistral API key from La Plateforme (console.mistral.ai) and send one test call to mistral-5-flash via the mistralai SDK or a raw curl request.</span>
+            <span class="badge badge-mono">5 min</span></li><li><span class="plan-step">Pick one real task you already know the ‘right’ answer to — summarizing a paragraph, extracting JSON from messy text, or a small coding prompt — and run it through Flash.</span>
+            <span class="badge badge-mono">8 min</span></li><li><span class="plan-step">Run the exact same prompt through whatever model you already use day to day (Claude Haiku, GPT-4o-mini) and put the two outputs side by side.</span>
+            <span class="badge badge-mono">8 min</span></li><li><span class="plan-step">Write one sentence: is $0.21/M input tokens actually worth switching for this task, or does the model you already use just win?</span>
+            <span class="badge badge-mono">4 min</span></li></ol>
+      </div>
+      <div class="build-field">
+        <h4>Done looks like</h4>
+        <p>One successful Mistral 5 Flash API call, a side-by-side comparison against a model you already use on the same prompt, and a one-line verdict on whether the price is worth the tradeoff.</p>
+      </div>
+      
+        <div class="build-field">
+          <h4>Stretch goal</h4>
+          <p>Wrap the comparison in a 10-line Python loop that calls both models and prints latency + estimated cost per call, so you have a reusable mini-benchmark ready for the next ‘cheap new model’ headline.</p>
+        </div>
+      
+        <div class="build-field">
+          <h4>Tools</h4>
+          <ul class="tools-list"><li>Mistral API (La Plateforme)</li><li>mistralai Python SDK (or curl)</li><li>Claude Haiku or GPT-4o-mini for comparison</li></ul>
+        </div>
+    </div></div>
   </section>
 
   
