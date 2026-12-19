@@ -17228,5 +17228,150 @@
         "Claude Haiku or GPT-4o-mini for comparison"
       ]
     }
+  },
+  {
+    "date": "2026-12-19",
+    "reading": {
+      "intro": "Thin day for genuinely new material: TLDR AI's Dec 18 issue turned out to repeat everything already in yesterday's list almost item-for-item (Claude Conjectures, Mistral 5, Neon vs. Opus, the agent-PR study, the AI-eval-ecosystem map), so all of that is excluded here. Today's picks instead come from TLDR's quieter non-headline items plus two Towards Data Science deep dives. Tech Brew's issue arrived HTML-only and techbrew.com didn't resolve from here, so it's sitting this one out.",
+      "items": [
+        {
+          "title": "Freehand vs. Codex: the $25-per-failure break-even for agent harnesses",
+          "url": "https://towardsdatascience.com/freehand-vs-codex-the-25-per-failure-break-even-for-agent-harnesses/",
+          "source": "Towards Data Science",
+          "why": "Puts an actual dollar figure on a question most teams are just guessing at: at what cost-per-failure does a human-in-the-loop coding tool beat a fully autonomous agent harness. Useful if you're deciding how much babysitting to build into an agent workflow.",
+          "minutes": 8,
+          "skip_ok": false
+        },
+        {
+          "title": "SmolSwarm: Hugging Face's open recipe for training agents to collaborate",
+          "url": "https://huggingface.co/blog/smolswarm",
+          "source": "Hugging Face (via TLDR AI)",
+          "why": "Fine-tunes Qwen3.5-9B on transcripts of its own successful teamwork; four self-distilled agents reportedly match sixteen base agents on math benchmarks while using far fewer tokens. A real data point for whether multi-agent collaboration is worth the overhead, not just a demo.",
+          "minutes": 10,
+          "skip_ok": false
+        },
+        {
+          "title": "5 practices for building an AI-native team, from RACE prompts to governance",
+          "url": "https://towardsdatascience.com/5-practices-to-build-an-ai-native-team-from-race-prompts-to-governance/",
+          "source": "Towards Data Science",
+          "why": "A practical framework for teams trying to operationalize AI use day-to-day rather than just ship one-off demos — the governance half is the part most \"AI-native team\" posts skip.",
+          "minutes": 10,
+          "skip_ok": false
+        },
+        {
+          "title": "Perplexity for Engineering: a coding agent spanning local, remote, and cloud",
+          "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+          "source": "Perplexity (via TLDR AI)",
+          "why": "Another entrant in the increasingly crowded coding-agent field, notable mainly for working identically whether the work happens on your laptop, a remote box, or in the cloud.",
+          "minutes": 5,
+          "skip_ok": false
+        },
+        {
+          "title": "Salesforce's Koa Decisions debuts at #1 on the Artificial Analysis Decision Index",
+          "url": "https://artificialanalysis.ai/articles/salesforce-koa-decisions-preview",
+          "source": "Artificial Analysis (via TLDR AI)",
+          "why": "Confirms the \"purpose-built decision model\" category spotted earlier this month with Google's Gemini Decision 2 and Nvidia's Nemotron 3.5 Decision is now contested by CRM vendors too, not just model labs.",
+          "minutes": 5,
+          "skip_ok": false
+        },
+        {
+          "title": "Stability AI ships Signature Models for custom-trained audio styles",
+          "url": "https://stability.ai/news-updates/introducing-stable-audio-signature-models",
+          "source": "Stability AI (via TLDR AI)",
+          "why": "Lets you train a distinct audio or music style into a model from reference clips — relevant mainly if you're doing generative-audio work, otherwise safely skippable.",
+          "minutes": 6,
+          "skip_ok": true
+        },
+        {
+          "title": "Hermes Mobile: control your open-source Hermes agent from your phone",
+          "url": "https://hermesagent.com/mobile",
+          "source": "Hermes (via TLDR AI)",
+          "why": "A small convenience step for anyone self-hosting the open-source Hermes agent — chat with it from a phone while it runs on a PC, laptop, or in Hermes Cloud. Niche, but a real gap it closes.",
+          "minutes": 5,
+          "skip_ok": true
+        },
+        {
+          "title": "Google's Antigravity build hints at a new \"Gemini Helium\" model and an agents menu",
+          "url": "https://www.testingcatalog.com/google-prepares-gemini-helium-and-antigravity-agents-menu/",
+          "source": "TestingCatalog (via TLDR AI)",
+          "why": "Thin evidence — a build-string reference and a new \"Agents\" dropdown with a placeholder entry — but another signal Google is quietly expanding Antigravity's model and agent menu ahead of an announcement.",
+          "minutes": 5,
+          "skip_ok": true
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which Towards Data Science piece puts a dollar figure on when a human-in-the-loop coding tool beats a fully autonomous agent harness?",
+          "choices": [
+            "Freehand vs. Codex",
+            "DuckDB vs. Polars",
+            "PipelineSleuth",
+            "5 Practices to Build an AI-Native Team"
+          ],
+          "a": "Freehand vs. Codex"
+        },
+        {
+          "q": "In that piece, what's the break-even cost per failure (in dollars) between Freehand and Codex?",
+          "a": "$25"
+        },
+        {
+          "q": "SmolSwarm fine-tunes which base model to teach agents to collaborate?",
+          "choices": [
+            "Llama 3",
+            "Qwen3.5-9B",
+            "Mistral 5 Nano",
+            "GPT-6.3 Astra"
+          ],
+          "a": "Qwen3.5-9B"
+        },
+        {
+          "q": "Roughly how many self-distilled SmolSwarm agents matched the performance of sixteen base agents on math benchmarks?",
+          "a": "Four"
+        },
+        {
+          "q": "Perplexity for Engineering is best described as:",
+          "choices": [
+            "A search engine upgrade",
+            "A coding agent that works across local machines, remote servers, and the cloud",
+            "A purpose-built decision model",
+            "An audio generation model"
+          ],
+          "a": "A coding agent that works across local machines, remote servers, and the cloud"
+        },
+        {
+          "q": "Which company's model, Koa Decisions, debuted at #1 on the Artificial Analysis Decision Index?",
+          "a": "Salesforce"
+        },
+        {
+          "q": "What two-part framework does the \"AI-native team\" piece center on?",
+          "choices": [
+            "OKRs and Scrum",
+            "RACE prompts and governance",
+            "SWOT and RACI",
+            "Agile and DevOps"
+          ],
+          "a": "RACE prompts and governance"
+        },
+        {
+          "q": "What does Hermes Mobile let you do?",
+          "a": "Chat with and control your self-hosted open-source Hermes agent from your phone, even while it runs on a PC, laptop, or in the cloud"
+        },
+        {
+          "q": "Stability AI's Signature Models let you train a model on what, using reference clips?",
+          "choices": [
+            "A custom audio or music style",
+            "A coding style",
+            "A decision policy",
+            "An image resolution preset"
+          ],
+          "a": "A custom audio or music style"
+        },
+        {
+          "q": "What unreleased Google model name was spotted in a leaked Antigravity build string?",
+          "a": "Gemini Helium"
+        }
+      ]
+    },
+    "build": null
   }
 ]

@@ -462,8 +462,134 @@ details[open] > summary::before {
   </header>
 
   <section class="today">
-    <h2 class="day-heading">Friday, December 18, 2026</h2>
-    <div class="day-content"><p class="day-intro">Only two sources had real signal this cycle: TLDR AI&#x27;s Friday issue (fresh, in this morning) and Tech Brew&#x27;s Thursday issue, whose only AI story — a policy piece on Google&#x27;s FTC settlement — hadn&#x27;t been pulled into the list before (it arrived as a redirect-only email last time). Towards Data Science, The New Stack, The Rundown, deeplearning.ai, Latent Space, and Import AI have all gone quiet in recent sends, so today&#x27;s seven items lean on those two. One viral TLDR item (an AI model allegedly reconstructing shredded FBI/Epstein documents) didn&#x27;t hold up under a web search — the underlying test is real but the FBI/Epstein framing isn&#x27;t supported by any source, so it&#x27;s left out.</p><h3 class="section-label">Reading list</h3><ol class="reading-list">
+    <h2 class="day-heading">Saturday, December 19, 2026</h2>
+    <div class="day-content"><p class="day-intro">Thin day for genuinely new material: TLDR AI&#x27;s Dec 18 issue turned out to repeat everything already in yesterday&#x27;s list almost item-for-item (Claude Conjectures, Mistral 5, Neon vs. Opus, the agent-PR study, the AI-eval-ecosystem map), so all of that is excluded here. Today&#x27;s picks instead come from TLDR&#x27;s quieter non-headline items plus two Towards Data Science deep dives. Tech Brew&#x27;s issue arrived HTML-only and techbrew.com didn&#x27;t resolve from here, so it&#x27;s sitting this one out.</p><h3 class="section-label">Reading list</h3><ol class="reading-list">
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://towardsdatascience.com/freehand-vs-codex-the-25-per-failure-break-even-for-agent-harnesses/" target="_blank" rel="noopener">Freehand vs. Codex: the $25-per-failure break-even for agent harnesses</a>
+            <span class="badge badge-mono">8 min</span>
+          </div>
+          <div class="item-source">Towards Data Science</div>
+          <p class="item-why">Puts an actual dollar figure on a question most teams are just guessing at: at what cost-per-failure does a human-in-the-loop coding tool beat a fully autonomous agent harness. Useful if you&#x27;re deciding how much babysitting to build into an agent workflow.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://huggingface.co/blog/smolswarm" target="_blank" rel="noopener">SmolSwarm: Hugging Face&#x27;s open recipe for training agents to collaborate</a>
+            <span class="badge badge-mono">10 min</span>
+          </div>
+          <div class="item-source">Hugging Face (via TLDR AI)</div>
+          <p class="item-why">Fine-tunes Qwen3.5-9B on transcripts of its own successful teamwork; four self-distilled agents reportedly match sixteen base agents on math benchmarks while using far fewer tokens. A real data point for whether multi-agent collaboration is worth the overhead, not just a demo.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://towardsdatascience.com/5-practices-to-build-an-ai-native-team-from-race-prompts-to-governance/" target="_blank" rel="noopener">5 practices for building an AI-native team, from RACE prompts to governance</a>
+            <span class="badge badge-mono">10 min</span>
+          </div>
+          <div class="item-source">Towards Data Science</div>
+          <p class="item-why">A practical framework for teams trying to operationalize AI use day-to-day rather than just ship one-off demos — the governance half is the part most &quot;AI-native team&quot; posts skip.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering" target="_blank" rel="noopener">Perplexity for Engineering: a coding agent spanning local, remote, and cloud</a>
+            <span class="badge badge-mono">5 min</span>
+          </div>
+          <div class="item-source">Perplexity (via TLDR AI)</div>
+          <p class="item-why">Another entrant in the increasingly crowded coding-agent field, notable mainly for working identically whether the work happens on your laptop, a remote box, or in the cloud.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://artificialanalysis.ai/articles/salesforce-koa-decisions-preview" target="_blank" rel="noopener">Salesforce&#x27;s Koa Decisions debuts at #1 on the Artificial Analysis Decision Index</a>
+            <span class="badge badge-mono">5 min</span>
+          </div>
+          <div class="item-source">Artificial Analysis (via TLDR AI)</div>
+          <p class="item-why">Confirms the &quot;purpose-built decision model&quot; category spotted earlier this month with Google&#x27;s Gemini Decision 2 and Nvidia&#x27;s Nemotron 3.5 Decision is now contested by CRM vendors too, not just model labs.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://stability.ai/news-updates/introducing-stable-audio-signature-models" target="_blank" rel="noopener">Stability AI ships Signature Models for custom-trained audio styles</a>
+            <span class="badge badge-mono">6 min</span><span class="badge badge-skip">skip ok</span>
+          </div>
+          <div class="item-source">Stability AI (via TLDR AI)</div>
+          <p class="item-why">Lets you train a distinct audio or music style into a model from reference clips — relevant mainly if you&#x27;re doing generative-audio work, otherwise safely skippable.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://hermesagent.com/mobile" target="_blank" rel="noopener">Hermes Mobile: control your open-source Hermes agent from your phone</a>
+            <span class="badge badge-mono">5 min</span><span class="badge badge-skip">skip ok</span>
+          </div>
+          <div class="item-source">Hermes (via TLDR AI)</div>
+          <p class="item-why">A small convenience step for anyone self-hosting the open-source Hermes agent — chat with it from a phone while it runs on a PC, laptop, or in Hermes Cloud. Niche, but a real gap it closes.</p>
+        </li>
+        <li class="item">
+          <div class="item-head">
+            <a class="item-title" href="https://www.testingcatalog.com/google-prepares-gemini-helium-and-antigravity-agents-menu/" target="_blank" rel="noopener">Google&#x27;s Antigravity build hints at a new &quot;Gemini Helium&quot; model and an agents menu</a>
+            <span class="badge badge-mono">5 min</span><span class="badge badge-skip">skip ok</span>
+          </div>
+          <div class="item-source">TestingCatalog (via TLDR AI)</div>
+          <p class="item-why">Thin evidence — a build-string reference and a new &quot;Agents&quot; dropdown with a placeholder entry — but another signal Google is quietly expanding Antigravity&#x27;s model and agent menu ahead of an announcement.</p>
+        </li></ol><h3 class="section-label">Recall quiz</h3><ol class="quiz-list">
+        <li class="quiz-q">
+          <p class="quiz-question">Which Towards Data Science piece puts a dollar figure on when a human-in-the-loop coding tool beats a fully autonomous agent harness?</p>
+          <ul class="quiz-choices"><li>Freehand vs. Codex</li><li>DuckDB vs. Polars</li><li>PipelineSleuth</li><li>5 Practices to Build an AI-Native Team</li></ul>
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">In that piece, what&#x27;s the break-even cost per failure (in dollars) between Freehand and Codex?</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">SmolSwarm fine-tunes which base model to teach agents to collaborate?</p>
+          <ul class="quiz-choices"><li>Llama 3</li><li>Qwen3.5-9B</li><li>Mistral 5 Nano</li><li>GPT-6.3 Astra</li></ul>
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">Roughly how many self-distilled SmolSwarm agents matched the performance of sixteen base agents on math benchmarks?</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">Perplexity for Engineering is best described as:</p>
+          <ul class="quiz-choices"><li>A search engine upgrade</li><li>A coding agent that works across local machines, remote servers, and the cloud</li><li>A purpose-built decision model</li><li>An audio generation model</li></ul>
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">Which company&#x27;s model, Koa Decisions, debuted at #1 on the Artificial Analysis Decision Index?</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">What two-part framework does the &quot;AI-native team&quot; piece center on?</p>
+          <ul class="quiz-choices"><li>OKRs and Scrum</li><li>RACE prompts and governance</li><li>SWOT and RACI</li><li>Agile and DevOps</li></ul>
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">What does Hermes Mobile let you do?</p>
+          
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">Stability AI&#x27;s Signature Models let you train a model on what, using reference clips?</p>
+          <ul class="quiz-choices"><li>A custom audio or music style</li><li>A coding style</li><li>A decision policy</li><li>An image resolution preset</li></ul>
+        </li>
+        <li class="quiz-q">
+          <p class="quiz-question">What unreleased Google model name was spotted in a leaked Antigravity build string?</p>
+          
+        </li></ol>
+    <details class="answers">
+      <summary>🔒 Answers</summary>
+      <ol class="answer-list"><li><span class="quiz-q-num">1.</span> Freehand vs. Codex</li><li><span class="quiz-q-num">2.</span> $25</li><li><span class="quiz-q-num">3.</span> Qwen3.5-9B</li><li><span class="quiz-q-num">4.</span> Four</li><li><span class="quiz-q-num">5.</span> A coding agent that works across local machines, remote servers, and the cloud</li><li><span class="quiz-q-num">6.</span> Salesforce</li><li><span class="quiz-q-num">7.</span> RACE prompts and governance</li><li><span class="quiz-q-num">8.</span> Chat with and control your self-hosted open-source Hermes agent from your phone, even while it runs on a PC, laptop, or in the cloud</li><li><span class="quiz-q-num">9.</span> A custom audio or music style</li><li><span class="quiz-q-num">10.</span> Gemini Helium</li></ol>
+    </details><h3 class="section-label">Build idea</h3><p class="build-pending">Build idea lands at 11:30am</p></div>
+  </section>
+
+  
+    <details class="archive-root">
+      <summary>Archive</summary>
+      <div class="archive-tree">
+        <details class="year-entry">
+          <summary>2026</summary>
+          
+            <details class="month-entry">
+              <summary>December</summary>
+              
+                <details class="week-entry">
+                  <summary>Week of Dec 14 – 20</summary>
+                  
+                    <details class="day-entry">
+                      <summary>Fri, Dec 18</summary>
+                      <div class="day-content"><p class="day-intro">Only two sources had real signal this cycle: TLDR AI&#x27;s Friday issue (fresh, in this morning) and Tech Brew&#x27;s Thursday issue, whose only AI story — a policy piece on Google&#x27;s FTC settlement — hadn&#x27;t been pulled into the list before (it arrived as a redirect-only email last time). Towards Data Science, The New Stack, The Rundown, deeplearning.ai, Latent Space, and Import AI have all gone quiet in recent sends, so today&#x27;s seven items lean on those two. One viral TLDR item (an AI model allegedly reconstructing shredded FBI/Epstein documents) didn&#x27;t hold up under a web search — the underlying test is real but the FBI/Epstein framing isn&#x27;t supported by any source, so it&#x27;s left out.</p><h3 class="section-label">Reading list</h3><ol class="reading-list">
         <li class="item">
           <div class="item-head">
             <a class="item-title" href="https://www.anthropic.com/conjectures" target="_blank" rel="noopener">Anthropic publishes Claude Conjectures, hundreds of unverified biology hypotheses found by Claude agents</a>
@@ -597,21 +723,7 @@ details[open] > summary::before {
           <ul class="tools-list"><li>Mistral API (La Plateforme)</li><li>mistralai Python SDK (or curl)</li><li>Claude Haiku or GPT-4o-mini for comparison</li></ul>
         </div>
     </div></div>
-  </section>
-
-  
-    <details class="archive-root">
-      <summary>Archive</summary>
-      <div class="archive-tree">
-        <details class="year-entry">
-          <summary>2026</summary>
-          
-            <details class="month-entry">
-              <summary>December</summary>
-              
-                <details class="week-entry">
-                  <summary>Week of Dec 14 – 20</summary>
-                  
+                    </details>
                     <details class="day-entry">
                       <summary>Thu, Dec 17</summary>
                       <div class="day-content"><p class="day-intro">TLDR AI&#x27;s Thursday issue carried almost all of today&#x27;s signal — Towards Data Science&#x27;s fresh pieces were data-tooling tutorials rather than AI news, and Tech Brew&#x27;s issue arrived as a redirect-only message this run couldn&#x27;t resolve. So today&#x27;s eight items all trace back to one source, spanning a cybersecurity-focused model launch, a six-figure math experiment, a live-voice product release, and a notable security acquisition.</p><h3 class="section-label">Reading list</h3><ol class="reading-list">
