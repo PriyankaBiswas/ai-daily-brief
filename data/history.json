@@ -17372,6 +17372,35 @@
         }
       ]
     },
-    "build": null
+    "build": {
+      "recap": "Been quiet on these — here's a quick one to jump back in with.",
+      "pitch": "Skip the fine-tuning: hand a model a transcript of its own best teamwork as a few-shot example, and see if it collaborates better without training.",
+      "category": "prompt-engineering",
+      "why": "Today's SmolSwarm item fine-tunes small agents on transcripts of their own successful collaboration to match much bigger ensembles. Training is the expensive version of that idea — this is the cheap, in-context version: paste a good collaboration transcript into the prompt as a few-shot example instead of training on it, and see how much of the benefit you get for free.",
+      "plan": [
+        {
+          "step": "Pick a simple 2-role task you can judge by eye (e.g. one 'planner' turn proposes a 5-step plan for a small problem, one 'critic' turn finds the flaw and fixes it)",
+          "minutes": 5
+        },
+        {
+          "step": "Run it cold in a fresh chat: get the model to play both roles back-to-back on the task, save the full transcript",
+          "minutes": 7
+        },
+        {
+          "step": "Start a brand-new chat, paste that transcript in as a worked example, then give it a new but similar task and ask it to collaborate with itself the same way",
+          "minutes": 8
+        },
+        {
+          "step": "Compare: did the few-shot-primed run need fewer turns, catch the flaw faster, or produce a tighter final answer than the cold run?",
+          "minutes": 5
+        }
+      ],
+      "done_looks_like": "Two transcripts side by side — cold vs. few-shot-primed — with one concrete difference named (turns taken, flaw caught earlier, cleaner final plan).",
+      "stretch_goal": "Swap in a mediocre or sloppy transcript as the few-shot example instead of a good one, and see collaboration quality drop to match — that's the strongest evidence the example itself is doing the work, not just the extra context.",
+      "tools": [
+        "Claude.ai or ChatGPT (chat only, no API key needed)",
+        "a notes app or text file to hold the transcripts"
+      ]
+    }
   }
 ]

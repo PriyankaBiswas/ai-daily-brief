@@ -571,7 +571,40 @@ details[open] > summary::before {
     <details class="answers">
       <summary>🔒 Answers</summary>
       <ol class="answer-list"><li><span class="quiz-q-num">1.</span> Freehand vs. Codex</li><li><span class="quiz-q-num">2.</span> $25</li><li><span class="quiz-q-num">3.</span> Qwen3.5-9B</li><li><span class="quiz-q-num">4.</span> Four</li><li><span class="quiz-q-num">5.</span> A coding agent that works across local machines, remote servers, and the cloud</li><li><span class="quiz-q-num">6.</span> Salesforce</li><li><span class="quiz-q-num">7.</span> RACE prompts and governance</li><li><span class="quiz-q-num">8.</span> Chat with and control your self-hosted open-source Hermes agent from your phone, even while it runs on a PC, laptop, or in the cloud</li><li><span class="quiz-q-num">9.</span> A custom audio or music style</li><li><span class="quiz-q-num">10.</span> Gemini Helium</li></ol>
-    </details><h3 class="section-label">Build idea</h3><p class="build-pending">Build idea lands at 11:30am</p></div>
+    </details><h3 class="section-label">Build idea</h3>
+    <p class="day-intro build-recap">Been quiet on these — here&#x27;s a quick one to jump back in with.</p>
+    <div class="build-card">
+      <div class="build-head">
+        <span class="badge badge-category">prompt-engineering</span>
+      </div>
+      <p class="build-pitch">Skip the fine-tuning: hand a model a transcript of its own best teamwork as a few-shot example, and see if it collaborates better without training.</p>
+      <div class="build-field">
+        <h4>Why</h4>
+        <p>Today&#x27;s SmolSwarm item fine-tunes small agents on transcripts of their own successful collaboration to match much bigger ensembles. Training is the expensive version of that idea — this is the cheap, in-context version: paste a good collaboration transcript into the prompt as a few-shot example instead of training on it, and see how much of the benefit you get for free.</p>
+      </div>
+      <div class="build-field">
+        <h4>Plan</h4>
+        <ol class="plan-list"><li><span class="plan-step">Pick a simple 2-role task you can judge by eye (e.g. one &#x27;planner&#x27; turn proposes a 5-step plan for a small problem, one &#x27;critic&#x27; turn finds the flaw and fixes it)</span>
+            <span class="badge badge-mono">5 min</span></li><li><span class="plan-step">Run it cold in a fresh chat: get the model to play both roles back-to-back on the task, save the full transcript</span>
+            <span class="badge badge-mono">7 min</span></li><li><span class="plan-step">Start a brand-new chat, paste that transcript in as a worked example, then give it a new but similar task and ask it to collaborate with itself the same way</span>
+            <span class="badge badge-mono">8 min</span></li><li><span class="plan-step">Compare: did the few-shot-primed run need fewer turns, catch the flaw faster, or produce a tighter final answer than the cold run?</span>
+            <span class="badge badge-mono">5 min</span></li></ol>
+      </div>
+      <div class="build-field">
+        <h4>Done looks like</h4>
+        <p>Two transcripts side by side — cold vs. few-shot-primed — with one concrete difference named (turns taken, flaw caught earlier, cleaner final plan).</p>
+      </div>
+      
+        <div class="build-field">
+          <h4>Stretch goal</h4>
+          <p>Swap in a mediocre or sloppy transcript as the few-shot example instead of a good one, and see collaboration quality drop to match — that&#x27;s the strongest evidence the example itself is doing the work, not just the extra context.</p>
+        </div>
+      
+        <div class="build-field">
+          <h4>Tools</h4>
+          <ul class="tools-list"><li>Claude.ai or ChatGPT (chat only, no API key needed)</li><li>a notes app or text file to hold the transcripts</li></ul>
+        </div>
+    </div></div>
   </section>
 
   
